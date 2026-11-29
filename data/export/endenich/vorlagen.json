@@ -6304,6 +6304,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung empfiehlt, den Antrag der CDU-Bezirksfraktion abzulehnen. Die Wiederherstellung von Parkplätzen in der Alfred-Bucherer-Straße widerspricht einem Beschluss von 2023, und ein Zebrastreifen am Treppenabgang ist wegen der gegenüberliegenden Zufahrt nicht möglich. Neben einem versetzten Fußgängerüberweg wären nur drei Parkplätze möglich.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-28"
    }
   },
   {
@@ -6603,6 +6608,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung nimmt Stellung zum Antrag der Grünen Bezirksfraktion zur Verkehrssituation an der Röckumstraße und Alfred-Bucherer-Straße. Sie hat bereits für Februar 2026 angeordnet, die Umlaufsperren zu drehen, damit Lastenräder passieren können, ein Vorfahrtsschild aufzustellen und eine Leitlinie zu markieren.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-28"
    }
   },
   {
@@ -6903,6 +6913,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung bittet um Vertagung des Bürgerantrags zur Gefahrenstelle für Radfahrer am Ende des Radschutzstreifens an der Endenicher Allee. Grund ist noch laufende interne Abstimmung. Eine Stellungnahme wird in einer der kommenden Sitzungen vorgelegt.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-28"
    }
   },
   {
@@ -7308,6 +7323,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung bittet um Vertagung eines Antrags zum Erhalt von Parkplätzen an der Endenicher Straße. Dafür sind interne Abstimmungen zwischen verschiedenen Fachbereichen nötig, die nicht fristgerecht erledigt werden können.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-28"
    }
   },
   {
@@ -8131,6 +8151,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die BBB-Fraktion beantragt, dass der Rat seine früheren Beschlüsse zum Entfall von Parkplätzen im Bereich der Endenicher Straße bis zur Frongasse aufhebt. Die Verwaltung soll zudem bis zur Sommerpause 2026 berichten, ob Anwohner dort Einzelhandelsparkplätze nach Geschäftsschluss nutzen können.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-28"
    }
   },
   {

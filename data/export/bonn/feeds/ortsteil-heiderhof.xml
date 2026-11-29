@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-heiderhof</id>
 <title>Ratsatlas Bonn – Heiderhof</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Heiderhof</subtitle>
-<updated>2026-11-20T00:00:00Z</updated>
+<updated>2026-11-28T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-heiderhof.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030365#vorlage</id>
+<title>Neue Vorlage 262137: Umgestaltung des Sportplatzes Heiderhof</title>
+<updated>2026-11-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#262137"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030365"/>
+<summary>Beschlussvorlage · federführend: 52 Sport- und Bäderamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030634#vorlage</id>
 <title>Neue Vorlage 262169-02 ST: Übermittagsbetreuung für Kinder: Stellungnahme zur Drucksachengruppe 262169</title>
@@ -270,7 +278,7 @@
 <updated>2026-05-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#254056-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027561"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, den Bürgerantrag auf einen Zebrastreifen am Pappelweg/Sommerbergweg auf dem Heiderhof abzulehnen. Ein Zebrastreifen ist an dieser Kreuzung mit abknickender Vorfahrt rechtlich nicht zulässig und aus verkehrsplanerischer Sicht nicht nötig. Stattdessen könnten bei entsprechendem Beschluss andere Querungshilfen wie eine Mittelinsel geprüft werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2026103#beratung-2026-05-21-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
@@ -286,7 +294,7 @@
 <updated>2026-05-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#260145-06%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027590"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Koalition beantragt Änderungen zur Gebührenkalkulation des Friedhofs- und Bestattungswesens für 2026. Sie will, dass die Stadt Bonn die Pflegeleistung extern vergibt und auf die Grabform „Bestattungsbäume“ vorerst verzichtet. Außerdem soll die Verwaltung vor weiteren neuen Grabformen einen Bericht vorlegen und die Gebührenordnung 2027 mit dem Runden Tisch Friedhöfe beraten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2027590#beratung-2026-05-19-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
@@ -318,7 +326,7 @@
 <updated>2026-05-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#260145-05%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027565"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die GRÜNE-Fraktion beantragt Änderungen zur Gebührenkalkulation für das Friedhofswesen 2026. Nur wenn der Antrag angenommen wird, soll die Kapellengebühr auf 350 Euro steigen und die Kalkulation für zwei Jahre gelten. Zudem sollen neue Grabarten naturnah gestaltet und nach zwei Jahren evaluiert werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2026549#vorlage</id>
@@ -366,7 +374,7 @@
 <updated>2026-04-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#260145-04%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026729"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grüne Liste beantragt, der Vorlage zu den Friedhofsgebühren 2026 nur unter Auflagen zuzustimmen. Die Kapellengebühr soll nur auf 350 Euro steigen, neue Grabflächen naturnah gestaltet und vom Runden Tisch Friedhöfe begleitet sowie nach zwei Jahren evaluiert werden. Zudem sollen keine Kolumbarien auf unversiegelten Flächen entstehen und geräumte Gräber schnell wiederbelegt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2026373#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#252387"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2020978"/>
 <summary>Entscheidung am 2025-07-08; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2023594#vorlage</id>
-<title>Neue Vorlage 252387-05 AA: Frühzeitige Beteiligung der Öffentlichkeit gemäß § 3 Abs. 1 BauGB für die Aufstellung des Bebauungsplanes Nr. 6914-1 „Akazienweg“ im Stadtbezirk Bad Godesberg, Ortsteil Heiderhof Antrag zur Vorlage 252387</title>
-<updated>2025-07-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#252387-05%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2023594"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU-Fraktion beantragt für den Bebauungsplan „Akazienweg“ in Heiderhof mindestens 100 statt 87 Parkplätze, 22 Ersatzbäume, Begrünung von Außenanlagen und Dächern sowie Maßnahmen zur Regenwasserversickerung. Sie fordert außerdem eine ebenerdige Aufenthaltsfläche, Lärmschutz während der Bauzeit und ausreichend Fläche für einen Lebensmittelmarkt.</summary>
 </entry>
 </feed>

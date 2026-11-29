@@ -10274,7 +10274,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 232211-08	kein Ort						
 232211-09 ST	kein Ort						
 232212	kein Ort						
-232212-01 ST	kein Ort						
 232214	Titel ohne gemeinsamen Ort, nicht verortet						
 232218	kein Ort						
 232219	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -10432,7 +10431,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240046	kein Ort						
 240047	Titel ohne gemeinsamen Ort, nicht verortet						
 240048	nur in Anlagen genannt, nicht verortet						
-240048-01 ST	nur in Anlagen genannt, nicht verortet						
 240048-02 AA	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	niedrig	1
 240056	nur in Anlagen genannt, nicht verortet						
 240057	kein Ort						
@@ -14955,7 +14953,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260302	Titel ohne gemeinsamen Ort, nicht verortet						
 260303	kein Ort						
 260305	kein Ort						
-260305-01 ST	kein Ort						
 260306	kein Ort						
 260307	kein Ort						
 260308	verortet	Hauptteil	volltext_stadtbezirk_name	Beuel		mittel	1
@@ -16976,6 +16973,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262262	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	mittel	1
 262262	verortet	Hauptteil	volltext_ortsteil_name	Ückesdorf	Ückesdorf	mittel	1
 262267	Titel ohne gemeinsamen Ort, nicht verortet						
+262270	kein Ort						
 262273	kein Ort						
 262274	Titel ohne gemeinsamen Ort, nicht verortet						
 262276	Titel ohne gemeinsamen Ort, nicht verortet						
