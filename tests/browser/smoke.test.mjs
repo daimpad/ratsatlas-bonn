@@ -86,7 +86,8 @@ test("Start: Block „Aktuell“ mit je höchstens drei Einträgen, Vorlage öff
   assert.ok(await neu.count() >= 1 && await neu.count() <= 3, "neue Vorlagen");
   const ref = await neu.first().getAttribute("data-open-ref");
   await neu.first().click();
-  await page.waitForFunction((r) => location.hash === "#" + r, ref);
+  // Drucksachen mit Leerzeichen („262174-01 ST“) stehen kodiert in der Adresse
+  await page.waitForFunction((r) => decodeURIComponent(location.hash.slice(1)) === r, ref);
   assert.equal(await page.locator("#detail-heading").textContent(), "Vorgang");
   // Rückweg zu „Los geht's“: Logo, Link am Ende des Vorgangs, Kachel im Menü „Mitmachen“; das Gebiet bleibt
   await page.click("a.brand");
