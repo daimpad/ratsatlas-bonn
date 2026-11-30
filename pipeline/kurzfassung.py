@@ -63,6 +63,11 @@ STICHPROBE_MODELL = 30
 # sie angefragt.
 MAX_TOKENS = 16000
 ZEITLIMIT = 300    # Sekunden je Anfrage; eine Anfrage, die so lange braucht, wird nicht wiederholt
+# Zeitbudget je Lauf (30.11.2026): Mit Denkschritten passten 500 Anfragen nicht mehr in die 120 Minuten des Schritts;
+# der Schritt wurde vom 26. bis 30.11.2026 täglich abgebrochen (Bestand gesichert, Laufprotokoll fehlte, Lauf rot).
+# Nach Ablauf des Budgets endet der Lauf geordnet mit einem Hinweis; die übrigen Vorlagen folgen im nächsten Lauf.
+# 95 Minuten lassen einer letzten langsamen Anfrage Raum bis zur Grenze des Schritts.
+ZEITBUDGET = 60 * float(os.environ.get("KURZFASSUNG_MINUTEN", "95"))
 DENKAUFWAND = "low"
 MAX_WOERTER = 90   # ab Modellstand 2: die frühere Grenze von 220 Tokens begrenzte auch die Länge der Kurzfassung
 _ohne_denkaufwand = False
@@ -414,7 +419,7 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
                 print(f"::notice::Kurzfassungen: Stichprobe zum Modellstand {stand} ({modell}) liegt vor ({len(neue())}); "
                       "keine weiteren Anfragen bis zur Prüfung durch den Auftraggeber")
         tokens = [0, 0]
-        lauf = {"gesendet": 0, "beantwortet": 0, "gescheitert": 0, "abbruch": None, "max_aus": 0}
+        lauf = {"gesendet": 0, "beantwortet": 0, "gescheitert": 0, "abbruch": None, "max_aus": 0, "frist": frist}
         try:
             _erzeugen_alle(todo, texts, have, base, key, anfrage, gegenlesen, tokens, lauf, stand, modell)
         finally:   # bricht der Lauf ab (Zeitgrenze, Fehler), bleibt das Erzeugte erhalten
@@ -436,6 +441,7 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
             _stichprobe(base, neue(), papers, f"stichprobe_kurzfassungen_modell{stand}.tsv")
         return lauf, probe
 
+    frist = time.monotonic() + ZEITBUDGET   # gilt für den ganzen Lauf, auch einen Ausweichweg
     lauf, probe = lauf_mit(MODELLSTAND, MODELL, schluessel, anfrage)
     ohne = bool(lauf["abbruch"]) and not lauf["beantwortet"]
     if ohne and AUSWEICHSTAND and AUSWEICHSTAND != MODELLSTAND and AUSWEICHSTAND not in MODELLSTAND_FREIGEGEBEN:
@@ -461,7 +467,10 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
         rat = ("der Anbieter antwortet ohne Text; Längengrenze (MAX_TOKENS) und Modell prüfen" if lauf.get("form")
                else "Konto und Schlüssel beim Anbieter prüfen")
         raise SystemExit(f"Kurzfassungen: Lauf ohne Ergebnis beendet ({lauf['abbruch']}); {rat}.")
-    if lauf["abbruch"]:
+    if lauf.get("zeit"):
+        print(f"::notice::Kurzfassungen: Zeitbudget von {ZEITBUDGET / 60:.0f} Minuten erreicht nach "
+              f"{lauf['beantwortet']} beantworteten Anfragen; die übrigen folgen im nächsten Lauf")
+    elif lauf["abbruch"]:
         print(f"::warning::Kurzfassungen: Lauf vorzeitig beendet ({lauf['abbruch']}) nach "
               f"{lauf['beantwortet']} beantworteten Anfragen")
 
@@ -472,6 +481,10 @@ def _erzeugen_alle(todo, texts, have, base, schluessel, anfrage, gegenlesen, tok
     lauf = lauf if lauf is not None else {"gesendet": 0, "beantwortet": 0, "gescheitert": 0, "abbruch": None}
     serie = []   # (sha, Eintrag vorher) der zuletzt in Folge gescheiterten Anfragen
     for i, (uri, p) in enumerate(todo, 1):
+        if lauf.get("frist") is not None and time.monotonic() >= lauf["frist"]:
+            print(f"  Zeitbudget erreicht nach {i - 1} von {len(todo)} geplanten Anfragen", flush=True)
+            lauf["abbruch"], lauf["zeit"] = "Zeitbudget erreicht", True
+            return
         main, _ = volltext.clean(texts[uri]["text"])
         main = re.sub(r"\s+", " ", main).strip()[:MAX_ZEICHEN]
         titel = f"{p.get('name') or ''} (Art der Vorlage: {p.get('paperType') or 'unbekannt'})"
