@@ -9156,6 +9156,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 231117	verortet	Hauptteil	volltext_strasse	Clemens-August-Platz	Poppelsdorf	niedrig	2
 231117	verortet	Hauptteil	volltext_strasse	Poppelsdorfer Allee	Südstadt	niedrig	1
 231117	verortet	Hauptteil	volltext_strasse	Poppelsdorfer Allee	Weststadt	niedrig	1
+231123	Liste (16 Ortsteile), nicht verortet	Hauptteil					
 231124	kein Ort						
 231128	kein Ort						
 231130	nur in Anlagen genannt, nicht verortet						
@@ -12630,6 +12631,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242059	Titel ohne gemeinsamen Ort, nicht verortet						
 242063	kein Ort						
 242063-01 ST	kein Ort						
+242066	kein Ort						
 242067	kein Ort						
 242071	Titel ohne gemeinsamen Ort, nicht verortet						
 242072	kein Ort						
@@ -15717,7 +15719,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260979-03 AA	kein Ort						
 260982	kein Ort						
 260982-01 ST	kein Ort						
-260983	kein Ort						
 260983-01 ST	kein Ort						
 260984	kein Ort						
 260984-01 ST	kein Ort						
@@ -15803,7 +15804,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261052	kein Ort						
 261052-01 AA	kein Ort						
 261052-02 AA	kein Ort						
-261052-03 AA	kein Ort						
 261055	nur in Anlagen genannt, nicht verortet						
 261055-01 AA	kein Ort						
 261055-03 AA	kein Ort						
@@ -15951,7 +15951,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261190	kein Ort						
 261190-01 AA	kein Ort						
 261190-02 ST	kein Ort						
-261191	Titel ohne gemeinsamen Ort, nicht verortet						
 261192	nur in Anlagen genannt, nicht verortet						
 261194	kein Ort						
 261195	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16060,7 +16059,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261243	verortet	Hauptteil	volltext_strasse	Herbert-Wehner-Platz	Hochkreuz	niedrig	1
 261244	kein Ort						
 261245	kein Ort						
-261247	Titel ohne gemeinsamen Ort, nicht verortet						
 261250	kein Ort						
 261251	verortet	Hauptteil	volltext_ortsteil_adjektiv	Mehlem	Mehlem	mittel	1
 261252	kein Ort						
