@@ -597,6 +597,7 @@ body.chat-open .leaflet-left { left: calc(var(--chat-w) + 32px); }
 .card.card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: center; }
 .card.card-wide .card-icon { grid-row: span 2; margin: 0; }
 .akt-more { margin: 2px 0 4px; text-align: right; font-size: 13px; }
+.akt-cta { display: flex; justify-content: center; margin-top: 8px; text-align: center; }
 .back-home { margin: 14px 0 4px; font-size: 13px; }
 a.brand { text-decoration: none; border-radius: 10px; }
 a.brand:hover .marke { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
