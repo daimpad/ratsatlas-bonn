@@ -265,6 +265,27 @@ class KurzfassungTest(unittest.TestCase):
             self.assertEqual(sum(1 for r in kurzfassung.laden(out).values() if r["kurzfassung"] == gut), 2)
             self.assertEqual((out / "laeufe.tsv").read_text().splitlines()[-1].split("\t")[3:], ["3", "20", "10", "1"])
 
+    def test_zeitbudget_beendet_den_lauf_geordnet(self):
+        # 30.11.2026: 500 Anfragen mit Denkschritten liefen in die Grenze des Schritts; nach dem Budget endet der Lauf
+        # mit Hinweis, schreibt Bestand und Laufprotokoll und endet ohne Fehler
+        with tempfile.TemporaryDirectory() as d:
+            texte, papers = Path(d) / "texte.jsonl", Path(d) / "papers.jsonl"
+            texte.write_text("\n".join(json.dumps({"uri": f"f{i}", "sha": f"s{i}", "text": TEXT}) for i in range(4)))
+            papers.write_text("\n".join(json.dumps({"reference": f"26000{i}", "name": f"Spielplatz Nr{i}",
+                                                    "paperType": "Antrag", "mainFile": {"id": f"f{i}"}}) for i in range(4)))
+            gut = "Der Spielplatz in Endenich soll neue Geräte und bessere Wege bekommen, bezahlt von der Stadt."
+            uhr = iter(range(0, 10_000, 40))   # jeder Blick auf die Uhr: 40 Sekunden später
+            out = Path(d) / "kurz"
+            with mock.patch.dict(os.environ, {"MISTRAL_API_KEY": "test"}), \
+                    mock.patch.object(config, "TEXTE", texte), mock.patch.object(config, "PAPERS", papers), \
+                    mock.patch.object(kurzfassung, "ZEITBUDGET", 100), \
+                    mock.patch.object(kurzfassung.time, "monotonic", lambda: next(uhr)), \
+                    mock.patch.object(kurzfassung.time, "sleep", lambda s: None):
+                kurzfassung.erzeugen(out, anfrage=lambda t, x, k: (gut, {"prompt_tokens": 10, "completion_tokens": 5}))
+            # Frist bei 100 s: Prüfungen bei 40 und 80 s erlauben zwei Anfragen, bei 120 s ist Schluss
+            self.assertEqual(sum(1 for r in kurzfassung.laden(out).values() if r["kurzfassung"] == gut), 2)
+            self.assertEqual((out / "laeufe.tsv").read_text().splitlines()[-1].split("\t")[3], "2")
+
     def test_erzeugen_nur_neue_und_verwirft_auszuege(self):
         with tempfile.TemporaryDirectory() as d:
             texte, papers = Path(d) / "texte.jsonl", Path(d) / "papers.jsonl"
