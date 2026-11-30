@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-alt-godesberg</id>
 <title>Ratsatlas Bonn – Alt-Godesberg</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Alt-Godesberg</subtitle>
-<updated>2026-11-27T00:00:00Z</updated>
+<updated>2026-11-29T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-alt-godesberg.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030664#vorlage</id>
+<title>Neue Vorlage 262147-01 ST: CDU-Antrag: Standort einer Toilettenanlage auf dem Ria-Maternus-Platz/Bahnhof</title>
+<updated>2026-11-29T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#262147-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030664"/>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030751#vorlage</id>
 <title>Neue Vorlage 261496-02 AA: Volt-Änderungsantrag zu Prüfauftrag: Klare Spurführung an der Kreuzung Burgstraße / Winterstraße / Pfarrer-Minartz-Straße Antrag zur Vorlage 261496</title>
@@ -550,7 +558,7 @@
 <updated>2026-08-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#231249-18"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028041"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert zur Baumaßnahme „Am Fronhof und Theaterplatz“ in Bad Godesberg: Auf die Frage, wie ein Bauende bis Ende 2028 sichergestellt werden kann, teilt sie mit, dass dies bei einem Baubeginn im Sommer 2027 nicht realistisch ist. Die Förderung läuft über Städtebauförderung NRW und ein Bundesprogramm bis Ende 2028.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028796#vorlage</id>
@@ -734,7 +742,7 @@
 <updated>2026-07-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#260650-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028031"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der AfD-Fraktion zum Bismarckturm an der Elisabethstraße. Bei einer Kontrolle 2020 wurden erhebliche Schäden am Turm festgestellt. Die Sanierung soll rund 1,4 Millionen Euro kosten und wird im Rahmen der Priorisierung umgesetzt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028418#vorlage</id>
@@ -750,7 +758,7 @@
 <updated>2026-06-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#231145-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028310"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung berichtet über den Stand der Hochwasserschutzmaßnahmen in Bonn. Betroffen sind der Mehlemer Bach, Graurheindorf, der Hardtbach, der Godesberger Bach, das Becken Wittgesbach und der Rhein. Geplant sind unter anderem neue Bauverfahren, ein Entlastungskanal und der Umbau eines Rückhaltebeckens.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025570#beratung-2026-06-30-Hauptausschuss</id>
@@ -766,7 +774,7 @@
 <updated>2026-06-29T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#260666-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028092"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung bewertet die Einrichtung eines Zebrastreifens auf der Bonner Straße kritisch. Wegen des hohen Verkehrs von über 750 Fahrzeugen pro Stunde und des Busverkehrs sind die Voraussetzungen dafür nicht erfüllt. Vorhandene Mittelinseln gelten als ausreichende Querungshilfe.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2026644#beratung-2026-06-25-Ausschuss%20f%C3%BCr%20Sicherheit%2C%20Ordnung%20und%20Bev%C3%B6lkerungsschutz</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#260998"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027640"/>
 <summary>Anhörung am 2026-06-24; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2026123#beratung-2026-06-23-Bezirksvertretung%20Bonn</id>
-<title>Bezirksvertretung Bonn: „zur Kenntnis genommen“ – 260127-01 FDP - Große Anfrage: Zukunft Bonner Bühnen</title>
-<updated>2026-06-23T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#260127-01"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026123"/>
-<summary>Kenntnisnahme am 2026-06-23; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 </feed>

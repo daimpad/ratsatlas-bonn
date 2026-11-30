@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "meta": {
   "ortsteil": "Endenich",
-  "count": 712,
+  "count": 711,
   "sources": [
    {
     "name": "oparl-bonn",
@@ -3281,126 +3281,6 @@
     "method": "ortsteil_name",
     "confidence": "mittel",
     "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2021687"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.0705029,
-     50.7320461
-    ]
-   },
-   "properties": {
-    "reference": "253013",
-    "name": "Informationsbrief - Öffentlichkeitsbeteiligung zum Bebauungsplanverfahrens Nr. 6421-1 \"Universitäts-Campus Endenich\"",
-    "paper_type": "Informationsbrief",
-    "date": "2025-04-24",
-    "amt": "01-1 OB-Büro",
-    "place": "Ulrich-Haberland-Straße",
-    "level": "strasse",
-    "ortsteil": "Endenich",
-    "stage": "A",
-    "method": "oparl_location",
-    "confidence": "hoch",
-    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022560"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.0734714,
-     50.7283008
-    ]
-   },
-   "properties": {
-    "reference": "253013",
-    "name": "Informationsbrief - Öffentlichkeitsbeteiligung zum Bebauungsplanverfahrens Nr. 6421-1 \"Universitäts-Campus Endenich\"",
-    "paper_type": "Informationsbrief",
-    "date": "2025-04-24",
-    "amt": "01-1 OB-Büro",
-    "place": "Auf dem Hügel",
-    "level": "strasse",
-    "ortsteil": "Endenich",
-    "stage": "A",
-    "method": "oparl_location",
-    "confidence": "hoch",
-    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022560"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.0758417,
-     50.7287614
-    ]
-   },
-   "properties": {
-    "reference": "253013",
-    "name": "Informationsbrief - Öffentlichkeitsbeteiligung zum Bebauungsplanverfahrens Nr. 6421-1 \"Universitäts-Campus Endenich\"",
-    "paper_type": "Informationsbrief",
-    "date": "2025-04-24",
-    "amt": "01-1 OB-Büro",
-    "place": "Hermann-Wandersleb-Ring",
-    "level": "strasse",
-    "ortsteil": "Endenich",
-    "stage": "A",
-    "method": "oparl_location",
-    "confidence": "hoch",
-    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022560"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.0737035,
-     50.7337687
-    ]
-   },
-   "properties": {
-    "reference": "253013",
-    "name": "Informationsbrief - Öffentlichkeitsbeteiligung zum Bebauungsplanverfahrens Nr. 6421-1 \"Universitäts-Campus Endenich\"",
-    "paper_type": "Informationsbrief",
-    "date": "2025-04-24",
-    "amt": "01-1 OB-Büro",
-    "place": "Gerhard-Domagk-Straße",
-    "level": "strasse",
-    "ortsteil": "Endenich",
-    "stage": "A",
-    "method": "oparl_location",
-    "confidence": "hoch",
-    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022560"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.0710231,
-     50.7328523
-    ]
-   },
-   "properties": {
-    "reference": "253013",
-    "name": "Informationsbrief - Öffentlichkeitsbeteiligung zum Bebauungsplanverfahrens Nr. 6421-1 \"Universitäts-Campus Endenich\"",
-    "paper_type": "Informationsbrief",
-    "date": "2025-04-24",
-    "amt": "01-1 OB-Büro",
-    "place": "Pfaffenweiherweg",
-    "level": "strasse",
-    "ortsteil": "Endenich",
-    "stage": "A",
-    "method": "oparl_location",
-    "confidence": "hoch",
-    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022560"
    }
   },
   {

@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-bonn-castell</id>
 <title>Ratsatlas Bonn – Bonn-Castell</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Bonn-Castell</subtitle>
-<updated>2026-11-24T00:00:00Z</updated>
+<updated>2026-11-28T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-bonn-castell.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030228#vorlage</id>
+<title>Neue Vorlage 262066: Einreichung von vier Förderanträgen zum Förderaufruf "Digitale Mobilitätslösungen zur Minderung der Verkehrs- und Umweltbelastung nach der Vollsperrung der Rheinbrücke Bonn-Nord" des Bundesverkehrsministeriums</title>
+<updated>2026-11-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#262066"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030228"/>
+<summary>Mitteilungsvorlage · federführend: Dezernat III · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030412#vorlage</id>
 <title>Neue Vorlage 261530-01 ST: Grüne-Antrag: Nordbrückensperrung - Kurzfristige Maßnahmen zum Schutz der Anwohnenden auf den Ausweichrouten</title>
@@ -286,7 +294,7 @@
 <updated>2026-08-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#261145"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027939"/>
-<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: in Beratung</summary>
+<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung berichtet über den Stand der Parkraumkonzepte für Bonn-Zentrum und Bonn-Castell. Bei einer Erhebung im März 2026 waren über 80 Prozent der Parkplätze belegt; im Zentrum sind bereits 74 Prozent der Straßenparkplätze bewirtschaftet, in Castell nur 10 Prozent. Im dritten Quartal 2026 sollen Workshops stattfinden, um ein Konzept zu erarbeiten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028780#vorlage</id>
@@ -334,7 +342,7 @@
 <updated>2026-07-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#260804-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028153"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag der SPD-Bezirksfraktion Stellung und empfiehlt, die Fahrspuren an der Kreuzung Römerstraße/Augustusring vorerst beizubehalten. Eine Änderung würde die Leistungsfähigkeit der Ampel verringern und zu längeren Wartezeiten führen. Derzeit prüft die Verwaltung die Folgen der Nordbrücken-Sperrung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028523#vorlage</id>
@@ -550,7 +558,7 @@
 <updated>2026-06-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#261229"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028107"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Bezirksfraktion beantragt, dass die Verwaltung alle vorliegenden Beschlüsse zur Beschleunigung des Busverkehrs prioritär und zeitnah umsetzt. Grund ist die Sperrung der Friedrich-Ebert-Brücke.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2027995#vorlage</id>
@@ -558,7 +566,7 @@
 <updated>2026-06-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#261177"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027995"/>
-<summary>Beschlussvorlage · federführend: 01-5 Abteilung Bürgerbeteiligung · Stand: in Beratung</summary>
+<summary>Beschlussvorlage · federführend: 01-5 Abteilung Bürgerbeteiligung · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, das Vorhaben „Parkraumkonzept Bonn-Zentrum &amp; -Castell“ in die Vorhabenliste aufzunehmen und der vorgesehenen Art der Bürgerbeteiligung zuzustimmen. Der Ausschuss für Beteiligung oder die zuständige Bezirksvertretung entscheidet darüber nach Beratung im Beirat Bürgerbeteiligung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028065#vorlage</id>
@@ -566,7 +574,7 @@
 <updated>2026-06-15T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#261205"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028065"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Ein Dringlichkeitsantrag fordert die Verwaltung auf, Anwohnende in Beuel vor dem Verkehr zu schützen, der wegen der Sperrung der Friedrich-Ebert-Brücke durch Wohngebiete fährt. Dazu sollen Durchgangsverkehr zu Hauptverkehrszeiten unterbunden, Radwege getrennt und Kontrollen an Schulen verstärkt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024705#vorlage</id>
@@ -582,7 +590,7 @@
 <updated>2026-06-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#260371-03%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027838"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Volt und Grüne beantragen, die Entscheidung über ein Kombibad am Römerbad zu verschieben. Die Verwaltung soll vorher prüfen, ob dort ein Hallenbad trotz Sanierung und möglicher Verbreiterung der Nordbrücke möglich ist und ob das Hochwassergebiet dagegen spricht. Zudem soll sie den nötigen Aufwand und die Folgen für die Sanierung des Frankenbades nennen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2027838#beratung-2026-06-02-Hauptausschuss</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#254089-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025820"/>
 <summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zur Anfrage der Linken-Bezirksfraktion zu Baumaßnahmen 2026. Sie erklärt, dass Tiefbauamt und Stadtwerke Maßnahmen abstimmen und nennt konkrete Projekte in der Kölnstraße, wo Fahrbahnsanierung und Fernwärmeausbau kombiniert werden. Eine vorsorgliche Verlegung von Fernwärmerohren ist laut Verwaltung nur eingeschränkt möglich.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025983#beratung-2026-04-15-Ausschuss%20f%C3%BCr%20Mobilit%C3%A4t%20und%20Verkehr</id>
-<title>Ausschuss für Mobilität und Verkehr: „zur Kenntnis genommen“ – 241968-06 Antwortschreiben der Autobahn GmbH bezugnehmend zum Schreiben von Dezember 2025 - Beschluss des Bonner Stadtrates zur Friedrich-Ebert-Brücke</title>
-<updated>2026-04-15T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#241968-06"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025983"/>
-<summary>Kenntnisnahme am 2026-04-15; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

@@ -1,7 +1,7 @@
 {
  "meta": {
   "ortsteil": "Endenich",
-  "count": 712,
+  "count": 711,
   "sources": [
    {
     "name": "oparl-bonn",
@@ -4671,6 +4671,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung erklärt, dass für den Uni-Campus Endenich kein separates umweltmedizinisches Gutachten nötig ist, weil Gesundheitsthemen im Umweltbericht geprüft werden. Beim Ausbau der A565 liegt die Entscheidung über ein solches Gutachten bei der Bezirksregierung Köln und der Autobahn GmbH.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -4808,6 +4813,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung nimmt zum Antrag der CDU-Bezirksfraktion für Fahrradbügel in Endenich Stellung. Kleinere Fahrradabstellanlagen ohne Überdachung errichtet sie künftig ohne einzelne Beschlussfassung. Den Gremien legt sie jährlich eine Übersicht der geplanten Standorte vor.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -5103,6 +5113,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung informiert über den Stand zweier Projekte: An der Endenicher Burg läuft die Entwurfsplanung für die Sanierung, Fertigstellung ist voraussichtlich 2028. Für die Sportanlagen im Endenicher Park wurde der Bauantrag im Dezember 2025 eingereicht, der Baubeginn ist für das vierte Quartal 2026 geplant.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -5309,6 +5324,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die GRÜNE-Fraktion beantragt, dass die Verwaltung mit den Eigentümern der Baugebiete WestSide und Vogelsang in Endenich-Nord über fehlende Nahversorgung und gastronomische Angebote spricht. Dabei geht es um ein Geschäft auf einer Brachfläche im WestSide-Gebiet und eine Gastro-Nutzung im Vogelsang-Gebiet.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -5483,6 +5503,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die CDU-Bezirksfraktion fragt nach dem Zeitplan für die Sanierung der Endenicher Burg und die Umgestaltung der Sportanlagen im Endenicher Park. Sie möchte wissen, wann die Bauarbeiten beginnen und wie lange sie dauern sollen.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -6020,6 +6045,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Volt-Fraktion beantragt, die Beschlussvorlage 253158 durch den ursprünglichen Bürgerantrag zu ersetzen. Dieser fordert ein umweltmedizinisches Gutachten zu den gesundheitlichen Folgen des Ausbaus der A565 und des Universitäts-Campus Endenich für die Stadtteile Endenich, Weststadt und Nordstadt.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -6168,6 +6198,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Grüne-Bezirksfraktion beantragt, dass die Verwaltung mit den Eigentümern des WestSide-Areals und der VEBOWAG für das Vogelsang-Areal in Endenich-Nord Gespräche aufnimmt. Ziel ist die Ansiedlung einer Nahversorgung und gastronomischer Angebote, die dort bisher fehlen.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -6471,6 +6506,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die CDU-Bezirksfraktion beantragt die Neupflanzung von 3 Bäumen an der Ecke Frongasse / Alfred-Bucherer-Straße beim Bücherschrank. Das soll nach dem Abbau der Baustellencontainer in der ersten Pflanzperiode passieren.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-29"
    }
   },
   {
@@ -19460,264 +19500,6 @@
     "text": "Die Verwaltung nimmt Stellung zu einem Bürgerantrag, der ein Gutachten zu Gesundheitsfolgen durch den Ausbau der A 565 und den neuen Universitäts-Campus Endenich fordert. Sie leitet den Antrag an die Bezirksregierung Köln weiter, da das Planfeststellungsverfahren für die Autobahn noch läuft. Beim Bebauungsplan für den Campus wird der Antrag als frühzeitige Stellungnahme berücksichtigt.",
     "modell": "mistral-large-latest",
     "erzeugt": "2026-11-12"
-   }
-  },
-  {
-   "reference": "253013",
-   "name": "Informationsbrief - Öffentlichkeitsbeteiligung zum Bebauungsplanverfahrens Nr. 6421-1 \"Universitäts-Campus Endenich\"",
-   "paper_type": "Informationsbrief",
-   "date": "2025-04-24",
-   "amt": "01-1 OB-Büro",
-   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022560",
-   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=2962053&OTYP=41",
-   "responsibility": [
-    {
-     "kind": "federfuehrend",
-     "method": "underDirectionOf",
-     "evidence": null,
-     "derived": 0,
-     "label": "01-1 OB-Büro",
-     "name": "01-1 OB-Büro"
-    }
-   ],
-   "originators": [
-    {
-     "actor": "Verwaltung",
-     "actor_type": "Verwaltung",
-     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/169",
-     "method": "paper_type",
-     "evidence": "Informationsbrief",
-     "derived": 1
-    }
-   ],
-   "process": [
-    {
-     "position": 0,
-     "role": "Kenntnisnahme",
-     "authoritative": 0,
-     "meeting_id": null,
-     "gremium": "Rat",
-     "meeting": null,
-     "start_date": null,
-     "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
-    },
-    {
-     "position": 1,
-     "role": "Kenntnisnahme",
-     "authoritative": 0,
-     "meeting_id": null,
-     "gremium": "Hauptausschuss",
-     "meeting": null,
-     "start_date": null,
-     "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
-    },
-    {
-     "position": 2,
-     "role": "Kenntnisnahme",
-     "authoritative": 0,
-     "meeting_id": null,
-     "gremium": "Bezirksvertretung Bonn",
-     "meeting": null,
-     "start_date": null,
-     "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
-    }
-   ],
-   "superordinated": [],
-   "subordinated": [],
-   "locations": [
-    {
-     "level": "strasse",
-     "name": "Ulrich-Haberland-Straße",
-     "ortsteil": "Endenich",
-     "stadtbezirk": "Bonn",
-     "lon": 7.0705029,
-     "lat": 50.7320461,
-     "stage": "A",
-     "method": "oparl_location",
-     "confidence": "hoch",
-     "evidence": "Ulrich-Haberland-Straße, 53121 Bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/locations/21042",
-     "source": "oparl-bonn"
-    },
-    {
-     "level": "strasse",
-     "name": "Auf dem Hügel",
-     "ortsteil": "Endenich",
-     "stadtbezirk": "Bonn",
-     "lon": 7.0734714,
-     "lat": 50.7283008,
-     "stage": "A",
-     "method": "oparl_location",
-     "confidence": "hoch",
-     "evidence": "Auf dem Hügel, 53121 Bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/locations/21179",
-     "source": "oparl-bonn"
-    },
-    {
-     "level": "strasse",
-     "name": "Hermann-Wandersleb-Ring",
-     "ortsteil": "Endenich",
-     "stadtbezirk": "Bonn",
-     "lon": 7.0758417,
-     "lat": 50.7287614,
-     "stage": "A",
-     "method": "oparl_location",
-     "confidence": "hoch",
-     "evidence": "Hermann-Wandersleb-Ring, 53121 Bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/locations/21546",
-     "source": "oparl-bonn"
-    },
-    {
-     "level": "strasse",
-     "name": "Gerhard-Domagk-Straße",
-     "ortsteil": "Endenich",
-     "stadtbezirk": "Bonn",
-     "lon": 7.0737035,
-     "lat": 50.7337687,
-     "stage": "A",
-     "method": "oparl_location",
-     "confidence": "hoch",
-     "evidence": "Gerhard-Domagk-Straße, 53121 Bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/locations/21621",
-     "source": "oparl-bonn"
-    },
-    {
-     "level": "strasse",
-     "name": "Am Propsthof",
-     "ortsteil": "Nordstadt",
-     "stadtbezirk": "Bonn",
-     "lon": 7.07525,
-     "lat": 50.7399,
-     "stage": "A",
-     "method": "oparl_location",
-     "confidence": "hoch",
-     "evidence": "Am Propsthof, 53229 Bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/locations/22309",
-     "source": "oparl-bonn"
-    },
-    {
-     "level": "strasse",
-     "name": "Pfaffenweiherweg",
-     "ortsteil": "Endenich",
-     "stadtbezirk": "Bonn",
-     "lon": 7.0710231,
-     "lat": 50.7328523,
-     "stage": "A",
-     "method": "oparl_location",
-     "confidence": "hoch",
-     "evidence": "Pfaffenweiherweg, 53229 Bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/locations/23011",
-     "source": "oparl-bonn"
-    }
-   ],
-   "plans": [
-    {
-     "nr": "6421-1",
-     "evidence": "Bebauungsplanverfahrens Nr. 6421-1",
-     "match": "nicht_im_datensatz",
-     "names": [],
-     "area": false
-    }
-   ],
-   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2022560",
-   "stand": "offen",
-   "themes": [
-    {
-     "theme": "bauen",
-     "method": "stichwort",
-     "evidence": "bebauungsplan",
-     "confidence": "niedrig"
-    }
-   ],
-   "parties": [
-    "Verwaltung"
-   ],
-   "steps": [
-    {
-     "typ": "initiierung",
-     "label": "Informationsbrief",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2022560",
-     "actors": [
-      "Verwaltung"
-     ],
-     "actors_status": "abgeleitet"
-    },
-    {
-     "typ": "vorbereitung",
-     "label": "Verwaltungsinterne Vorbereitung",
-     "status": "nicht_öffentlich",
-     "note": "vorbereitung"
-    },
-    {
-     "typ": "veroeffentlichung",
-     "label": "Datum der Vorlage",
-     "status": "belegt",
-     "date": "2025-04-24",
-     "source": "oparl-bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2022560",
-     "note": "datum"
-    },
-    {
-     "typ": "beratung",
-     "label": "Rat",
-     "role": "Kenntnisnahme",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
-    },
-    {
-     "typ": "beratung",
-     "label": "Hauptausschuss",
-     "role": "Kenntnisnahme",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
-    },
-    {
-     "typ": "beratung",
-     "label": "Bezirksvertretung Bonn",
-     "role": "Kenntnisnahme",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
-    }
-   ],
-   "soll": {
-    "verfahren": "mitteilung",
-    "sicherheit": "hoch",
-    "grund": "Vorlagenart „Informationsbrief“",
-    "passung": "passt",
-    "ist": [
-     "aus",
-     "bv",
-     "rat"
-    ],
-    "abweichung": []
-   },
-   "kurzfassung": {
-    "text": "Die Stadt Bonn lädt vom 14. bis 28. Mai 2025 zur Öffentlichkeitsbeteiligung zum Bebauungsplan „Universitäts-Campus Endenich“ ein. Im Ortsteil Endenich soll der bestehende Campus zu einem modernen Lehr- und Forschungsstandort mit studentischem Wohnen ausgebaut werden. Interessierte können sich online oder bei einer Veranstaltung am 15. Mai in der Campusmensa Poppelsdorf informieren und äußern.",
-    "modell": "mistral-large-latest",
-    "erzeugt": "2026-11-24"
    }
   },
   {

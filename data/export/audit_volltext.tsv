@@ -9156,7 +9156,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 231117	verortet	Hauptteil	volltext_strasse	Clemens-August-Platz	Poppelsdorf	niedrig	2
 231117	verortet	Hauptteil	volltext_strasse	Poppelsdorfer Allee	Südstadt	niedrig	1
 231117	verortet	Hauptteil	volltext_strasse	Poppelsdorfer Allee	Weststadt	niedrig	1
-231123	Liste (16 Ortsteile), nicht verortet	Hauptteil					
 231124	kein Ort						
 231128	kein Ort						
 231130	nur in Anlagen genannt, nicht verortet						
@@ -10274,6 +10273,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 232211-08	kein Ort						
 232211-09 ST	kein Ort						
 232212	kein Ort						
+232212-01 ST	kein Ort						
 232214	Titel ohne gemeinsamen Ort, nicht verortet						
 232218	kein Ort						
 232219	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -10431,6 +10431,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240046	kein Ort						
 240047	Titel ohne gemeinsamen Ort, nicht verortet						
 240048	nur in Anlagen genannt, nicht verortet						
+240048-01 ST	nur in Anlagen genannt, nicht verortet						
 240048-02 AA	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	niedrig	1
 240056	nur in Anlagen genannt, nicht verortet						
 240057	kein Ort						
@@ -12629,7 +12630,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242059	Titel ohne gemeinsamen Ort, nicht verortet						
 242063	kein Ort						
 242063-01 ST	kein Ort						
-242066	kein Ort						
 242067	kein Ort						
 242071	Titel ohne gemeinsamen Ort, nicht verortet						
 242072	kein Ort						
@@ -14953,6 +14953,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260302	Titel ohne gemeinsamen Ort, nicht verortet						
 260303	kein Ort						
 260305	kein Ort						
+260305-01 ST	kein Ort						
 260306	kein Ort						
 260307	kein Ort						
 260308	verortet	Hauptteil	volltext_stadtbezirk_name	Beuel		mittel	1
@@ -15831,6 +15832,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261082-03 AA	kein Ort						
 261082-04	kein Ort						
 261082-05 ST	kein Ort						
+261082-06 ST	kein Ort						
 261083	kein Ort						
 261087	verortet	Hauptteil	volltext_ortsteil_name	Graurheindorf	Graurheindorf	mittel	1
 261087-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Graurheindorf	Graurheindorf	mittel	1
@@ -16761,6 +16763,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261965	Titel ohne gemeinsamen Ort, nicht verortet						
 261969	kein Ort						
 261969-01 ST	kein Ort						
+261969-02 ST	kein Ort						
 261970	kein Ort						
 261970-01 ST	kein Ort						
 261971	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16835,6 +16838,11 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262064	nur in Anlagen genannt, nicht verortet						
 262064-01 ST	nur in Anlagen genannt, nicht verortet						
 262065	kein Ort						
+262066	verortet	Hauptteil	volltext_ortsteil_name	Oberkassel	Oberkassel	niedrig	1
+262066	verortet	Hauptteil	volltext_ortsteil_name	Ramersdorf	Ramersdorf	niedrig	1
+262066	verortet	Hauptteil	volltext_strasse	Friedrich-Ebert-Brücke	Bonn-Castell	niedrig	1
+262066	verortet	Hauptteil	volltext_strasse	Friedrich-Ebert-Brücke	Graurheindorf	niedrig	1
+262066	verortet	Hauptteil	volltext_strasse	Viktoriabrücke	Nordstadt	niedrig	1
 262070	nur in Anlagen genannt, nicht verortet						
 262072	Titel ohne gemeinsamen Ort, nicht verortet						
 262074	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16896,6 +16904,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262139	kein Ort						
 262140	verortet	Hauptteil	volltext_strasse	Friedrichstraße	Bonn-Zentrum	niedrig	1
 262143	Titel ohne gemeinsamen Ort, nicht verortet						
+262145	nur in Anlagen genannt, nicht verortet						
 262153	kein Ort						
 262154	kein Ort						
 262154-01 ST	kein Ort						
@@ -16948,6 +16957,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262221	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Holtorf	niedrig	1
 262221	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Ramersdorf	niedrig	1
 262222	Titel ohne gemeinsamen Ort, nicht verortet						
+262223	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 262224	kein Ort						
 262226	kein Ort						
 262227	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16972,6 +16982,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262262	verortet	Hauptteil	volltext_ortsteil_name	Röttgen	Röttgen	mittel	1
 262262	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	mittel	1
 262262	verortet	Hauptteil	volltext_ortsteil_name	Ückesdorf	Ückesdorf	mittel	1
+262264	nur in Anlagen genannt, nicht verortet						
+262265	nur in Anlagen genannt, nicht verortet						
 262267	Titel ohne gemeinsamen Ort, nicht verortet						
 262270	kein Ort						
 262273	kein Ort						
