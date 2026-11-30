@@ -3140,6 +3140,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung teilt mit, dass sie zur Gefahrenstelle für Radfahrer am Ende des Radschutzstreifens an der Endenicher Allee noch nicht abschließend abstimmen konnte. Wegen der Sperrung der Nordbrücke ist ein Ortstermin bisher nicht möglich. Die Verwaltung will diesen schnellstmöglich durchführen und danach Stellung nehmen.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-30"
    }
   },
   {
@@ -3528,6 +3533,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung nimmt Stellung zu einem Antrag der Grünen Bezirksfraktion zu Baumschäden in der Siemensstraße, Auf dem Hügel und am Meßdorfer Feld. Wird der Antrag angenommen, prüft die Verwaltung, ob und wann eine Neupflanzung im Euskirchener Bahnweg und eine Verstärkung des Grünbewuchses umgesetzt werden können, sofern entsprechende Haushaltsmittel verfügbar sind.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-11-30"
    }
   },
   {

@@ -13167,7 +13167,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Samansstraße	Küdinghoven	mittel	7
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Vinzenzstraße	Pützchen/Bechlinghoven	mittel	1
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Wehrhausweg	Küdinghoven	mittel	11
-252646	kein Ort						
 252646-01 ST	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 252647	Titel ohne gemeinsamen Ort, nicht verortet						
 252648	verortet	Hauptteil	volltext_ortsteil_name	Auerberg	Auerberg	niedrig	1
@@ -15705,7 +15704,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260970	kein Ort						
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Argelanderstraße	Südstadt	niedrig	1
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Ermekeilstraße	Südstadt	niedrig	1
-260971	kein Ort						
 260971-01 ST	kein Ort						
 260972	nur in Anlagen genannt, nicht verortet						
 260974	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -15719,6 +15717,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260979-03 AA	kein Ort						
 260982	kein Ort						
 260982-01 ST	kein Ort						
+260983	kein Ort						
 260983-01 ST	kein Ort						
 260984	kein Ort						
 260984-01 ST	kein Ort						
@@ -15804,6 +15803,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261052	kein Ort						
 261052-01 AA	kein Ort						
 261052-02 AA	kein Ort						
+261052-03 AA	kein Ort						
 261055	nur in Anlagen genannt, nicht verortet						
 261055-01 AA	kein Ort						
 261055-03 AA	kein Ort						
@@ -15951,6 +15951,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261190	kein Ort						
 261190-01 AA	kein Ort						
 261190-02 ST	kein Ort						
+261191	Titel ohne gemeinsamen Ort, nicht verortet						
 261192	nur in Anlagen genannt, nicht verortet						
 261194	kein Ort						
 261195	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16059,6 +16060,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261243	verortet	Hauptteil	volltext_strasse	Herbert-Wehner-Platz	Hochkreuz	niedrig	1
 261244	kein Ort						
 261245	kein Ort						
+261247	Titel ohne gemeinsamen Ort, nicht verortet						
 261250	kein Ort						
 261251	verortet	Hauptteil	volltext_ortsteil_adjektiv	Mehlem	Mehlem	mittel	1
 261252	kein Ort						

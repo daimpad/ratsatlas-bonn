@@ -51,10 +51,12 @@
     <li>Sitzungen und Ergebnisse, die OParl-Lite (noch) nicht verknüpft.</li></ul>
     <p class="hint">Abweichungen zwischen Regel und Ablauf sind Befunde, keine Bewertung.</p></details>`;
   // Startfenster „Los geht's“ im Vorgang, solange keine Vorlage gewählt ist; die Tour steht in site/tour.js
-  const INTRO = (offen) => `<div class="intro">
+  // Reihenfolge (Entscheidung des Auftraggebers 30.11.2026): zuerst „Aktuell in Bonn“, danach Leitsatz, Tour und
+  // Einfache Sprache
+  const INTRO = (offen) => `${aktuellHtml(offen)}<div class="intro">
     <p class="intro-lead">Was Rat und Bezirksvertretungen der Stadt Bonn beraten – wo, wann, wer und mit welchem Geld.</p>
     <button type="button" class="btn btn-cta tour-cta" data-tour><span class="tour-cta-dot" aria-hidden="true"></span>Tour durch alle Funktionen</button>
-    <p><a href="einfach/">Der Ratsatlas in Einfacher Sprache</a></p></div>${aktuellHtml(offen)}${LIMITS}`;
+    <p><a href="einfach/">Der Ratsatlas in Einfacher Sprache</a></p></div>${LIMITS}`;
   // Block „Aktuell“ im Startfenster (Entscheidungen des Auftraggebers 17.11.2026): zwei Karten, je drei nächste
   // Sitzungen (Datumskachel, Tagesordnung als Symbol) und neue Vorlagen (Titel höchstens zwei Zeilen, Art und Ort als
   // Chips) aus index.json (pipeline/export._aktuell); auf dem Telefon eingeklappt, außer beim Weg über „Aktuell in Bonn“
@@ -93,8 +95,9 @@
     return `<details class="aktuell" id="aktuell"${offen || !MOBILE.matches ? " open" : ""}><summary>Aktuell in Bonn${stand ? ` <span class="akt-stand">Stand ${stand}</span>` : ""}</summary>
       ${s ? `<section class="akt-card akt-card-sitzungen">${kopf("i-calendar", "Nächste Sitzungen")}<ul class="akt-list">${s}</ul>
         ${videoZeile(a.video)}
-        ${zeit ? '<p class="akt-more"><button type="button" class="link-btn" data-open-termine>Alle Termine →</button></p>' : ""}</section>` : ""}
-      ${v ? `<section class="akt-card akt-card-neu">${kopf("i-doc", "Neu eingereicht", "ganz Bonn")}<ul class="akt-list">${v}</ul></section>` : ""}</details>`;
+        <a class="btn btn-soft akt-cta" href="naechste-sitzungen/">Alle Sitzungen der nächsten 8&nbsp;Wochen&nbsp;→</a></section>` : ""}
+      ${v ? `<section class="akt-card akt-card-neu">${kopf("i-doc", "Neu eingereicht", "ganz Bonn")}<ul class="akt-list">${v}</ul>
+        <a class="btn btn-soft akt-cta" href="neu-eingereicht/">Alle neuen Vorlagen der letzten 30&nbsp;Tage&nbsp;→</a></section>` : ""}</details>`;
   }
   const $ = (s) => document.querySelector(s);
   // Metaangaben eingeklappt (Entscheidung des Auftraggebers 10.11.2026; wie pipeline/akkordeon.py): Quellen, Regeln,
@@ -2307,7 +2310,6 @@
       if (p) select(p); else if (ref.dataset.area) openGlobal(ref.dataset.openRef, ref.dataset.area); else window.risKarte.open(ref.dataset.openRef);
       return;
     }
-    if (e.target.closest("[data-open-termine]") && zeit) { setPanel("panel-termine", true); showTermine(); focusPanel("panel-termine"); return; }
     const erk = e.target.closest(".erkl-btn");
     if (erk) {
       const open = erk.getAttribute("aria-expanded") !== "true";
