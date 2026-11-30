@@ -1,0 +1,35 @@
+{
+ "abruf": "2026-11-30T06:59:34+00:00",
+ "dateien": [
+  {
+   "rolle": "seite",
+   "url": "https://opendata.bonn.de/search/type/dataset",
+   "datei": "dataset.html",
+   "bytes": 44361,
+   "typ": "text/html; charset=utf-8",
+   "sha256": "36fcbbfe79080f4bd88bcc99746f11637fa1a8d0fd13ea14e6dfc6c7aa3386c4"
+  },
+  {
+   "rolle": "seite",
+   "url": "https://opendata.bonn.de/search/type/dataset",
+   "datei": "dataset.html",
+   "bytes": 44361,
+   "typ": "text/html; charset=utf-8",
+   "sha256": "36fcbbfe79080f4bd88bcc99746f11637fa1a8d0fd13ea14e6dfc6c7aa3386c4"
+  }
+ ],
+ "fehler": [
+  {
+   "url": "https://stadtplan.bonn.de/geojson?OD=4873",
+   "fehler": "keine Flächen in der Antwort"
+  },
+  {
+   "url": "https://stadtplan.bonn.de/geojson?OD=4874",
+   "fehler": "keine Flächen in der Antwort"
+  },
+  {
+   "url": "https://wahlen.bonn.de/wahlen/KW2025/05314000/praesentation/opendata.html",
+   "fehler": "https://wahlen.bonn.de/wahlen/KW2025/05314000/praesentation/opendata.html: <urlopen error [Errno 110] Connection timed out>"
+  }
+ ]
+}
