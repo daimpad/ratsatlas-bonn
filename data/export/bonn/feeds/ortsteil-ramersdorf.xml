@@ -3,19 +3,11 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-ramersdorf</id>
 <title>Ratsatlas Bonn – Ramersdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Ramersdorf</subtitle>
-<updated>2026-11-29T00:00:00Z</updated>
+<updated>2026-11-28T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-ramersdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030639#vorlage</id>
-<title>Neue Vorlage 262129-01 ST: Beleuchtung der Rad- und Fußwege zur Südbrücke</title>
-<updated>2026-11-29T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#262129-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030639"/>
-<summary>Stellungnahme der Verwaltung · federführend: 66 Tiefbauamt · Stand: offen</summary>
-</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030228#vorlage</id>
 <title>Neue Vorlage 262066: Einreichung von vier Förderanträgen zum Förderaufruf "Digitale Mobilitätslösungen zur Minderung der Verkehrs- und Umweltbelastung nach der Vollsperrung der Rheinbrücke Bonn-Nord" des Bundesverkehrsministeriums</title>
@@ -62,7 +54,7 @@
 <updated>2026-11-05T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#262095"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030283"/>
-<summary>Mitteilungsvorlage · federführend: II-1 Stabsstelle Konferenzzentrum/Beethovenhalle · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: II-1 Stabsstelle Konferenzzentrum/Beethovenhalle · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030092#vorlage</id>
@@ -150,7 +142,7 @@
 <updated>2026-09-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#261604-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029171"/>
-<summary>Stellungnahme der Verwaltung · federführend: 04 Gleichstellungsbeauftragte · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 04 Gleichstellungsbeauftragte · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zur „Stillfreundlichen Kommune“. Sie teilt mit, dass die Stillräume im Haus der Bildung und im Dienstleistungszentrum gut angenommen werden, Nutzungszahlen aber nicht erhoben werden. Weitere Räume sind am Propsthof, in der Oberkasseler Straße und in der Poststraße geplant.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028588#vorlage</id>
@@ -807,5 +799,13 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#222504-05%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026064"/>
 <summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke beantragt in einem Änderungsantrag, das Pilotprojekt Eigenreinigung an Grundschulen und Kitas fortzuführen und auf vier weitere Einrichtungen auszuweiten. Die Arbeitsverträge sollen entfristet und mit höheren Stundenzahlen bis zur Vollzeit angeboten werden.</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2026064#beratung-2026-03-17-Betriebsausschuss%20SGB</id>
+<title>Betriebsausschuss SGB: „ohne Votum“ – 222504-05 AA Änderungsantrag Linke: Pilotprojekt Eigenreinigung Antrag zur Vorlage 222504</title>
+<updated>2026-03-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#222504-05%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026064"/>
+<summary>Empfehlung am 2026-03-17; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

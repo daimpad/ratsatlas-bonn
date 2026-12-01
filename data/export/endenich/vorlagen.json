@@ -102,10 +102,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "6.7.1",
+     "result": "abgelehnt",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [
@@ -135,7 +135,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030705",
-   "stand": "offen",
+   "stand": "in Beratung",
    "themes": [
     {
      "theme": "umwelt",
@@ -187,8 +187,10 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "6.7.1",
+     "result": "abgelehnt",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
     }
    ],
    "soll": {
@@ -533,10 +535,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "1.12",
+     "result": "vertagt",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [],
@@ -587,7 +589,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030316",
-   "stand": "offen",
+   "stand": "in Beratung",
    "themes": [
     {
      "theme": "umwelt",
@@ -643,8 +645,11 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "1.12",
+     "result": "vertagt",
+     "stand": "beraten",
+     "result_source": "oparl-lite",
+     "schleife": true
     }
    ],
    "soll": {
@@ -692,15 +697,15 @@
      "position": 0,
      "role": "Entscheidung",
      "authoritative": 1,
-     "meeting_id": null,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/2005620",
      "gremium": "Bezirksvertretung Bonn",
-     "meeting": null,
-     "start_date": null,
-     "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "meeting": "Sitzung der Bezirksvertretung Bonn",
+     "start_date": "2026-11-24T16:00:00.000Z",
+     "cancelled": 0,
+     "number": "6.59",
+     "result": "ungeändert beschlossen - mit Protokollnotiz",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [],
@@ -723,7 +728,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030064",
-   "stand": "offen",
+   "stand": "entschieden",
    "themes": [
     {
      "theme": "verkehr",
@@ -768,9 +773,19 @@
      "role": "Entscheidung",
      "status": "belegt",
      "source": "oparl-bonn",
-     "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "date": "2026-11-24",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "6.59",
+     "result": "ungeändert beschlossen - mit Protokollnotiz",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
+    },
+    {
+     "typ": "vollzug",
+     "label": "Umsetzung durch die Verwaltung",
+     "status": "unklar",
+     "note": "vollzug"
     }
    ],
    "soll": {
@@ -1190,10 +1205,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "6.6.1",
+     "result": "zur Kenntnis genommen",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [
@@ -1251,7 +1266,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029709",
-   "stand": "offen",
+   "stand": "beraten, ohne Entscheidung",
    "themes": [
     {
      "theme": "verkehr",
@@ -1297,8 +1312,10 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "6.6.1",
+     "result": "zur Kenntnis genommen",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
     }
    ],
    "soll": {
@@ -1690,10 +1707,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "6.15.5",
+     "result": "geändert beschlossen",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [
@@ -1723,7 +1740,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029745",
-   "stand": "offen",
+   "stand": "entschieden",
    "themes": [
     {
      "theme": "verkehr",
@@ -1763,8 +1780,16 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "6.15.5",
+     "result": "geändert beschlossen",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
+    },
+    {
+     "typ": "vollzug",
+     "label": "Umsetzung durch die Verwaltung",
+     "status": "unklar",
+     "note": "vollzug"
     }
    ],
    "soll": {
@@ -1816,10 +1841,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "6.15.6",
+     "result": "geändert beschlossen",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [
@@ -1849,7 +1874,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029749",
-   "stand": "offen",
+   "stand": "entschieden",
    "themes": [
     {
      "theme": "verkehr",
@@ -1889,8 +1914,16 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "6.15.6",
+     "result": "geändert beschlossen",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
+    },
+    {
+     "typ": "vollzug",
+     "label": "Umsetzung durch die Verwaltung",
+     "status": "unklar",
+     "note": "vollzug"
     }
    ],
    "soll": {
@@ -1942,10 +1975,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "6.29",
+     "result": "bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [],
@@ -1968,7 +2001,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029726",
-   "stand": "offen",
+   "stand": "in Beratung",
    "themes": [
     {
      "theme": "verkehr",
@@ -2008,8 +2041,11 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "6.29",
+     "result": "bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt",
+     "stand": "beraten",
+     "result_source": "oparl-lite",
+     "schleife": true
     }
    ],
    "soll": {
@@ -2359,15 +2395,15 @@
      "position": 0,
      "role": "Entscheidung",
      "authoritative": 1,
-     "meeting_id": null,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/2005620",
      "gremium": "Bezirksvertretung Bonn",
-     "meeting": null,
-     "start_date": null,
-     "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "meeting": "Sitzung der Bezirksvertretung Bonn",
+     "start_date": "2026-11-24T16:00:00.000Z",
+     "cancelled": 0,
+     "number": "6.27",
+     "result": "bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [],
@@ -2390,7 +2426,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029456",
-   "stand": "offen",
+   "stand": "in Beratung",
    "themes": [
     {
      "theme": "verkehr",
@@ -2435,9 +2471,14 @@
      "role": "Entscheidung",
      "status": "belegt",
      "source": "oparl-bonn",
-     "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "date": "2026-11-24",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "6.27",
+     "result": "bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt",
+     "stand": "beraten",
+     "result_source": "oparl-lite",
+     "schleife": true
     }
    ],
    "soll": {
@@ -2857,10 +2898,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "6.7",
+     "result": "ungeändert beschlossen - mit Maßgabe",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [
@@ -2964,8 +3005,10 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "6.7",
+     "result": "ungeändert beschlossen - mit Maßgabe",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
     }
    ],
    "soll": {
@@ -7792,8 +7835,8 @@
      "meeting": "Sitzung der Bezirksvertretung Bonn",
      "start_date": "2026-06-23T15:00:00.000Z",
      "cancelled": 0,
-     "number": "6.8",
-     "result": "bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt",
+     "number": "6.6",
+     "result": "erledigt durch Stellungnahme der Verwaltung",
      "public": 1,
      "status": "beraten"
     }
@@ -7865,7 +7908,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2026718",
-   "stand": "in Beratung",
+   "stand": "entschieden",
    "themes": [
     {
      "theme": "verkehr",
@@ -7916,11 +7959,10 @@
      "date": "2026-06-23",
      "date_status": "abgeleitet",
      "date_source": "oparl-lite",
-     "number": "6.8",
-     "result": "bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt",
+     "number": "6.6",
+     "result": "erledigt durch Stellungnahme der Verwaltung",
      "stand": "beraten",
-     "result_source": "oparl-lite",
-     "schleife": true
+     "result_source": "oparl-lite"
     },
     {
      "typ": "folgevorlage",

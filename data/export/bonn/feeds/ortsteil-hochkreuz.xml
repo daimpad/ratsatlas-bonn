@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-hochkreuz</id>
 <title>Ratsatlas Bonn – Hochkreuz</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Hochkreuz</subtitle>
-<updated>2026-11-24T00:00:00Z</updated>
+<updated>2026-11-25T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-hochkreuz.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:hochkreuz"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029639#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „weitere Lesung erforderlich“ – 261775-01 ST FDP-Prüfauftrag: Oberirdische Zisternen als Sofortmaßnahme zur Wasserversorgung von Parks und als Löschwasserreserve</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:hochkreuz#261775-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029639"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030131#vorlage</id>
 <title>Neue Vorlage 262024: Fortschritte in der Klimaanpassung</title>
@@ -30,7 +38,7 @@
 <updated>2026-11-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:hochkreuz#262075"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030239"/>
-<summary>Beschlussvorlage: Einleitung · federführend: 33 Bürgerdienste · Stand: offen</summary>
+<summary>Beschlussvorlage: Einleitung · federführend: 33 Bürgerdienste · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029124#beratung-2026-11-05-Hauptausschuss</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:hochkreuz#231972-04%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2015697"/>
 <summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die FDP- und BBB-Fraktion beantragen, die Planungsräume für Kindertagesstätten in Bonn neu zu gliedern. Die Verwaltung soll mit Kitas und Grundschulen zusammenarbeiten, um reale Einzugsgebiete zu ermitteln. Die Änderungen sollen in den Bedarfsplan 2023–2027 eingearbeitet werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2015697#beratung-2024-01-24-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „ohne Votum“ – 231972-04 AA FDP u. BBB - Kindertagesstättenbedarfsplan 2023 - 2027 Antrag zur Vorlage 231972</title>
-<updated>2024-01-24T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:hochkreuz#231972-04%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2015697"/>
-<summary>Anhörung am 2024-01-24; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

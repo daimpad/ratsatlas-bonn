@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-heiderhof</id>
 <title>Ratsatlas Bonn – Heiderhof</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Heiderhof</subtitle>
-<updated>2026-11-28T00:00:00Z</updated>
+<updated>2026-11-30T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-heiderhof.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030583#vorlage</id>
+<title>Neue Vorlage 260581-01 ST: Grüne-Antrag: Goldbergweg</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#260581-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030583"/>
+<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030365#vorlage</id>
 <title>Neue Vorlage 262137: Umgestaltung des Sportplatzes Heiderhof</title>
@@ -110,7 +118,7 @@
 <updated>2026-08-31T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#231014-06"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029162"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion fragt in einer Großen Anfrage nach dem Stand der Überarbeitung des Konzepts für den Sportplatz auf dem Heiderhof. Sie möchte außerdem wissen, wie weit die Prüfungen zum Umkleidegebäude, die Ausschreibung für die Generalplanung, die Personal- und Finanzplanung sowie die Bürgerinformationsveranstaltung gediehen sind.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028609#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#252387-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2023129"/>
 <summary>Entscheidung am 2025-07-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2020978#beratung-2025-07-08-Ausschuss%20f%C3%BCr%20Wohnen%2C%20Planung%20und%20Bauen</id>
-<title>Ausschuss für Wohnen, Planung und Bauen: „geändert beschlossen“ – 252387 Frühzeitige Beteiligung der Öffentlichkeit gemäß § 3 Abs. 1 BauGB für die Aufstellung des Bebauungsplanes Nr. 6914-1 „Akazienweg“ im Stadtbezirk Bad Godesberg, Ortsteil Heiderhof</title>
-<updated>2025-07-08T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#252387"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2020978"/>
-<summary>Entscheidung am 2025-07-08; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

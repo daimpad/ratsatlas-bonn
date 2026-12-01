@@ -12670,7 +12670,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242127-04 ST	kein Ort						
 242128	Titel ohne gemeinsamen Ort, nicht verortet						
 242129	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
-242130	kein Ort						
 242130-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Ippendorf	Ippendorf	niedrig	1
 242130-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	niedrig	1
 242131	kein Ort						
@@ -13167,6 +13166,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Samansstraße	Küdinghoven	mittel	7
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Vinzenzstraße	Pützchen/Bechlinghoven	mittel	1
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Wehrhausweg	Küdinghoven	mittel	11
+252646	kein Ort						
 252646-01 ST	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 252647	Titel ohne gemeinsamen Ort, nicht verortet						
 252648	verortet	Hauptteil	volltext_ortsteil_name	Auerberg	Auerberg	niedrig	1
@@ -15203,6 +15203,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260504-08 AA	kein Ort						
 260504-09 ST	kein Ort						
 260504-10 ST	kein Ort						
+260504-11 ST	kein Ort						
 260505	verortet	Hauptteil	volltext_strasse	Oxfordstraße	Bonn-Zentrum	niedrig	1
 260512	verortet	Hauptteil	volltext_ortsteil_adjektiv	Oberkassel	Oberkassel	niedrig	1
 260514	kein Ort						
@@ -15704,6 +15705,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260970	kein Ort						
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Argelanderstraße	Südstadt	niedrig	1
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Ermekeilstraße	Südstadt	niedrig	1
+260971	kein Ort						
 260971-01 ST	kein Ort						
 260972	nur in Anlagen genannt, nicht verortet						
 260974	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16599,6 +16601,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261791-02 AA	kein Ort						
 261791-03 AA	verortet	Hauptteil	volltext_stadtbezirk_adjektiv	Bad Godesberg		niedrig	1
 261791-04 AA	verortet	Hauptteil	volltext_stadtbezirk_name	Bad Godesberg		mittel	1
+261791-05 AA	kein Ort						
 261792	verortet	Hauptteil	volltext_strasse	Römerstraße	Bonn-Castell	mittel	1
 261792	verortet	Hauptteil	volltext_strasse	Römerstraße	Graurheindorf	mittel	1
 261792-01 ST	verortet	Hauptteil	volltext_strasse	Niederkasseler Straße	Geislar	mittel	1
@@ -16893,6 +16896,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262129	verortet	Hauptteil	volltext_strasse+kreuzung	Joseph-Schumpeter-Allee	Ramersdorf	mittel	1
 262129	verortet	Hauptteil	volltext_strasse+kreuzung	Landgrabenweg	Ramersdorf	mittel	2
 262129	verortet	Hauptteil	volltext_strasse+kreuzung	Oberkasseler Ufer	Oberkassel	mittel	1
+262129-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Landgrabenweg	Limperich	mittel	1
+262129-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Rhenusallee	Limperich	mittel	1
 262130	kein Ort						
 262131	kein Ort						
 262131-01 ST	kein Ort						
@@ -16908,6 +16913,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262153	kein Ort						
 262154	kein Ort						
 262154-01 ST	kein Ort						
+262155	kein Ort						
 262156	Titel ohne gemeinsamen Ort, nicht verortet						
 262159	Titel ohne gemeinsamen Ort, nicht verortet						
 262163	kein Ort						
@@ -16931,6 +16937,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262172-01 ST	kein Ort						
 262174	verortet	Hauptteil	volltext_strasse+kreuzung	Ettenhausener Straße	Holzlar	mittel	2
 262174	verortet	Hauptteil	volltext_strasse+kreuzung	Rodeweg	Holzlar	mittel	1
+262174-01 ST	kein Ort						
 262174-02 AA	kein Ort						
 262178	kein Ort						
 262179	kein Ort						
@@ -16990,3 +16997,5 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262274	Titel ohne gemeinsamen Ort, nicht verortet						
 262276	Titel ohne gemeinsamen Ort, nicht verortet						
 262295	kein Ort						
+262296	kein Ort						
+262299	kein Ort						
