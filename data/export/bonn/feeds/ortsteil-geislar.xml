@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-geislar</id>
 <title>Ratsatlas Bonn – Geislar</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Geislar</subtitle>
-<updated>2026-11-25T00:00:00Z</updated>
+<updated>2026-11-26T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-geislar.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029348#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
+<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „ohne Votum“ – 261700 Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261700"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029348"/>
+<summary>Empfehlung am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030716#vorlage</id>
 <title>Neue Vorlage 261700-06 AA: BSW/SBI-Gruppe Änderungsantrag: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
@@ -15,6 +23,14 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261700-06%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030716"/>
 <summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029348#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „ohne Votum“ – 261700 Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261700"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029348"/>
+<summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030680#vorlage</id>
@@ -62,7 +78,7 @@
 <updated>2026-10-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261792-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029739"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass sie verschiedene Flächen für Park&amp;Ride an der Nordbrücke untersucht hat. Die Fläche an der Siegaue wird nicht erweitert, während die Parkplatzfläche des Römerbades außerhalb der Freibad-Saison als Umstiegspunkt geprüft wird. Weitere geeignete Flächen in der Nähe der Nordbrücke wurden nicht identifiziert.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029679#beratung-2026-10-14-Bezirksvertretung%20Beuel</id>
@@ -86,7 +102,7 @@
 <updated>2026-10-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261700-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029804"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, die Gebührenkalkulation für das Friedhofs- und Bestattungswesen 2027 zu vertagen. Die Verwaltung soll ein neues Gebührenmodell erstellen, bei dem die Gebühren höchstens um 30 Prozent, in wenigen Fällen um 40 Prozent steigen. Außerdem soll es ermäßigte Preise für Inhaberinnen und Inhaber des Bonn-Ausweises geben.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029804#beratung-2026-10-08-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
@@ -113,20 +129,12 @@
 <summary>Empfehlung am 2026-10-08; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029348#beratung-2026-10-08-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
-<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „ohne Votum“ – 261700 Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
-<updated>2026-10-08T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261700"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029348"/>
-<summary>Empfehlung am 2026-10-08; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029679#vorlage</id>
 <title>Neue Vorlage 261466-02 ST: Grüne Große Anfrage: Sachstand zur Einrichtung einer zusätzliche Bushaltestelle an der Kreuzung Niederkasseler Straße/Liestraße</title>
 <updated>2026-10-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261466-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029679"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung berichtet über die Prüfung einer Bushaltestelle an der Kreuzung Niederkasseler Straße/Liestraße. Der Standort liegt 500 Meter von Geislar entfernt, der Nahverkehrsplan erlaubt aber nur 400 Meter Fußweg, daher ist die Haltestelle nicht vorgesehen. Die geforderte Bedarfsermittlung für die Buslinien 551 und 117 ist abgeschlossen und wurde vorgelegt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029349#vorlage</id>
@@ -151,14 +159,6 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261700"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029348"/>
 <summary>Beschlussvorlage · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029348#beratung-2026-09-30-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
-<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „ohne Votum“ – 261700 Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
-<updated>2026-09-30T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261700"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029348"/>
-<summary>Empfehlung am 2026-09-30; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028540#beratung-2026-09-09-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>

@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-friesdorf</id>
 <title>Ratsatlas Bonn – Friesdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Friesdorf</subtitle>
-<updated>2026-11-26T00:00:00Z</updated>
+<updated>2026-12-01T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-friesdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030815#vorlage</id>
+<title>Neue Vorlage 262018-01 AA: Volt-Änderungsantrag zu Neubau von zwei 4-gruppigen Kindertagesstätten in der Neckarstraße und Margaretenstraße und einer Mensa für die Servatiusschule Antrag zur Vorlage 262018</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262018-01%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030815"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030080#vorlage</id>
 <title>Neue Vorlage 220380-06 ST: CDU-Antrag: Bauliche Umgestaltung des Kreuzungsbereiches Hochkreuzallee/Klufterstraße/Friesdorfer Straße durch Gehwegaufweitungen an den Querungsbereichen des Fußverkehrs</title>
@@ -214,7 +222,7 @@
 <updated>2026-10-13T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#220380-05"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029874"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU-Fraktion beantragt, dass die Verwaltung die bauliche Umgestaltung der Kreuzung Hochkreuzallee/Klufterstraße/Friesdorfer Straße mit Gehwegaufweitungen und Begrünung weiterverfolgt und alle nötigen Untersuchungen durchführt. Dabei soll die Sicherheit der Fußgängerinnen und Fußgänger erste Priorität haben und die Rechts-vor-Links-Regelung beibehalten werden. Außerdem sollen Möglichkeiten zur Kostensenkung und Fördermittel geprüft sowie eine genaue Kostenaufstellung erstellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029638#vorlage</id>
@@ -222,7 +230,7 @@
 <updated>2026-10-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261829"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029638"/>
-<summary>Dringlichkeitsentscheidung BV · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung</summary>
+<summary>Dringlichkeitsentscheidung BV · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Dringlichkeitsentscheidung der Bezirksbürgermeisterin wird genehmigt: Auf dem Grundstück an der Eltviller Straße in Bonn darf ein Feld-Ahorn gefällt werden, weil er den Bau behindert. Nach dem Bau muss ein neuer Baum mit 20 bis 25 cm Stammumfang gepflanzt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029442#vorlage</id>
@@ -246,7 +254,7 @@
 <updated>2026-09-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261256-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029286"/>
-<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der AfD-Fraktion zur Videoüberwachung in Bonner Freibädern. In den Freibädern Friesdorf, Ennertbad, Römerbad und Rüngsdorf sind die Anlagen installiert, aber noch nicht in Betrieb, weil datenschutzrechtliche Abstimmungen noch laufen. Die Kosten für Anschaffung und Installation liegen bei 12.845,37 Euro; Fragen zur Wirksamkeit können erst nach dem Start beantwortet werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028534#beratung-2026-09-08-Betriebsausschuss%20SGB</id>
@@ -278,7 +286,7 @@
 <updated>2026-09-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281-08%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029276"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, dass der Rat bis zur Entscheidung über das Bürgerbegehren zum Melbbad keine Entscheidung trifft und keine Maßnahmen einleitet, die dem Begehren entgegenstehen, sofern der Antrag angenommen wird. Die Verwaltung soll neun Fragen zu den Kosten des Melbbads beantworten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029225#vorlage</id>
@@ -286,7 +294,7 @@
 <updated>2026-09-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281-07%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029225"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU-Fraktion beantragt, dass die Verwaltung vor einer möglichen Übertragung der Betriebsführung von Schwimmbädern an Dritte verschiedene Informationen vorlegt. Dazu gehören finanzielle Vorteile, organisatorische Voraussetzungen, ein Betriebskonzept mit Rückfallklausel sowie die Klärung von Sanierungskosten für das Panoramabad Rüngsdorf, das Freibad Friesdorf und die Bad Godesberger Freibäder. Auch für die Bodelschwingschule soll geprüft werden, ob andere private Betreiber Interesse haben.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029225#beratung-2026-09-02-Bezirksvertretung%20Bad%20Godesberg</id>
@@ -798,14 +806,6 @@
 <updated>2026-04-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#231127-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2014477"/>
-<summary>Entscheidung am 2026-04-22; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2013268#beratung-2026-04-22-Bezirksvertretung%20Bad%20Godesberg</id>
-<title>Bezirksvertretung Bad Godesberg: „erledigt durch Stellungnahme der Verwaltung“ – 220469-03 AA Grüne-AA: Verbesserung der Verkehrssituation im Bereich Bernkasteler Straße bis Friesdorfer Straße Antrag zur Vorlage 220469</title>
-<updated>2026-04-22T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#220469-03%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2013268"/>
 <summary>Entscheidung am 2026-04-22; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

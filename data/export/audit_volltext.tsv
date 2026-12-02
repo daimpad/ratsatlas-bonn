@@ -4997,6 +4997,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 211958-06	kein Ort						
 211958-07	kein Ort						
 211958-08 AA	kein Ort						
+211958-09 ST	kein Ort						
 211959	Titel ohne gemeinsamen Ort, nicht verortet						
 211961	Titel ohne gemeinsamen Ort, nicht verortet						
 211963	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -11833,9 +11834,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241177-06	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	niedrig	1
 241177-07 ST	kein Ort						
 241177-09 ST	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	mittel	3
-241177-10	verortet	Hauptteil	volltext_ortsteil_adjektiv	Lessenich/Meßdorf	Lessenich/Meßdorf	mittel	1
-241177-10	verortet	Hauptteil	volltext_strasse	Lambareneweg	Nordstadt	mittel	5
-241177-10	verortet	Hauptteil	volltext_strasse+ortsteil	Alfterer Straße	Dransdorf	mittel	4
 241177-11 ST	kein Ort						
 241177-12 AA	kein Ort						
 241177-13 AA	kein Ort						
@@ -12590,7 +12588,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241997-01 ST	verortet	Hauptteil	volltext_strasse	Adenauerallee	Südstadt	niedrig	1
 241997-01 ST	verortet	Hauptteil	volltext_strasse	Bornheimer Straße	Nordstadt	niedrig	1
 241998	kein Ort						
-241998-01 ST	kein Ort						
 242006	Titel ohne gemeinsamen Ort, nicht verortet						
 242009	Titel ohne gemeinsamen Ort, nicht verortet						
 242011	nur in Anlagen genannt, nicht verortet						
@@ -12670,6 +12667,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242127-04 ST	kein Ort						
 242128	Titel ohne gemeinsamen Ort, nicht verortet						
 242129	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
+242130	kein Ort						
 242130-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Ippendorf	Ippendorf	niedrig	1
 242130-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	niedrig	1
 242131	kein Ort						
@@ -12704,7 +12702,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242149-01 ST	kein Ort						
 242149-02 ST	kein Ort						
 242149-03	kein Ort						
-242151	kein Ort						
 242153	Titel ohne gemeinsamen Ort, nicht verortet						
 242155	Titel ohne gemeinsamen Ort, nicht verortet						
 242157	kein Ort						
@@ -15666,6 +15663,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260932-06	verortet	Hauptteil	volltext_strasse+kreuzung	Sankt Augustiner Straße	Beuel-Mitte	mittel	2
 260932-06	verortet	Hauptteil	volltext_strasse+kreuzung	Siegfried-Leopold-Straße	Beuel-Mitte	mittel	2
 260932-06	verortet	Hauptteil	volltext_strasse+kreuzung	Steinerstraße	Beuel-Mitte	mittel	1
+260932-08	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 260933	kein Ort						
 260933-01 ST	kein Ort						
 260933-02 ST	kein Ort						
@@ -16886,6 +16884,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262114	verortet	Hauptteil	volltext_ortsteil_name	Nordstadt	Nordstadt	niedrig	1
 262114	verortet	Hauptteil	volltext_ortsteil_name	Weststadt	Weststadt	niedrig	1
 262116	kein Ort						
+262116-01 ST	kein Ort						
 262117	nur in Anlagen genannt, nicht verortet						
 262119	kein Ort						
 262120	kein Ort						
@@ -16949,6 +16948,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262192	Titel ohne gemeinsamen Ort, nicht verortet						
 262193	nur in Anlagen genannt, nicht verortet						
 262193-01 ST	kein Ort						
+262193-02 ST	nur in Anlagen genannt, nicht verortet						
 262194	Titel ohne gemeinsamen Ort, nicht verortet						
 262195	Titel ohne gemeinsamen Ort, nicht verortet						
 262196	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16956,6 +16956,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262202	kein Ort						
 262203	kein Ort						
 262204	kein Ort						
+262205	nur in Anlagen genannt, nicht verortet						
 262211	Titel ohne gemeinsamen Ort, nicht verortet						
 262212	Titel ohne gemeinsamen Ort, nicht verortet						
 262213	kein Ort						
@@ -16985,6 +16986,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262251	kein Ort						
 262252	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Holtorf	niedrig	1
 262252	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Ramersdorf	niedrig	1
+262253	kein Ort						
 262262	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	niedrig	1
 262262	verortet	Hauptteil	volltext_ortsteil_name	Röttgen	Röttgen	mittel	1
 262262	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	mittel	1
