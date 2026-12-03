@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/thema/schule</id>
 <title>Ratsatlas Bonn – Schule und Bildung</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Schule und Bildung (Zuordnung abgeleitet)</subtitle>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/schule.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/schule-und-bildung/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030834#vorlage</id>
+<title>Neue Vorlage 261832-02 ST: Vertagungsbitte: Rechtsanspruch schulische Ganztagsbetreuung</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261832-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030834"/>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030769#vorlage</id>
 <title>Neue Vorlage 262116-01 ST: Kosten und Aufwand des IT Supports an Bonner Schulen</title>
@@ -62,7 +70,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262151-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030544"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030478#vorlage</id>
@@ -166,7 +174,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262151"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030397"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029381#vorlage</id>
@@ -486,7 +494,7 @@
 <updated>2026-10-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261832-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029894"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über den Rechtsanspruch auf schulische Ganztagsbetreuung an Bonner Grundschulen. Sie beantwortet Fragen zu Belegungszahlen, Finanzierung, Raum- und Personalsituation. Verlässliche Zahlen für dieses Schuljahr liegen noch nicht vor, allen anspruchsberechtigten Erstklässlern wurde jedoch ein OGS-Platz angeboten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029002#vorlage</id>
@@ -510,7 +518,7 @@
 <updated>2026-10-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dottendorf#261985"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030054"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/Grünen-Bezirksfraktion beantragt, dass das Städtische Gebäudemanagement prüft, welche Räume im Ortszentrum Dottendorf für das Schulmuseum geeignet sind, besonders die ehemaligen Büchereiräume auf der ersten Etage. Die Ergebnisse sollen der Bezirksvertretung vor den Haushaltsberatungen 2027 vorgelegt werden. Das Schulmuseum zieht nach den Herbstferien 2026 aus der Nikolausschule aus.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029914#vorlage</id>
@@ -518,7 +526,7 @@
 <updated>2026-10-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#253376-04"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029914"/>
-<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
+<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Der Stadtbetrieb SGB informiert über ein Treffen am 10.09.2026 zur Reinigung an städtischen Schulen in Bonn. Dabei ging es um Vandalismus in Sanitäranlagen und feste Termine für monatliche Intensivreinigungen. Für 2027 ist ein elektronisches Meldesystem geplant, außerdem wird ein Reinigungsroboter für Hallen geprüft.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030010#vorlage</id>
@@ -526,7 +534,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#253164-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030010"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen stellen eine Große Anfrage zum Schulwegplan für die Derletalschule. Sie fragen die Verwaltung, ob sie die Schule bereits kontaktiert hat, wie der aktuelle Stand ist und welche Maßnahmen zur Verkehrssicherheit geprüft werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029981#vorlage</id>
@@ -534,7 +542,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261879-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029981"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet Fragen zu verspäteter Busbegleitung im Schülerspezialverkehr. Es gibt keine vertraglich festgelegten Wartezeiten; die Fahrerin oder der Fahrer entscheidet nach kurzer Kulanzzeit über die Weiterfahrt, ohne Eltern oder Schule zu informieren. Ein Fall mit Problemen ist bekannt, eine systematische Erfassung ist nicht vorgesehen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029963#vorlage</id>
@@ -542,7 +550,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261776-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029963"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet in einer Stellungnahme Fragen zum Einsatz von Microsoft 365 an allen 89 städtischen Bonner Schulen, wo 4.392 kostenpflichtige Lizenzen für Lehrkräfte bestehen, und nennt die Kosten der Vorjahre. Außerdem informiert sie über das kostenfreie Landesangebot LOGINEO NRW, das 68 Schulen beantragt haben.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029960#vorlage</id>
@@ -550,7 +558,7 @@
 <updated>2026-10-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261777-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029960"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage zum Anmeldeverfahren an weiterführenden Schulen in Bonn. Sie teilt mit, dass Daten zu einzelnen Ablehnungen nicht erfasst werden und ein Zweitwunsch nicht abgefragt wird, weil danach kaum freie Plätze vorhanden sind. Sie informiert zudem über das Verfahren bei Überbelegung und die digitale Abwicklung über Schulbewerbung.de.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029958#vorlage</id>
@@ -558,7 +566,7 @@
 <updated>2026-10-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261932"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029958"/>
-<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
+<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung berichtet alle drei Monate über den Stand der Schulbaumaßnahmen. Grundlage ist die Prioritätenliste aus 2025. Der Bericht enthält wichtige Informationen und Details zu den einzelnen Projekten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029788#vorlage</id>
@@ -590,7 +598,7 @@
 <updated>2026-10-14T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#242092-09"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029897"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion stellt eine Große Anfrage zum geplanten Förderzentrum mit Schwerpunkt „Geistige Entwicklung“ und der Dreifachturnhalle mit Tribünen am Standort Rölsdorfstraße. Sie möchte wissen, welche Kosten, Finanzierungen und Förderungen dafür gelten und wie die Schülerbeförderung geregelt wird. Die Fraktion erkennt den Bedarf an, verlangt aber Antworten auf Fragen, die beim Ratsbeschluss am 24. September 2026 offen blieben.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029884#vorlage</id>
@@ -606,7 +614,7 @@
 <updated>2026-10-13T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261900"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029883"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen Ratsfraktion beantragt eine stadtweite Befragung von Eltern Bonner Drittklässler zum Bedarf an Gesamtschulplätzen. Die Verwaltung soll erfragen, ob Eltern eine Gesamtschule wünschen, auch wenn sie nicht in der Nähe liegt, und wo sie wohnen. Die Ergebnisse sollen dem Schulausschuss bis Ostern 2027 vorgelegt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029761#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#242092-06%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029203"/>
 <summary>Anregung am 2026-09-02; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029169#beratung-2026-09-02-Sportausschuss</id>
-<title>Sportausschuss: „ungeändert beschlossen“ – 261512-01 AA Grüner Änderungsantrag: Fortführung des Projektes „Sport- und Bewegungsförderung an Grundschulen“ im Schuljahr 2026/2027 Antrag zur Vorlage 261512</title>
-<updated>2026-09-02T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261512-01%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029169"/>
-<summary>Entscheidung am 2026-09-02; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

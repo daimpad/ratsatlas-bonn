@@ -3,18 +3,26 @@
 <id>tag:allris-bonn,2026:feed/vorlage/261389</id>
 <title>Vorlage 261389: Land.STRAT - Strategie zur Freiraum- und Landschaftsentwicklungsdynamik der Region Köln / Bonn</title>
 <subtitle>Verlauf der Vorlage 261389: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2026-09-29T00:00:00Z</updated>
+<updated>2026-09-30T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/261389.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261389"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028610#beratung-2026-09-30-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „zur Kenntnis genommen“ – 261389 Land.STRAT - Strategie zur Freiraum- und Landschaftsentwicklungsdynamik der Region Köln / Bonn</title>
+<updated>2026-09-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261389"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028610"/>
+<summary>Kenntnisnahme am 2026-09-30; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028610#beratung-2026-09-29-Ausschuss%20f%C3%BCr%20Planen%2C%20Bauen%20und%20Denkmalschutz</id>
 <title>Ausschuss für Planen, Bauen und Denkmalschutz: „zur Kenntnis genommen“ – 261389 Land.STRAT - Strategie zur Freiraum- und Landschaftsentwicklungsdynamik der Region Köln / Bonn</title>
 <updated>2026-09-29T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261389"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028610"/>
-<summary>Kenntnisnahme am 2026-09-29; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-09-29; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028610#vorlage</id>
@@ -22,6 +30,6 @@
 <updated>2026-08-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261389"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028610"/>
-<summary>Mitteilungsvorlage · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über die regionale Strategie Land.STRAT für Freiräume in der Region Köln/Bonn. Der Verein Region Köln/Bonn koordiniert den Prozess, an dem Bonn beteiligt ist. Die Strategie soll Freiräume langfristig sichern und ist kein formales Planwerk, sondern ein Orientierungsinstrument.</summary>
+<summary>Mitteilungsvorlage · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über die regionale Strategie Land.STRAT für Freiräume in der Region Köln/Bonn. Der Verein Region Köln/Bonn koordiniert den Prozess, an dem Bonn beteiligt ist. Die Strategie soll Freiräume langfristig sichern und ist kein formales Planwerk, sondern ein Orientierungsinstrument.</summary>
 </entry>
 </feed>

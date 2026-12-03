@@ -3,11 +3,27 @@
 <id>tag:allris-bonn,2026:feed/bezirk-beuel</id>
 <title>Ratsatlas Bonn – Stadtbezirk Beuel, ohne genaueren Ort</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Stadtbezirk Beuel, ohne genaueren Ort</subtitle>
-<updated>2026-12-01T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/bezirk-beuel.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030814#vorlage</id>
+<title>Neue Vorlage 262162-02 AA: Volt-Änderungsantrag zu Linke-Antrag: Errichtung zusätzlicher Trinkbrunnen im Stadtbezirk Beuel Antrag zur Vorlage 262162</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262162-02%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030814"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030677#vorlage</id>
+<title>Neue Vorlage 262161-01 ST: Stellungnahme zu Linke Große Anfrage: Veränderung der Verkehrsflüsse im Stadtbezirk Beuel infolge der Sperrung der A565 (Nordbrücke)</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262161-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030677"/>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030809#vorlage</id>
 <title>Neue Vorlage 262043-01 AA: CDU-SPD Kooperation: Förderung der Heimatpflege und des Brauchtums; hier: Gewährung von Zuschüssen an Heimat- und Brauchtumsvereine im Stadtbezirk Beuel für das Jahr 2026 Antrag zur Vorlage 262043</title>
@@ -182,7 +198,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030007"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion stellt eine Große Anfrage zum Hitzeschutz für wohnungslose Menschen. Sie fragt nach hitzebedingten Notfällen, dem Zugang zu kühlen Orten, der Vermittlung von Verhaltenstipps und dem Hitze-Aktionsplan 2027. Außerdem geht es um begrünte Haltestellen am Bahnhofsvorplatz Beuel und Wasserspiele im Stadtbezirk Beuel.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029669#vorlage</id>
@@ -791,21 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261339-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028663"/>
 <summary>Stellungnahme der Verwaltung · federführend: Bezirksverwaltungsstelle Bad Godesberg · Stand: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028607#vorlage</id>
-<title>Neue Vorlage 261164-02 ST: CDU-SPD-FDP: Planung einer zusätzlichen Sporthalle</title>
-<updated>2026-08-02T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261164-02%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028607"/>
-<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028493#vorlage</id>
-<title>Neue Vorlage 261342: Entsperrung von Haushaltsmitteln zur Umsetzung der Maßnahmen "Einzäunung des Kunstrasenplatzes an der IGS Beuel" und "Sanierungen auf dem Sportplatz Plittersdorf"</title>
-<updated>2026-07-27T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261342"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028493"/>
-<summary>Beschlussvorlage · federführend: 52 Sport- und Bäderamt · Stand: entschieden</summary>
 </entry>
 </feed>

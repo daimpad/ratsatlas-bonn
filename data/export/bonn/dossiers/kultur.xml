@@ -3,11 +3,35 @@
 <id>tag:allris-bonn,2026:feed/thema/kultur</id>
 <title>Ratsatlas Bonn – Kunst und Kultur</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Kunst und Kultur (Zuordnung abgeleitet)</subtitle>
-<updated>2026-11-29T00:00:00Z</updated>
+<updated>2026-12-01T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/kultur.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/kunst-und-kultur/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030230#beratung-2026-12-01-Kulturausschuss</id>
+<title>Kulturausschuss: „zur Kenntnis genommen“ – 262068 Bericht über Zusammenarbeit zwischen Theater Bonn und dem Jungen Theater Bonn der Spielzeit 2025/26</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262068"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030230"/>
+<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029707#beratung-2026-12-01-Kulturausschuss</id>
+<title>Kulturausschuss: „zur Kenntnis genommen“ – 261693-01 ST Stellungnahme zur Linken Großen Anfrage 261693: Arbeitszeiten und Entlohnung des Vorderhauspersonals im Theater- und Opernbetrieb</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261693-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029707"/>
+<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029339#beratung-2026-12-01-Kulturausschuss</id>
+<title>Kulturausschuss: „ungeändert beschlossen“ – 261696 Förderung des Bundeswettbewerbs "Jugend musiziert 2027"</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261696"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029339"/>
+<summary>Empfehlung am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030400#vorlage</id>
 <title>Neue Vorlage 262155: Klimaneutraler Konzern – Fortschreibung der Treibhausgasbilanzen und Roadmaps zur Klimaneutralität</title>
@@ -78,7 +102,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262151-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030544"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030405#vorlage</id>
@@ -110,7 +134,7 @@
 <updated>2026-11-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262068"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030230"/>
-<summary>Mitteilungsvorlage · federführend: 46 Theater der Bundesstadt Bonn · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 46 Theater der Bundesstadt Bonn · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030524#vorlage</id>
@@ -134,7 +158,7 @@
 <updated>2026-11-16T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262192"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030501"/>
-<summary>Tagesordnungspunkte in nichtöffentlicher Sitzung · federführend: 41 Kulturamt · Stand: offen</summary>
+<summary>Tagesordnungspunkte in nichtöffentlicher Sitzung · federführend: 41 Kulturamt · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030245#vorlage</id>
@@ -166,7 +190,7 @@
 <updated>2026-11-15T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261982-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030311"/>
-<summary>Stellungnahme der Verwaltung · federführend: 46 Theater der Bundesstadt Bonn · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 46 Theater der Bundesstadt Bonn · Stand: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030270#vorlage</id>
@@ -174,7 +198,7 @@
 <updated>2026-11-15T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262088"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030270"/>
-<summary>Beschlussvorlage · federführend: 41 Kulturamt · Stand: offen</summary>
+<summary>Beschlussvorlage · federführend: 41 Kulturamt · Stand: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030407#vorlage</id>
@@ -206,7 +230,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262151"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030397"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030348#vorlage</id>
@@ -262,7 +286,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261892-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029987"/>
-<summary>Stellungnahme der Verwaltung · federführend: Dezernat IV · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: Dezernat IV · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029829#beratung-2026-11-04-Bezirksvertretung%20Bad%20Godesberg</id>
@@ -278,7 +302,7 @@
 <updated>2026-11-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#260640-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030144"/>
-<summary>Mitteilungsvorlage · federführend: 41 Kulturamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 41 Kulturamt · Stand: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030132#vorlage</id>
@@ -294,7 +318,7 @@
 <updated>2026-10-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261982"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030047"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion stellt eine Große Anfrage zu Einsparmöglichkeiten im Betrieb der Oper und des Theaters in Bonn. Sie fragt, ob das Theater Bonn einen Berater für eine Umstrukturierung beauftragt hat, und falls ja, wer diesen wann und mit welcher Zielvorgabe beauftragt hat, wie die Bezahlung geregelt ist und ob der Kulturausschuss involviert wurde.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029933#vorlage</id>
@@ -302,7 +326,7 @@
 <updated>2026-10-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261921"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029933"/>
-<summary>Mitteilungsvorlage · federführend: Dezernat II · Stand: beraten, ohne Entscheidung</summary>
+<summary>Mitteilungsvorlage · federführend: Dezernat II · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über die Haushaltslage der Stadt Bonn nach dem dritten Quartal 2026. Der Bericht vergleicht Einnahmen und Ausgaben 2026 mit 2025, erklärt besondere Veränderungen, nennt den Schuldenstand und enthält soweit möglich Aussagen zu Abweichungen vom Haushaltsplan. Der Bericht wird später nachgereicht.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029876#vorlage</id>
@@ -318,7 +342,7 @@
 <updated>2026-10-13T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261892"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029870"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029791#vorlage</id>
@@ -350,7 +374,7 @@
 <updated>2026-10-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261693-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029707"/>
-<summary>Stellungnahme der Verwaltung · federführend: 46 Theater der Bundesstadt Bonn · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der Linken zu Arbeitszeiten und Entlohnung des Vorderhauspersonals im Theater- und Opernbetrieb. Die Antworten stehen in der beigefügten Anlage.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 46 Theater der Bundesstadt Bonn · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der Linken zu Arbeitszeiten und Entlohnung des Vorderhauspersonals im Theater- und Opernbetrieb. Die Antworten stehen in der beigefügten Anlage.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029769#vorlage</id>
@@ -474,7 +498,7 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025312#beratung-2026-10-06-Kulturausschuss</id>
-<title>Kulturausschuss: „vertagt - mit Maßgabe“ – 260127 Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften</title>
+<title>Kulturausschuss: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260127 Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften</title>
 <updated>2026-10-06T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025312"/>
@@ -598,7 +622,7 @@
 <updated>2026-09-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261693"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029335"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke-Fraktion fragt beim Theater Bonn nach der Neuregelung von Arbeitszeiten und Entlohnung des Vorderhauspersonals. Sie möchte wissen, ob die durchgängige Vergütung umgesetzt wurde, wie Bereitschaft entlohnt wird und ob Kündigungen erfolgten. Zudem fragt sie nach der tatsächlichen Wochenarbeitszeit in Vorstellungsmonaten.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke-Fraktion fragt beim Theater Bonn nach der Neuregelung von Arbeitszeiten und Entlohnung des Vorderhauspersonals. Sie möchte wissen, ob die durchgängige Vergütung umgesetzt wurde, wie Bereitschaft entlohnt wird und ob Kündigungen erfolgten. Zudem fragt sie nach der tatsächlichen Wochenarbeitszeit in Vorstellungsmonaten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029275#vorlage</id>
@@ -762,7 +786,7 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028891#beratung-2026-09-03-Kulturausschuss</id>
-<title>Kulturausschuss: „vertagt“ – 260127-25 AA BBB-Änderungsantrag Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften; Antrag zur Vorlage 260127</title>
+<title>Kulturausschuss: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260127-25 AA BBB-Änderungsantrag Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften; Antrag zur Vorlage 260127</title>
 <updated>2026-09-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127-25%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028891"/>
@@ -778,34 +802,10 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028551#beratung-2026-09-03-Kulturausschuss</id>
-<title>Kulturausschuss: „vertagt“ – 260127-24 AA CDU-Änderungsantrag: Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften Antrag zur Vorlage 260127</title>
+<title>Kulturausschuss: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260127-24 AA CDU-Änderungsantrag: Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften Antrag zur Vorlage 260127</title>
 <updated>2026-09-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127-24%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028551"/>
-<summary>Empfehlung am 2026-09-03; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028101#beratung-2026-09-03-Kulturausschuss</id>
-<title>Kulturausschuss: „zur Kenntnis genommen“ – 260127-21 ST Stellungnahme der Verwaltung zu: 260127-01 FDP - Große Anfrage: Zukunft Bonner Bühnen und zu 260127-02 - Große Anfrage  BBB-Anfrage Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften</title>
-<updated>2026-09-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127-21%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028101"/>
-<summary>Kenntnisnahme am 2026-09-03; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027925#beratung-2026-09-03-Kulturausschuss</id>
-<title>Kulturausschuss: „vertagt“ – 260127-19 ST Ergänzende Stellungnahme der Verwaltung für den Kulturausschuss am 25.06.2026: Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften</title>
-<updated>2026-09-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127-19%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027925"/>
-<summary>Kenntnisnahme am 2026-09-03; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027583#beratung-2026-09-03-Kulturausschuss</id>
-<title>Kulturausschuss: „vertagt“ – 260127-17 AA Grüne-Änderungsantrag: Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften Antrag zur Vorlage 260127</title>
-<updated>2026-09-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127-17%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027583"/>
 <summary>Empfehlung am 2026-09-03; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 </feed>

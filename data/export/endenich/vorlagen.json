@@ -1048,10 +1048,10 @@
      "meeting": null,
      "start_date": null,
      "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "number": "9.1",
+     "result": "zur Kenntnis genommen",
+     "public": 1,
+     "status": "beraten"
     },
     {
      "position": 1,
@@ -1095,7 +1095,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030144",
-   "stand": "offen",
+   "stand": "in Beratung",
    "themes": [
     {
      "theme": "kultur",
@@ -1141,8 +1141,10 @@
      "status": "belegt",
      "source": "oparl-bonn",
      "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "number": "9.1",
+     "result": "zur Kenntnis genommen",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
     },
     {
      "typ": "beratung",
@@ -120987,6 +120989,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Fraktion DIE LINKE beantragt, die Vorlage zur Umweltspur auf der Endenicher Straße zu vertagen. Die Verwaltung soll bis zur nächsten Sitzung des Planungsausschusses am 27.11. genau darlegen, warum eine verbleibende Autosspur zu untragbaren Staus führen würde, an welchen Stellen das passiert und warum das Entfallen von Linksabbiegern nicht geprüft wurde.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-02"
    }
   },
   {
@@ -121130,6 +121137,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die CDU-Fraktion beantragt Änderungen zur Umweltspur auf der Endenicher Straße. Neben dem ursprünglichen Vorschlag fordert sie, dass die Verwaltung prüft, wie Radverkehr über parallele Straßen durch Endenich oder die Endenicher Allee geführt wird, und auf der Nußallee eine Fahrradstraße einrichtet.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-02"
    }
   },
   {
@@ -121894,6 +121906,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die SPD-Bezirksfraktion beantragt, dass die Verwaltung an der Ecke Pastoratsgasse/Am Burggraben Maßnahmen zur Verkehrssicherheit umsetzt. Dazu gehören die Verlagerung des Fußgängerüberwegs und bauliche Maßnahmen gegen Wildparken. Falls keine Haushaltsmittel bereitstehen, soll die Finanzierung aus dem Feuerwehrtopf erfolgen.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-02"
    }
   },
   {
@@ -123254,6 +123271,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung schlägt vor, die Vorentwurfsplanung für den Ausbau der öffentlichen Erschließungsanlagen im Gebiet „Am Vogelsang“ in Bonn-Endenich zu genehmigen.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-02"
    }
   },
   {
@@ -124582,6 +124604,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die CDU-Bezirksfraktion Bonn beantragt, dass die Verwaltung über den LKW-Unfall vom 23.09.2019 berichtet, der den Endenicher und Rheindorfer Bach verunreinigt hat. Sie soll mitteilen, in welchem Ausmaß Umweltschäden und Beeinträchtigungen für Bürger entstanden sind und welche Maßnahmen bisher ergriffen wurden sowie wie künftige Verunreinigungen verhindert werden können.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-02"
    }
   },
   {
@@ -125174,6 +125201,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die SPD-Fraktion beantragt, dass die Verwaltung innerhalb von drei Monaten eine Planung für eine Umweltspur auf der Endenicher Straße und dem Endenicher Ei vorlegt. Parallel soll eine Übergangslösung für Radfahrer vom Hermann-Wandersleb-Ring bis zur Viktoriabrücke während des Verkehrsversuchs ausgewiesen werden. Die Stadtwerke Bus&Bahn sollen berichten, wie sich die Vorschläge auf die Buspünktlichkeit auswirken.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-02"
    }
   },
   {
@@ -125433,6 +125465,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung schlägt vor, eine Planung zur Neuaufteilung des Straßenraums für eine „Umweltspur“ auf der Endenicher Straße und dem Endenicher Ei vorzulegen. Die Untersuchungen zeigen, dass dies ohne Umbauten im vorhandenen Straßenraum nicht möglich ist.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-02"
    }
   },
   {

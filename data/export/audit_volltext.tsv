@@ -11834,6 +11834,9 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241177-06	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	niedrig	1
 241177-07 ST	kein Ort						
 241177-09 ST	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	mittel	3
+241177-10	verortet	Hauptteil	volltext_ortsteil_adjektiv	Lessenich/Meßdorf	Lessenich/Meßdorf	mittel	1
+241177-10	verortet	Hauptteil	volltext_strasse	Lambareneweg	Nordstadt	mittel	5
+241177-10	verortet	Hauptteil	volltext_strasse+ortsteil	Alfterer Straße	Dransdorf	mittel	4
 241177-11 ST	kein Ort						
 241177-12 AA	kein Ort						
 241177-13 AA	kein Ort						
@@ -12588,6 +12591,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241997-01 ST	verortet	Hauptteil	volltext_strasse	Adenauerallee	Südstadt	niedrig	1
 241997-01 ST	verortet	Hauptteil	volltext_strasse	Bornheimer Straße	Nordstadt	niedrig	1
 241998	kein Ort						
+241998-01 ST	kein Ort						
 242006	Titel ohne gemeinsamen Ort, nicht verortet						
 242009	Titel ohne gemeinsamen Ort, nicht verortet						
 242011	nur in Anlagen genannt, nicht verortet						
@@ -12702,6 +12706,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242149-01 ST	kein Ort						
 242149-02 ST	kein Ort						
 242149-03	kein Ort						
+242151	kein Ort						
 242153	Titel ohne gemeinsamen Ort, nicht verortet						
 242155	Titel ohne gemeinsamen Ort, nicht verortet						
 242157	kein Ort						
@@ -15282,7 +15287,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Bischofsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Stiftsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Theaterplatz	Alt-Godesberg	niedrig	1
-260609	Titel ohne gemeinsamen Ort, nicht verortet						
 260611	nur in Anlagen genannt, nicht verortet						
 260611-01 ST	kein Ort						
 260611-02 ST	kein Ort						
@@ -16117,6 +16121,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261281-13 ST	verortet	Hauptteil	volltext_ortsteil_name	Friesdorf	Friesdorf	mittel	1
 261281-13 ST	verortet	Hauptteil	volltext_ortsteil_name	Rüngsdorf	Rüngsdorf	mittel	1
 261281-14 AA	verortet	Hauptteil	volltext_ortsteil_name	Rüngsdorf	Rüngsdorf	mittel	1
+261281-15 AA	verortet	Hauptteil	volltext_ortsteil_name	Rüngsdorf	Rüngsdorf	mittel	1
 261285	kein Ort						
 261285-01 ST	kein Ort						
 261286	kein Ort						
@@ -16326,6 +16331,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261519	kein Ort						
 261519-01 ST	kein Ort						
 261520	nur in Anlagen genannt, nicht verortet						
+261520-01 AA	kein Ort						
 261522	kein Ort						
 261524	Titel ohne gemeinsamen Ort, nicht verortet						
 261525	kein Ort						
