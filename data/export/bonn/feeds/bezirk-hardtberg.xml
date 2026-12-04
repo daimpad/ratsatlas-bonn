@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/bezirk-hardtberg</id>
 <title>Ratsatlas Bonn – Stadtbezirk Hardtberg, ohne genaueren Ort</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Stadtbezirk Hardtberg, ohne genaueren Ort</subtitle>
-<updated>2026-11-26T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/bezirk-hardtberg.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030571#vorlage</id>
+<title>Neue Vorlage 230255-06 ST: Grüne Große Anfrage: Umsetzung des Schwammstadtkonzepts im Stadtbezirk Hardtberg</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#230255-06%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030571"/>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030675#vorlage</id>
 <title>Neue Vorlage 262215-01 ST: CDU/SPD-Große Anfrage: Schließung der KiTa JoKi und Auswirkungen auf die KiTa-Platzsituation im Stadtbezirk Hardtberg</title>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#254042"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024856"/>
 <summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Bezirksvertretung Hardtberg informiert über Zuschüsse für schulische Austauschprogramme mit der Partnerstadt Villemomble im Jahr 2025. Zwei Begegnungen des Helmholtz-Gymnasiums mit dem Lycée Clemenceau erhielten insgesamt 2.764,80 Euro, ausgezahlt zu 90 Prozent. Die Vorlage dient zur Kenntnisnahme.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2024854#vorlage</id>
-<title>Neue Vorlage 242004-03: Errichtung eines Wartehäuschens an der Haltestelle "Rathaus Hardtberg" stadteinwärts (Bussteig B)</title>
-<updated>2025-12-11T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#242004-03"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024854"/>
-<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass das geplante Wartehäuschen an der Haltestelle Rathaus Hardtberg (Bussteig B) nicht gebaut werden kann, weil der Gehweg teilweise Privatbesitz ist. Sie prüft nun kleinere Modelle oder eine Lösung mit dem Eigentümer. Über Fortschritte wird später informiert.</summary>
 </entry>
 </feed>

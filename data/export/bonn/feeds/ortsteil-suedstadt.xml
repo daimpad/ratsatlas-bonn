@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-suedstadt</id>
 <title>Ratsatlas Bonn – Südstadt</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Südstadt</subtitle>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-suedstadt.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:suedstadt"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030492#vorlage</id>
+<title>Neue Vorlage 253147-05 ST: Ergänzende Stellungnahme: Containerprovisorium am Bonner Hbf während Abriss und Neubau des Gebäudes von Bundespolizei und Bahnhofsmission</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:suedstadt#253147-05%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030492"/>
+<summary>Stellungnahme der Verwaltung · federführend: Dezernat III · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030579#vorlage</id>
 <title>Neue Vorlage 262201-01 ST: Bürgerantrag: Wiederherstellung der Radspur auf der Adenauerallee (Abschnitt Koblenzer Tor bis Weberstraße)</title>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:suedstadt#260863"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027196"/>
 <summary>Entscheidung am 2026-06-25; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028210#beratung-2026-06-23-Bezirksvertretung%20Bonn</id>
-<title>Bezirksvertretung Bonn: „geändert beschlossen“ – 261264 Grüne-Bezirksfraktion-Antrag: Sichere Radverkehrsachsen während der Nordbrücken-Sperrung – Pflege-, Rückschnitt- und Reinigungsintervalle anpassen</title>
-<updated>2026-06-23T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:suedstadt#261264"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028210"/>
-<summary>Entscheidung am 2026-06-23; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

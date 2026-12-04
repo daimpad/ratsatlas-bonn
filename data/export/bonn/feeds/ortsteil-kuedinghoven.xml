@@ -3,18 +3,34 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-kuedinghoven</id>
 <title>Ratsatlas Bonn – Küdinghoven</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Küdinghoven</subtitle>
-<updated>2026-11-24T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-kuedinghoven.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030847#vorlage</id>
+<title>Neue Vorlage 262316: Grüne Antrag: Fahrradabstellmöglichkeiten und Beleuchtung an der Ennerthalle</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#262316"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030847"/>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2027363#beratung-2026-12-02-Bezirksvertretung%20Beuel</id>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 260752-01 ST Bürgerantrag: Erhalt der Fahrradstraße Pützchensweg</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260752-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027363"/>
+<summary>Kenntnisnahme am 2026-12-02; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030668#vorlage</id>
 <title>Neue Vorlage 254049-02 AA: FDP-Änderungsantrag zu DS 254049-01: Anpassungen der Fahrradstraße "Pützchensweg" Antrag zur Vorlage 254049</title>
 <updated>2026-11-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#254049-02%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030668"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030648#vorlage</id>
@@ -22,7 +38,7 @@
 <updated>2026-11-23T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-07%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030648"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028067#vorlage</id>
@@ -30,7 +46,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028067"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030518#vorlage</id>
@@ -38,7 +54,7 @@
 <updated>2026-11-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-06%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030518"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030444#vorlage</id>
@@ -50,43 +66,43 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028361#beratung-2026-10-14-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 242274-05 AA FDP/BBB Änderungsantrag: FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle Antrag zur Vorlage 242274</title>
+<title>Bezirksvertretung Beuel: „ungeändert beschlossen“ – 242274-05 AA FDP/BBB Änderungsantrag: FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle Antrag zur Vorlage 242274</title>
 <updated>2026-10-14T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-05%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028361"/>
-<summary>Entscheidung am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Entscheidung am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025813#beratung-2026-10-14-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 242274-04 AA FDP und BBB Änderungsantrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle Antrag zur Vorlage 242274</title>
+<title>Bezirksvertretung Beuel: „abgelehnt“ – 242274-04 AA FDP und BBB Änderungsantrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle Antrag zur Vorlage 242274</title>
 <updated>2026-10-14T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-04%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025813"/>
-<summary>Entscheidung am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Entscheidung am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024717#beratung-2026-10-14-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 242274-03 ST FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 242274-03 ST FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
 <updated>2026-10-14T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024717"/>
-<summary>Kenntnisnahme am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024015#beratung-2026-10-14-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 242274-02 ST FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 242274-02 ST FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
 <updated>2026-10-14T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024015"/>
-<summary>Kenntnisnahme am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2020765#beratung-2026-10-14-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 242274 FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
+<title>Bezirksvertretung Beuel: „abgelehnt“ – 242274 FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
 <updated>2026-10-14T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2020765"/>
-<summary>Entscheidung am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Entscheidung am 2026-10-14; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2027363#vorlage</id>
@@ -94,7 +110,7 @@
 <updated>2026-10-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260752-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027363"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung begrüßt den Bürgerantrag zum Erhalt der Fahrradstraße Pützchensweg. Sie weist darauf hin, dass der Weg Teil wichtiger Radverbindungen ist. Die Bezirksvertretung soll die Stellungnahme zur Kenntnis nehmen und den Antrag damit für erledigt erklären.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung begrüßt den Bürgerantrag zum Erhalt der Fahrradstraße Pützchensweg. Sie weist darauf hin, dass der Weg Teil wichtiger Radverbindungen ist. Die Bezirksvertretung soll die Stellungnahme zur Kenntnis nehmen und den Antrag damit für erledigt erklären.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029789#vorlage</id>
@@ -118,7 +134,7 @@
 <updated>2026-10-06T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#254049-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029750"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die FDP-Fraktion beantragt, dass die Verwaltung vor einer Entscheidung über die Fahrradstraßenabschnitte Forstweg, Pützchensweg und Kirchstraße vor Ort eine Informationsveranstaltung für die Anlieger durchführt. Dort sollen die Pläne erläutert werden, insbesondere warum am Forstweg Parkplätze wegfallen und warum an der Ennerthalle keine zusätzlichen Parkplätze geplant sind. Auch Vertreter der Vereine, die die Ennerthalle nutzen, sollen eingeladen werden.</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die FDP-Fraktion beantragt, dass die Verwaltung vor einer Entscheidung über die Fahrradstraßenabschnitte Forstweg, Pützchensweg und Kirchstraße vor Ort eine Informationsveranstaltung für die Anlieger durchführt. Dort sollen die Pläne erläutert werden, insbesondere warum am Forstweg Parkplätze wegfallen und warum an der Ennerthalle keine zusätzlichen Parkplätze geplant sind. Auch Vertreter der Vereine, die die Ennerthalle nutzen, sollen eingeladen werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024874#vorlage</id>
@@ -126,7 +142,7 @@
 <updated>2026-10-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#254049"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024874"/>
-<summary>Beschlussvorlage · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, die Markierungen in der Fahrradstraße Pützchensweg nach neuen Plänen anzupassen. Dazu gehören mehr Parkplätze für Autos und Änderungen an Feuerwehrzufahrten.</summary>
+<summary>Beschlussvorlage · federführend: 61 Stadtplanungsamt · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, die Markierungen in der Fahrradstraße Pützchensweg nach neuen Plänen anzupassen. Dazu gehören mehr Parkplätze für Autos und Änderungen an Feuerwehrzufahrten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029337#vorlage</id>
@@ -234,19 +250,19 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2026731#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260752 Bürgerantrag: Erhalt der Fahrradstraße Pützchensweg</title>
+<title>Bezirksvertretung Beuel: „erledigt durch Stellungnahme der Verwaltung“ – 260752 Bürgerantrag: Erhalt der Fahrradstraße Pützchensweg</title>
 <updated>2026-07-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260752"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026731"/>
-<summary>Entscheidung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Entscheidung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025590#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260021-01 ST Stellungnahme zu Bürgerantrag: Wiederherstellung der Tempo 30-Regelung auf dem Teilabschnitt Forstweg, Teilabschnitt Pützchensweg und Teilabschnitt Kirchstraße in Küdinghoven</title>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 260021-01 ST Stellungnahme zu Bürgerantrag: Wiederherstellung der Tempo 30-Regelung auf dem Teilabschnitt Forstweg, Teilabschnitt Pützchensweg und Teilabschnitt Kirchstraße in Küdinghoven</title>
 <updated>2026-07-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260021-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025590"/>
-<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025339#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
@@ -258,43 +274,43 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025079#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260021 Bürgerantrag: Wiederherstellung der Tempo 30-Regelung auf dem Teilabschnitt Forstweg, Teilabschnitt Pützchensweg und Teilabschnitt Kirchstraße in Küdinghoven</title>
+<title>Bezirksvertretung Beuel: „erledigt durch Stellungnahme der Verwaltung“ – 260021 Bürgerantrag: Wiederherstellung der Tempo 30-Regelung auf dem Teilabschnitt Forstweg, Teilabschnitt Pützchensweg und Teilabschnitt Kirchstraße in Küdinghoven</title>
 <updated>2026-07-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260021"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025079"/>
-<summary>Entscheidung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Entscheidung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024751#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 252724-02 ST Bürgerantrag: Ausweisung von ausreichend Zusatzparkplätzen an der Ennerthalle</title>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 252724-02 ST Bürgerantrag: Ausweisung von ausreichend Zusatzparkplätzen an der Ennerthalle</title>
 <updated>2026-07-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024751"/>
-<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2022448#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 242274-01 ST FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 242274-01 ST FDP und BBB Antrag: Ausweisung von zusätzlichen Parkplätze an der Ennerthalle</title>
 <updated>2026-07-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022448"/>
-<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2022445#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 252724-01 Bürgerantrag: Ausweisung von ausreichend Zusatzparkplätzen an der Ennerthalle</title>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 252724-01 Bürgerantrag: Ausweisung von ausreichend Zusatzparkplätzen an der Ennerthalle</title>
 <updated>2026-07-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022445"/>
-<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2021890#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 252724 Bürgerantrag: Ausweisung von ausreichend Zusatzparkplätzen an der Ennerthalle</title>
+<title>Bezirksvertretung Beuel: „erledigt durch Stellungnahme der Verwaltung“ – 252724 Bürgerantrag: Ausweisung von ausreichend Zusatzparkplätzen an der Ennerthalle</title>
 <updated>2026-07-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2021890"/>
-<summary>Entscheidung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Entscheidung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2021864#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
@@ -318,7 +334,7 @@
 <updated>2026-06-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-05%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028361"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktionen FDP und BBB beantragen in einem Änderungsantrag, dass die Verwaltung umgehend sichere Fahrradabstellmöglichkeiten an der Ennerthalle installiert. Sie weisen auf fehlende Abstellplätze und regelmäßige Fahrraddiebstähle an diesem Ort hin.</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktionen FDP und BBB beantragen in einem Änderungsantrag, dass die Verwaltung umgehend sichere Fahrradabstellmöglichkeiten an der Ennerthalle installiert. Sie weisen auf fehlende Abstellplätze und regelmäßige Fahrraddiebstähle an diesem Ort hin.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028320#vorlage</id>
@@ -334,7 +350,7 @@
 <updated>2026-06-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260021-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025590"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einem Bürgerantrag zur Wiederherstellung von Tempo 30 auf dem Forstweg, Pützchensweg und Kirchstraße in Küdinghoven. Sie empfiehlt, die Fahrradstraße dort beizubehalten und prüft, ob auf der Kirchstraße ein Gehweg abgetrennt werden kann. Die Bezirksvertretung soll davon Kenntnis nehmen und das Vorgehen befürworten.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einem Bürgerantrag zur Wiederherstellung von Tempo 30 auf dem Forstweg, Pützchensweg und Kirchstraße in Küdinghoven. Sie empfiehlt, die Fahrradstraße dort beizubehalten und prüft, ob auf der Kirchstraße ein Gehweg abgetrennt werden kann. Die Bezirksvertretung soll davon Kenntnis nehmen und das Vorgehen befürworten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025339#beratung-2026-06-17-Ausschuss%20f%C3%BCr%20Planen%2C%20Bauen%20und%20Denkmalschutz</id>
@@ -438,7 +454,7 @@
 <updated>2026-04-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260752"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026731"/>
-<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: in Beratung</summary>
+<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2026404#vorlage</id>
@@ -502,7 +518,7 @@
 <updated>2026-03-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-04%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025813"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025802#vorlage</id>
@@ -526,7 +542,7 @@
 <updated>2026-02-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024751"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über die Parkplätze an der Ennerthalle. Im Jahr 2026 sollen im Pützchensweg zusätzliche Parkplätze entstehen, wenn die Markierungen der Fahrradstraße angepasst werden; öffentliche Parkplätze können nicht für Ennerthalle-Besucher reserviert werden, stattdessen gibt es den Parkplatz an der Gallusstraße/Kirchstraße. Die Bezirksvertretung soll dies zur Kenntnis nehmen.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über die Parkplätze an der Ennerthalle. Im Jahr 2026 sollen im Pützchensweg zusätzliche Parkplätze entstehen, wenn die Markierungen der Fahrradstraße angepasst werden; öffentliche Parkplätze können nicht für Ennerthalle-Besucher reserviert werden, stattdessen gibt es den Parkplatz an der Gallusstraße/Kirchstraße. Die Bezirksvertretung soll dies zur Kenntnis nehmen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024717#vorlage</id>
@@ -534,7 +550,7 @@
 <updated>2026-02-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024717"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt eine Stellungnahme zum Antrag von FDP und BBB: Wegen der Fahrradstraße im Pützchensweg gibt es weniger Parkplätze, aber 2026 sollen wieder mehr entstehen. Reservierte Plätze für Ennerthalle-Besucher sind nicht möglich; der Parkplatz an der Gallusstraße/Kirchstraße ist eine Alternative. Die Verwaltung hält den Antrag für erledigt.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt eine Stellungnahme zum Antrag von FDP und BBB: Wegen der Fahrradstraße im Pützchensweg gibt es weniger Parkplätze, aber 2026 sollen wieder mehr entstehen. Reservierte Plätze für Ennerthalle-Besucher sind nicht möglich; der Parkplatz an der Gallusstraße/Kirchstraße ist eine Alternative. Die Verwaltung hält den Antrag für erledigt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024769#vorlage</id>
@@ -550,7 +566,7 @@
 <updated>2026-01-06T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#260021"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025079"/>
-<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: in Beratung</summary>
+<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2022617#beratung-2025-08-27-Bezirksvertretung%20Beuel</id>
@@ -574,7 +590,7 @@
 <updated>2025-08-25T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024015"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag von FDP und BBB zu zusätzlichen Parkplätzen an der Ennerthalle Stellung. Weil die Prüfung noch nicht abgeschlossen ist, bittet sie um Vertagung in die nächste Sitzung.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag von FDP und BBB zu zusätzlichen Parkplätzen an der Ennerthalle Stellung. Weil die Prüfung noch nicht abgeschlossen ist, bittet sie um Vertagung in die nächste Sitzung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2023474#beratung-2025-07-10-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
@@ -686,7 +702,7 @@
 <updated>2025-05-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#242274-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022448"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag von FDP und BBB für zusätzliche Parkplätze an der Ennerthalle Stellung. Wegen Personalwechseln und Abstimmungen zwischen den Ämtern bittet sie um Vertagung in die nächste Sitzung.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag von FDP und BBB für zusätzliche Parkplätze an der Ennerthalle Stellung. Wegen Personalwechseln und Abstimmungen zwischen den Ämtern bittet sie um Vertagung in die nächste Sitzung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2020306#beratung-2025-05-21-Ausschuss%20f%C3%BCr%20Wohnen%2C%20Planung%20und%20Bauen</id>
@@ -766,7 +782,7 @@
 <updated>2025-04-28T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022445"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Bürgerantrag für zusätzliche Parkplätze an der Ennerthalle Stellung. Sie bittet um Vertagung, weil die Bearbeitung wegen Personalwechseln und Abstimmungen mit anderen Ämtern noch nicht abgeschlossen ist.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Bürgerantrag für zusätzliche Parkplätze an der Ennerthalle Stellung. Sie bittet um Vertagung, weil die Bearbeitung wegen Personalwechseln und Abstimmungen mit anderen Ämtern noch nicht abgeschlossen ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2021890#vorlage</id>
@@ -774,7 +790,7 @@
 <updated>2025-04-28T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2021890"/>
-<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: in Beratung</summary>
+<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2022511#vorlage</id>
@@ -791,21 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252848"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022213"/>
 <summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2022388#vorlage</id>
-<title>Neue Vorlage 252917: CDU-Große Anfrage: Seilbahn</title>
-<updated>2025-04-11T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252917"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022388"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2020306#beratung-2025-04-10-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
-<title>Ausschuss für Kinder, Jugend und Familie: „zur Kenntnis genommen“ – 241751-03 ST CDU-Antrag: Erweiterung der Kita An der Umkehr unter Umwidmung einer bisher städtischen Grünfläche zu einer Fläche für den Gemeinbedarf Kindergarten, B-Plan 8021-10 In der Umkehr</title>
-<updated>2025-04-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#241751-03%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2020306"/>
-<summary>Kenntnisnahme am 2025-04-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

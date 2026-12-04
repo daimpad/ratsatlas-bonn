@@ -14021,6 +14021,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 253419-02 AA	kein Ort						
 253419-03 AA	verortet	Hauptteil	volltext_ortsteil_name	Nordstadt	Nordstadt	niedrig	1
 253419-04 ST	kein Ort						
+253419-05	verortet	Hauptteil	volltext_ortsteil_name	Nordstadt	Nordstadt	niedrig	1
 253420	kein Ort						
 253420-01 ST	kein Ort						
 253420-02	kein Ort						
@@ -15287,6 +15288,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Bischofsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Stiftsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Theaterplatz	Alt-Godesberg	niedrig	1
+260609	Titel ohne gemeinsamen Ort, nicht verortet						
 260611	nur in Anlagen genannt, nicht verortet						
 260611-01 ST	kein Ort						
 260611-02 ST	kein Ort						
@@ -16468,9 +16470,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261637	verortet	Hauptteil	volltext_strasse+hausnummer	Kreuzstraße	Beuel-Mitte	niedrig	1
 261637-01 ST	kein Ort						
 261642	kein Ort						
-261645	verortet	Hauptteil	volltext_ortsteil_name	Brüser Berg	Brüser Berg	mittel	1
-261645	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	mittel	1
-261645	verortet	Hauptteil	volltext_ortsteil_name	Lengsdorf	Lengsdorf	mittel	1
 261646	verortet	Hauptteil	volltext_ortsteil_adjektiv	Lessenich/Meßdorf	Lessenich/Meßdorf	niedrig	1
 261646	verortet	Hauptteil	volltext_ortsteil_name	Brüser Berg	Brüser Berg	mittel	1
 261646	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	mittel	1
@@ -16647,6 +16646,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261827	Titel ohne gemeinsamen Ort, nicht verortet						
 261832	kein Ort						
 261832-01 ST	kein Ort						
+261832-02 ST	kein Ort						
 261833	Titel ohne gemeinsamen Ort, nicht verortet						
 261835	kein Ort						
 261836	kein Ort						
@@ -16878,6 +16878,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262095	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Holtorf	niedrig	1
 262095	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Ramersdorf	niedrig	1
 262097	Titel ohne gemeinsamen Ort, nicht verortet						
+262101	kein Ort						
 262103	nur in Anlagen genannt, nicht verortet						
 262104	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 262106	verortet	Hauptteil	volltext_strasse	Salierweg	Graurheindorf	mittel	2
@@ -16974,6 +16975,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262223	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 262224	kein Ort						
 262226	kein Ort						
+262226-01 ST	kein Ort						
 262227	Titel ohne gemeinsamen Ort, nicht verortet						
 262228	kein Ort						
 262229	nur in Anlagen genannt, nicht verortet						
@@ -17007,3 +17009,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262295	kein Ort						
 262296	kein Ort						
 262299	kein Ort						
+262309	Titel ohne gemeinsamen Ort, nicht verortet						
+262325	kein Ort						
+262327	kein Ort						
