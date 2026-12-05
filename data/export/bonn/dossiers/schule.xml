@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/thema/schule</id>
 <title>Ratsatlas Bonn – Schule und Bildung</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Schule und Bildung (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-04T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/schule.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/schule-und-bildung/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030373#vorlage</id>
+<title>Neue Vorlage 221938-04 ST: Bürgerantrag: Aufhebung der Schließung der Schultheißstraße für den PKW Verkehr auf der Schultheißstraße /Beueler Straße</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich#221938-04%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030373"/>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030762#vorlage</id>
 <title>Neue Vorlage 262202-01 ST: Vertragslaufzeit von Microsoft 365 an Bonner Schulen ab 01.07.2027 und Folgen des Ausfalls vom 12./13.11.2026</title>
@@ -41,12 +49,140 @@
 <summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: offen</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030634#beratung-2026-12-02-Bezirksvertretung%20Beuel</id>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 262169-02 ST Übermittagsbetreuung für Kinder: Stellungnahme zur Drucksachengruppe 262169</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#262169-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030634"/>
+<summary>Kenntnisnahme am 2026-12-02; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#beratung-2026-12-02-Ausschuss%20f%C3%BCr%20Wissenschaft%2C%20Europa%20und%20Internationales</id>
+<title>Ausschuss für Wissenschaft, Europa und Internationales: „zur Kenntnis genommen“ – 262111-01 ST Vertagungsbitte zur FDP und CDU Großen Anfrage: Kosten externer Beratung</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
+<summary>Kenntnisnahme am 2026-12-02; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-12-02-Ausschuss%20f%C3%BCr%20Wissenschaft%2C%20Europa%20und%20Internationales</id>
+<title>Ausschuss für Wissenschaft, Europa und Internationales: „vertagt“ – 262111 FDP und CDU Große Anfrage: Kosten externer Beratung</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030309"/>
+<summary>Kenntnisnahme am 2026-12-02; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#beratung-2026-12-01-Kulturausschuss</id>
+<title>Kulturausschuss: „zur Kenntnis genommen“ – 262111-01 ST Vertagungsbitte zur FDP und CDU Großen Anfrage: Kosten externer Beratung</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
+<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#beratung-2026-12-01-Ausschuss%20f%C3%BCr%20Wirtschaft%2C%20Liegenschaften%20und%20Arbeit</id>
+<title>Ausschuss für Wirtschaft, Liegenschaften und Arbeit: „vertagt“ – 262111-01 ST Vertagungsbitte zur FDP und CDU Großen Anfrage: Kosten externer Beratung</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
+<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-12-01-Kulturausschuss</id>
+<title>Kulturausschuss: „vertagt“ – 262111 FDP und CDU Große Anfrage: Kosten externer Beratung</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030309"/>
+<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-12-01-Ausschuss%20f%C3%BCr%20Wirtschaft%2C%20Liegenschaften%20und%20Arbeit</id>
+<title>Ausschuss für Wirtschaft, Liegenschaften und Arbeit: „vertagt“ – 262111 FDP und CDU Große Anfrage: Kosten externer Beratung</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030309"/>
+<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030769#vorlage</id>
 <title>Neue Vorlage 262116-01 ST: Kosten und Aufwand des IT Supports an Bonner Schulen</title>
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030769"/>
 <summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Mobilit%C3%A4t%20und%20Verkehr</id>
+<title>Ausschuss für Mobilität und Verkehr: „vertagt“ – 262111-01 ST Vertagungsbitte zur FDP und CDU Großen Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
+<summary>Kenntnisnahme am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
+<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „zur Kenntnis genommen“ – 262111-01 ST Vertagungsbitte zur FDP und CDU Großen Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
+<summary>Kenntnisnahme am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Mobilit%C3%A4t%20und%20Verkehr</id>
+<title>Ausschuss für Mobilität und Verkehr: „vertagt“ – 262111 FDP und CDU Große Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030309"/>
+<summary>Kenntnisnahme am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
+<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „vertagt“ – 262111 FDP und CDU Große Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030309"/>
+<summary>Kenntnisnahme am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030634#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
+<title>Ausschuss für Kinder, Jugend und Familie: „zur Kenntnis genommen“ – 262169-02 ST Übermittagsbetreuung für Kinder: Stellungnahme zur Drucksachengruppe 262169</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#262169-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030634"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „vertagt“ – 262111-01 ST Vertagungsbitte zur FDP und CDU Großen Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
+<title>Ausschuss für Kinder, Jugend und Familie: „zur Kenntnis genommen“ – 262111-01 ST Vertagungsbitte zur FDP und CDU Großen Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „vertagt“ – 262111 FDP und CDU Große Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030309"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
+<title>Ausschuss für Kinder, Jugend und Familie: „vertagt“ – 262111 FDP und CDU Große Anfrage: Kosten externer Beratung</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030309"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029547#vorlage</id>
@@ -406,7 +542,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260945-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029761"/>
-<summary>Empfehlung am 2026-11-04; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Empfehlung am 2026-11-04; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029748#beratung-2026-11-04-Schulausschuss</id>
@@ -638,7 +774,7 @@
 <updated>2026-10-13T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260945-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029761"/>
-<summary>Beschlussvorlage · federführend: 40 Schulamt · Stand: in Beratung</summary>
+<summary>Beschlussvorlage · federführend: 40 Schulamt · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029834#vorlage</id>
@@ -671,141 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:gronau#261834-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029686"/>
 <summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029628#vorlage</id>
-<title>Neue Vorlage 261703-01 ST: Stellungnahme zur Überprüfung von Förderstrukturen, Kooperationen und Betreuungssituationen bei russischsprachigen Bildungs- und Kulturorganisationen im Stadtgebiet</title>
-<updated>2026-09-30T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261703-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029628"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zur Überprüfung von Förderstrukturen, Kooperationen und Betreuungssituationen bei russischsprachigen Bildungs- und Kulturorganisationen im Stadtgebiet. Sie beantragt die Vertagung der Großen Anfrage wegen internen Abstimmungsbedarfs.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029655#vorlage</id>
-<title>Neue Vorlage 261834: Kleine Anfrage - Linke: Mauer zwischen der Till-Eulenspiegel-Schule und Gärten von Privatgrundstücken an der Reuterstraße</title>
-<updated>2026-09-29T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:gronau#261834"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029655"/>
-<summary>Kleine Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke fragt, wann die Ziegelmauer zwischen der Till-Eulenspiegel-Schule und Privatgrundstücken an der Reuterstraße repariert wird, damit wieder Verkehrssicherheit besteht.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029650#vorlage</id>
-<title>Neue Vorlage 261832: Große Anfrage - Linke: Rechtsanspruch schulische Ganztagsbetreuung</title>
-<updated>2026-09-29T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261832"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029650"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke-Fraktion fragt an, wie viele Erstklässler in Bonn den Rechtsanspruch auf Ganztagsbetreuung nutzen und an welchen Schulen es Engpässe bei Plätzen, Räumen oder Personal gibt. Sie will auch wissen, ob die Finanzierung der Träger gesichert ist und ob alle angemeldeten Kinder einen Platz bekommen haben.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029543#vorlage</id>
-<title>Neue Vorlage 242092-08 AA: BBB-Änderungsantrag zur Vorlage 242092-05 "Errichtung eines Förderzentrums mit dem Schwerpunkt `Geistige Entwicklung´ und einer separaten Dreifachturnhalle mit Tribünen am Standort Rölsdorfstraße</title>
-<updated>2026-09-23T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#242092-08%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029543"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion beantragt, den Beschluss zum Bau eines Förderzentrums und einer Dreifachturnhalle an der Rölsdorfstraße zu vertagen. Vorher sollen der Baugrund auf Schadstoffe untersucht, mögliche Kosteneinsparungen geprüft und Fördermittel sowie Darlehensmöglichkeiten geklärt werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029500#vorlage</id>
-<title>Neue Vorlage 261777: Volt-Gruppe-Große Anfrage: Anmeldeverfahren an den weiterführenden Schulen: Ablehnungen, Verfahrensablauf und Möglichkeit eines Zweit- und Drittwunsches</title>
-<updated>2026-09-21T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261777"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029500"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Gruppe fragt die Verwaltung zum Anmeldeverfahren an weiterführenden Schulen. Sie will wissen, wie viele Kinder in den Schuljahren 2023/24 bis 2026/27 abgelehnt wurden, wie das Verfahren bei Überbelegung abläuft und ob Zweit- und Drittwünsche erfasst werden können.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029499#vorlage</id>
-<title>Neue Vorlage 261776: Volt-Anfrage: Einsatz und Kosten von Microsoft 365 an Bonner Schulen sowie Nutzungsgrad des landeseigenen, kostenfreien Angebots LOGINEO NRW</title>
-<updated>2026-09-21T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261776"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029499"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion stellt eine Große Anfrage an die Verwaltung zum Einsatz von Microsoft 365 an Bonner Schulen. Sie möchte wissen, wie viele Schulen das Programm nutzen, welche Kosten entstehen und wie stark das kostenfreie LOGINEO NRW genutzt wird. Außerdem fragt sie nach Werbeeinblendungen in Teams und Datenschutzbewertungen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029455#vorlage</id>
-<title>Neue Vorlage 261748: BBB-Anfrage Kosten der OGS</title>
-<updated>2026-09-18T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261748"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029455"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB richtet eine Große Anfrage an die Verwaltung zu den Kosten der Offenen Ganztagsschule. Sie fragt nach den Kosten des letzten Schuljahres, den erwarteten Kosten ab August 2026 für die pflichtige Ganztagsbetreuung an Grundschulen, möglichen Zahlungen aus Bundes- und Landesmitteln sowie dem geplanten Haushaltsansatz des Oberbürgermeisters.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029432#vorlage</id>
-<title>Neue Vorlage 242092-07 AA: BBB-Änderungsantrag zur Vorlage 242092 "Errichtung eines Förderzentrums mit dem Schwerpunkt ´Geistige Entwicklung´und einer separaten Dreifachturnhalle mit Tribünen am Standort Rölsdorfstraße"</title>
-<updated>2026-09-16T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#242092-07%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029432"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion beantragt, die Entscheidung über den Bau eines Förderzentrums und einer Dreifachturnhalle an der Rölsdorfstraße zu vertagen. Die Verwaltung soll vor einer erneuten Beratung getrennte Kosten für beide Projekte sowie weitere Unterlagen zu Baugrund, Förderung und Bedarf vorlegen. Bis dahin sollen keine irreversiblen Bauentscheidungen getroffen werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029432#beratung-2026-09-16-Schulausschuss</id>
-<title>Schulausschuss: „abgelehnt“ – 242092-07 AA BBB-Änderungsantrag zur Vorlage 242092 "Errichtung eines Förderzentrums mit dem Schwerpunkt ´Geistige Entwicklung´und einer separaten Dreifachturnhalle mit Tribünen am Standort Rölsdorfstraße"</title>
-<updated>2026-09-16T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#242092-07%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029432"/>
-<summary>Empfehlung am 2026-09-16; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029431#vorlage</id>
-<title>Neue Vorlage 261616-02 AA: Volt-Änderungsantrag zu Grüner Antrag: Photovoltaik-Informationspunkt an Schulen Antrag zur Vorlage 261616</title>
-<updated>2026-09-16T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261616-02%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029431"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt eine Ergänzung zur Vorlage: Die Verwaltung soll ein zentrales, öffentlich zugängliches Web-Dashboard mit den Ertragsdaten von Photovoltaikanlagen auf städtischen Schulgebäuden erstellen. Die Daten sollen als Open Data maschinenlesbar für den Unterricht bereitgestellt werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029431#beratung-2026-09-16-Schulausschuss</id>
-<title>Schulausschuss: „erledigt durch Stellungnahme der Verwaltung“ – 261616-02 AA Volt-Änderungsantrag zu Grüner Antrag: Photovoltaik-Informationspunkt an Schulen Antrag zur Vorlage 261616</title>
-<updated>2026-09-16T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261616-02%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029431"/>
-<summary>Empfehlung am 2026-09-16; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029425#vorlage</id>
-<title>Neue Vorlage 261735: Bürgerantrag: Gerechte und wohnortnahe Schulplatzvergabe an weiterführenden Schulen in Bonn</title>
-<updated>2026-09-16T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261735"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029425"/>
-<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028792#beratung-2026-09-08-Betriebsausschuss%20SGB</id>
-<title>Betriebsausschuss SGB: „geändert beschlossen“ – 242092-05 Errichtung eines Förderzentrums mit dem Schwerpunkt „Geistige Entwicklung“ und einer separaten Dreifachturnhalle mit Tribünen am Standort Rölsdorfstraße; hier: Entwurfsplanung und Kostenberechnung</title>
-<updated>2026-09-08T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#242092-05"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028792"/>
-<summary>Empfehlung am 2026-09-08; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028194#beratung-2026-09-08-Betriebsausschuss%20SGB</id>
-<title>Betriebsausschuss SGB: „zur Kenntnis genommen“ – 261260 Monitoringbericht Schulbau</title>
-<updated>2026-09-08T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261260"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028194"/>
-<summary>Kenntnisnahme am 2026-09-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029191#vorlage</id>
-<title>Neue Vorlage 261616-01 ST: Stellungnahme zum Grünen-Antrag: Photovoltaik-Informationspunkt an Schulen</title>
-<updated>2026-09-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261616-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029191"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zum Antrag der Grünen zu Photovoltaik-Informationen an Schulen. Gemeinsam mit den Stadtwerken entwickelt das SGB ein Anzeigeformat für Displays in Schulen. Am HHEK ist bereits ein geeignetes Display vorhanden; die Einbindung in den Unterricht liegt bei der Schulleitung, und die Maßnahme hat finanzielle Auswirkungen, die im Rahmen der Haushaltsplanung 2027/2028 geprüft werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028228#beratung-2026-09-03-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
-<title>Ausschuss für Chancengerechtigkeit und Integration: „zur Kenntnis genommen“ – 261004-01 ST Erfolge der Schülerinnen und Schüler im Schuljahr 2024/2025 und herkunftssprachlicher Unterricht an Bonner Schulen</title>
-<updated>2026-09-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261004-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028228"/>
-<summary>Kenntnisnahme am 2026-09-03; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027654#beratung-2026-09-03-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
-<title>Ausschuss für Chancengerechtigkeit und Integration: „zur Kenntnis genommen“ – 261004 Erfolge der Schülerinnen und Schüler im Schuljahr 2024/2025 und herkunftssprachlicher Unterricht an Bonner Schulen</title>
-<updated>2026-09-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261004"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027654"/>
-<summary>Kenntnisnahme am 2026-09-03; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>
