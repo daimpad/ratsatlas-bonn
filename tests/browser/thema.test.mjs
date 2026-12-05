@@ -372,3 +372,25 @@ test("Haushalt: Ertragsarten je Produktbereich und Produktgruppe (Vorschau), ohn
     await page.close();
   }
 });
+
+test("Themenseiten: Vorlagen als kompakte Zeilen, klebende Navigation mit Filter (05.12.2026)", async () => {
+  for (const [w, h] of [[1440, 900], [390, 844]]) {
+    const page = await browser.newPage({ viewport: { width: w, height: h }, bypassCSP: true });
+    await page.goto(SITE + "thema/verkehr-und-mobilitaet/", { waitUntil: "networkidle" });
+    assert.equal(await page.locator(".vliste table, #vorlagen ~ table").count(), 0);
+    const alle = await page.locator("li.vl").count();
+    assert.ok(alle > 100, "Vorlagen als Zeilen");
+    assert.ok(await page.locator(".tn-straenge a[href='#nordbruecke'], .tn-straenge a").count() > 5);
+    await page.locator("#vorlagen").scrollIntoViewIfNeeded();
+    await page.mouse.wheel(0, 400);
+    assert.equal(await page.locator(".thema-nav").isVisible(), true);
+    assert.equal(await page.locator(".thema-nav").evaluate((n) => n.getBoundingClientRect().top < 40), true, "Navigation bleibt sichtbar");
+    await page.fill("#tn-suche", "Nordbrücke");
+    const sichtbar = await page.locator("li.vl:visible").count();
+    assert.ok(sichtbar > 0 && sichtbar < alle, `${sichtbar} von ${alle}`);
+    assert.match(await page.locator(".tn-treffer").textContent(), /von/);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), w, "kein seitliches Scrollen");
+    assert.deepEqual(await axe(page), []);
+    await page.close();
+  }
+});
