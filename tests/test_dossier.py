@@ -138,10 +138,10 @@ class Seite(unittest.TestCase):
         zeilen = {r["reference"]: r for s in d["straenge"] for r in s["vorlagen"]}
         self.assertTrue(zeilen["261285"]["seite"])
         self.assertNotIn("seite", zeilen["261033"])
-        self.assertIn('<td><a href="../../vorgang/261285/">261285</a></td>', dossier._row("../../", zeilen["261285"]))
+        self.assertIn('<span class="vl-ref"><a href="../../vorgang/261285/">261285</a></span>', dossier._row("../../", zeilen["261285"]))
         self.assertIn('<a href="../../?gebiet=ortsteil:endenich#261285">Karte</a>', dossier._row("../../", zeilen["261285"]))
         ohne = dossier._row("../../", zeilen["261033"])
-        self.assertIn('<td><a href="../../?gebiet=ohne:2026#261033">261033</a></td>', ohne)
+        self.assertIn('<span class="vl-ref"><a href="../../?gebiet=ohne:2026#261033">261033</a></span>', ohne)
         self.assertNotIn(">Karte</a>", ohne)
 
     def test_ohne_daten_keine_seite(self):

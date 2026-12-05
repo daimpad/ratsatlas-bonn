@@ -24,7 +24,9 @@
       <h1>Kunst und Kultur</h1>
     </div>
     <p class="lead">Welche Vorlagen und Verfahren betreffen Kunst und Kultur in Bonn – die Kulturförderung, die Bühnen und den Haushalt der Stadt? Diese Seite ordnet Vorlagen aus dem Ratsinformationssystem seit Beginn der Wahlperiode (01.11.2025) und zeigt, wann und wo darüber beraten wird.</p>
-    <nav class="thema-sprung" aria-labelledby="sprung-h"><h2 id="sprung-h">Auf dieser Seite</h2><p><a href="#haushalt-produktbereich">Haushalt (Produktbereich 04)</a> · <a href="#fachausschuss">Wer berät mit</a> · <a href="#transkripte">Transkription der Ratssitzung</a> · <a href="#sitzungen">Nächste Sitzungen</a> · <a href="#mitwirken">Mitwirken</a> · <a href="#vorlagen">Vorlagen nach Strang</a></p></nav>
+    <nav class="thema-sprung thema-nav" aria-labelledby="sprung-h"><h2 id="sprung-h">Auf dieser Seite</h2>
+      <p class="tn-filter" hidden><label for="tn-suche">Vorlagen filtern</label><input id="tn-suche" type="search" placeholder="Titel oder Drucksache" autocomplete="off"><span class="tn-treffer" aria-live="polite"></span></p>
+      <ul class="tn-straenge"><li class="tn-weitere"><a href="#haushalt-produktbereich">Haushalt (Produktbereich 04)</a></li><li class="tn-weitere"><a href="#fachausschuss">Wer berät mit</a></li><li class="tn-weitere"><a href="#transkripte">Transkription der Ratssitzung</a></li><li class="tn-weitere"><a href="#sitzungen">Nächste Sitzungen</a></li><li class="tn-weitere"><a href="#mitwirken">Mitwirken</a></li><li class="tn-trenner" aria-hidden="true">Vorlagen nach Strang</li><li><a href="#haushalt">Haushalt und Konsolidierung <span>1</span></a></li><li><a href="#buehnen">Zukunft der Bonner Bühnen <span>0</span></a></li><li><a href="#kultur_finanzen">Kulturförderung, Zuschüsse, Gebühren <span>2</span></a></li><li><a href="#kultur_weitere">Weitere Vorlagen aus Kulturamt und Kulturausschuss <span>0</span></a></li></ul></nav>
     <h2>Auf einen Blick</h2>
     <p>Wo steht das Verfahren, was ist entschieden, wo kann man sich einbringen? Punkte, Sitzungen und Phasen lassen sich anklicken, auch mit der Tabulatortaste.</p>
     <details class="hh-mehr meta-acc">
@@ -145,7 +147,7 @@
       <li><a href="../../?mitmachen=1">Alle Wege, Fristen und Sitzungen je Stadtbezirk auf der Karte</a></li>
     </ul>
     <h2 id="vorlagen">Vorlagen nach Strang</h2>
-    <p><a href="#haushalt">Haushalt und Konsolidierung</a> · <a href="#buehnen">Zukunft der Bonner Bühnen</a> · <a href="#kultur_finanzen">Kulturförderung, Zuschüsse, Gebühren</a> · <a href="#kultur_weitere">Weitere Vorlagen aus Kulturamt und Kulturausschuss</a></p>
+    <p class="vl-inhalt"><a href="#haushalt">Haushalt und Konsolidierung</a> · <a href="#buehnen">Zukunft der Bonner Bühnen</a> · <a href="#kultur_finanzen">Kulturförderung, Zuschüsse, Gebühren</a> · <a href="#kultur_weitere">Weitere Vorlagen aus Kulturamt und Kulturausschuss</a></p>
     <details class="hh-mehr meta-acc">
       <summary>Wie die Vorlagen zugeordnet sind</summary>
       <p>Jede Vorlage steht in höchstens einem Strang. Die Zuordnung folgt festen Regeln (Amt, Gremium, Wörter im Titel, Drucksachennummer); der Grund steht je Vorlage dabei. Eine Stichprobe von 30 Vorlagen wurde am 25.10.2026 von Hand geprüft (keine unpassend), danach wurden die Regeln ergänzt. Der Stand ist aus der Beratungsfolge abgeleitet, Ergebnisse stehen wörtlich wie in der Quelle.</p>
@@ -155,12 +157,9 @@
       <summary>Wie zugeordnet?</summary>
       <p>Regel (abgeleitet): Titel nennt Haushaltssatzung, Haushaltssperre, haushaltswirtschaftliche Lage, Konsolidierung, Eckwerte o. Ä.</p>
     </details>
-    <table>
-      <thead><tr><th scope="col">Datum</th><th scope="col">Drucksache</th><th scope="col">Titel</th><th scope="col">Stand</th></tr></thead>
-      <tbody>
-      <tr><td>01.06.2026</td><td>261677</td><td>Erlass einer haushaltswirtschaftlichen Sperre<br><small>Beschlussvorlage · <a href="https://example.org/261677" target="_blank" rel="noopener">Original</a> · Grund: Titel: „haushaltswirtschaftlichen“</small></td><td>offen</td></tr>
-      </tbody>
-    </table>
+    <ol class="vliste">
+      <li class="vl"><p class="vl-kopf"><span>01.06.2026</span><span class="vl-ref">261677</span><span>Beschlussvorlage</span><span class="vl-stand st-ber">offen</span></p><p class="vl-titel">Erlass einer haushaltswirtschaftlichen Sperre</p><div class="vl-links"><a href="https://example.org/261677" target="_blank" rel="noopener">Original</a><details class="vl-mehr"><summary>Mehr</summary><p>Grund: Titel: „haushaltswirtschaftlichen“</p></details></div></li>
+    </ol>
     <h3 id="buehnen">Zukunft der Bonner Bühnen (0)</h3>
     <details class="hh-mehr meta-acc regel-acc">
       <summary>Wie zugeordnet?</summary>
@@ -172,13 +171,10 @@
       <summary>Wie zugeordnet?</summary>
       <p>Regel (abgeleitet): Kulturamt, Stadtbibliothek, Kunstmuseum, Theater, Beethovenorchester oder Stabsstelle Beethovenhalle (nur mit „Beethovenhalle“ im Titel) federführend oder Beratung im Kulturausschuss bzw. in der Kulturkommission, und der Titel nennt Förderung, Zuschüsse, Einsparung, Gebühren, Entgelte, Wirtschaftsplan, Finanzierung, Controlling o. Ä.; dazu Verfahren, in denen ein Titel ein Kulturfest nennt.</p>
     </details>
-    <table>
-      <thead><tr><th scope="col">Datum</th><th scope="col">Drucksache</th><th scope="col">Titel</th><th scope="col">Stand</th></tr></thead>
-      <tbody>
-      <tr><td>22.09.2026</td><td>261724</td><td>Neufassung der Gebührenordnung der Stadtbibliothek<br><small>Beschlussvorlage · <a href="https://example.org/261724" target="_blank" rel="noopener">Original</a> · Grund: federführend: 42 Stadtbibliothek; Titel: „Gebührenordnung“</small></td><td>offen</td></tr>
-      <tr><td>01.06.2026</td><td><a href="../../?gebiet=ortsteil:endenich#261285">261285</a></td><td>Gleichbehandlung der Kulturangebote<br><small>Beschlussvorlage · <a href="https://example.org/261285" target="_blank" rel="noopener">Original</a> · Grund: Beratung im Kulturausschuss; Titel: „Gleichbehandlung“</small></td><td>entschieden<br><small>Kulturausschuss 10.06.2026: geändert beschlossen</small></td></tr>
-      </tbody>
-    </table>
+    <ol class="vliste">
+      <li class="vl"><p class="vl-kopf"><span>22.09.2026</span><span class="vl-ref">261724</span><span>Beschlussvorlage</span><span class="vl-stand st-ber">offen</span></p><p class="vl-titel">Neufassung der Gebührenordnung der Stadtbibliothek</p><div class="vl-links"><a href="https://example.org/261724" target="_blank" rel="noopener">Original</a><details class="vl-mehr"><summary>Mehr</summary><p>Grund: federführend: 42 Stadtbibliothek; Titel: „Gebührenordnung“</p></details></div></li>
+      <li class="vl"><p class="vl-kopf"><span>01.06.2026</span><span class="vl-ref"><a href="../../?gebiet=ortsteil:endenich#261285">261285</a></span><span>Beschlussvorlage</span><span class="vl-stand st-ent">entschieden</span></p><p class="vl-titel">Gleichbehandlung der Kulturangebote</p><div class="vl-links"><a href="https://example.org/261285" target="_blank" rel="noopener">Original</a><details class="vl-mehr"><summary>Mehr</summary><p>Kulturausschuss 10.06.2026: geändert beschlossen</p><p>Grund: Beratung im Kulturausschuss; Titel: „Gleichbehandlung“</p></details></div></li>
+    </ol>
     <h3 id="kultur_weitere">Weitere Vorlagen aus Kulturamt und Kulturausschuss (0)</h3>
     <details class="hh-mehr meta-acc regel-acc">
       <summary>Wie zugeordnet?</summary>
