@@ -48782,7 +48782,7 @@
    "date": "2024-01-13",
    "amt": "61 Stadtplanungsamt",
    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2015424",
-   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=2660077&OTYP=41",
+   "main_file": null,
    "responsibility": [
     {
      "kind": "federfuehrend",
@@ -114418,6 +114418,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung schlägt vor, die Gedenkstätte und das NS-Dokumentationszentrum Bonn zum 01.01.2021 vom Verein in städtische Trägerschaft zu übernehmen und dem Stadtarchiv zuzuordnen. Dafür sollen fünf neue Stellen geschaffen werden.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-05"
    }
   },
   {
@@ -115017,6 +115022,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung befürwortet die Förderung regionaler Schnellbusse grundsätzlich, kann aber bis März 2020 keine Förderanträge für Bonn stellen, da Kriterien wie 32,5 km/h Mindestgeschwindigkeit nicht erfüllbar sind. Sie schlägt vor, die Linien schrittweise mit dem Rhein-Sieg-Kreis zu planen, wobei die Relation Meckenheim – Wachtberg – Bad Godesberg für einen Antrag im März 2021 im Fokus steht.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-05"
    }
   },
   {
@@ -115167,6 +115177,11 @@
      "aus"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung informiert über geplantes studentisches Wohnen auf dem Campus Poppelsdorf und Campus Endenich. In Poppelsdorf soll das Institut für Tierwissenschaften an der Endenicher Allee zu Wohnraum werden, konkrete Pläne fehlen noch. In Endenich sind Wohnungen an der Gerhard-Domagk-Straße und „Auf dem Hügel“ geplant, das Studierendenwerk soll früh einbezogen werden.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-05"
    }
   },
   {
@@ -115758,6 +115773,11 @@
      "aus"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung teilt mit, dass sie für die Beantwortung einer Großen Anfrage zu studentischem Wohnraum in Campus Poppelsdorf und Campus Endenich noch Informationen vom Bau- und Liegenschaftsbetrieb NRW und der Universität Bonn benötigt. Sobald diese vorliegen, wird eine Stellungnahme abgegeben.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-05"
    }
   },
   {
