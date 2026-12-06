@@ -10631,6 +10631,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240252	kein Ort						
 240253	kein Ort						
 240254	kein Ort						
+240254-02 ST	kein Ort						
 240255	Liste (11 Ortsteile), nicht verortet	Hauptteil					
 240255-01 ST	kein Ort						
 240255-02 ST	kein Ort						
@@ -11967,7 +11968,9 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241304	verortet	Hauptteil	volltext_strasse+ortsteil	Schlesienstraße	Tannenbusch	niedrig	1
 241305	kein Ort						
 241307	Titel ohne gemeinsamen Ort, nicht verortet						
+241309	kein Ort						
 241310	kein Ort						
+241312	kein Ort						
 241313	kein Ort						
 241314	verortet	Hauptteil	volltext_strasse	Salierweg	Graurheindorf	mittel	2
 241315	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -15286,7 +15289,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Bischofsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Stiftsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Theaterplatz	Alt-Godesberg	niedrig	1
-260609	Titel ohne gemeinsamen Ort, nicht verortet						
 260611	nur in Anlagen genannt, nicht verortet						
 260611-01 ST	kein Ort						
 260611-02 ST	kein Ort						
@@ -15708,7 +15710,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Argelanderstraße	Südstadt	niedrig	1
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Ermekeilstraße	Südstadt	niedrig	1
 260971	kein Ort						
-260971-01 ST	kein Ort						
 260972	nur in Anlagen genannt, nicht verortet						
 260974	Titel ohne gemeinsamen Ort, nicht verortet						
 260976	kein Ort						
@@ -16415,7 +16416,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261590	nur in Anlagen genannt, nicht verortet						
 261592	nur in Anlagen genannt, nicht verortet						
 261593	nur in Anlagen genannt, nicht verortet						
-261594	kein Ort						
 261594-01	kein Ort						
 261595	Titel ohne gemeinsamen Ort, nicht verortet						
 261596	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16654,6 +16654,9 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261837	verortet	Hauptteil	volltext_strasse	Kaiser-Karl-Ring	Nordstadt	niedrig	1
 261837	verortet	Hauptteil	volltext_strasse+hausnummer	Graurheindorfer Straße	Bonn-Castell	mittel	2
 261837	verortet	Hauptteil	volltext_strasse+hausnummer	Kaiser-Karl-Ring	Bonn-Castell	mittel	2
+261837-01 ST	verortet	Hauptteil	volltext_ortsteil_adjektiv	Graurheindorf	Graurheindorf	niedrig	1
+261837-01 ST	verortet	Hauptteil	volltext_strasse+hausnummer	Kaiser-Karl-Ring	Bonn-Castell	niedrig	1
+261837-01 ST	verortet	Hauptteil	volltext_strasse+hausnummer	Kölnstraße	Bonn-Castell	niedrig	1
 261838	Titel ohne gemeinsamen Ort, nicht verortet						
 261840	kein Ort						
 261840-01 AA	kein Ort						
