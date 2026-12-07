@@ -15289,6 +15289,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Bischofsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Stiftsplatz	Bonn-Zentrum	niedrig	1
 260608-01 ST	verortet	Hauptteil	volltext_strasse	Theaterplatz	Alt-Godesberg	niedrig	1
+260609	Titel ohne gemeinsamen Ort, nicht verortet						
 260611	nur in Anlagen genannt, nicht verortet						
 260611-01 ST	kein Ort						
 260611-02 ST	kein Ort						
@@ -15710,6 +15711,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Argelanderstraße	Südstadt	niedrig	1
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Ermekeilstraße	Südstadt	niedrig	1
 260971	kein Ort						
+260971-01 ST	kein Ort						
 260972	nur in Anlagen genannt, nicht verortet						
 260974	Titel ohne gemeinsamen Ort, nicht verortet						
 260976	kein Ort						
@@ -16416,6 +16418,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261590	nur in Anlagen genannt, nicht verortet						
 261592	nur in Anlagen genannt, nicht verortet						
 261593	nur in Anlagen genannt, nicht verortet						
+261594	kein Ort						
 261594-01	kein Ort						
 261595	Titel ohne gemeinsamen Ort, nicht verortet						
 261596	Titel ohne gemeinsamen Ort, nicht verortet						
