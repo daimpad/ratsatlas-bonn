@@ -1,5 +1,5 @@
 {
- "abruf": "2026-11-30T06:59:34+00:00",
+ "abruf": "2026-12-07T06:58:45+00:00",
  "dateien": [
   {
    "rolle": "seite",
@@ -7,7 +7,7 @@
    "datei": "dataset.html",
    "bytes": 44361,
    "typ": "text/html; charset=utf-8",
-   "sha256": "36fcbbfe79080f4bd88bcc99746f11637fa1a8d0fd13ea14e6dfc6c7aa3386c4"
+   "sha256": "ed7f04c6245b58cf7601ee3fb684e459efd17e3ed8922fe13690dfe97399441b"
   },
   {
    "rolle": "seite",
@@ -15,7 +15,7 @@
    "datei": "dataset.html",
    "bytes": 44361,
    "typ": "text/html; charset=utf-8",
-   "sha256": "36fcbbfe79080f4bd88bcc99746f11637fa1a8d0fd13ea14e6dfc6c7aa3386c4"
+   "sha256": "ed7f04c6245b58cf7601ee3fb684e459efd17e3ed8922fe13690dfe97399441b"
   }
  ],
  "fehler": [
