@@ -464,8 +464,11 @@ jobs:
             data/raw/STAND.json
             data/raw/meetings.json
             data/raw/legislative_terms.json
+            data/raw/besetzung.json
+          # dieselbe Dateiliste wie im Job build und kein Rückfall auf ältere Stände (08.12.2026: wegen der fehlenden
+          # besetzung.json fand dieser Schritt seit dem 27.10.2026 den Stand des Laufs nicht und nahm still einen alten)
           key: raw-${{ github.run_id }}
-          restore-keys: raw-
+          fail-on-cache-miss: true
 
       - name: Volltexte dieses Laufs
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
