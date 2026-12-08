@@ -27,13 +27,13 @@ drucksache	feld	export	oparl_api	ergebnis
 261096	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
 261096	beratungen	1	1	ok
 261096	orte_stufe_a			ok
-201471	reference	201471	201471	ok
-201471	name	Endenicher Allee - Straßenplanung zwischen Alfred-Bucherer-Straße und BAB 565	Endenicher Allee - Straßenplanung zwischen Alfred-Bucherer-Straße und BAB 565	ok
-201471	date	2020-08-15	2020-08-15	ok
-201471	paper_type	Beschlussvorlage	Beschlussvorlage	ok
-201471	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	ok
-201471	beratungen	2	2	ok
-201471	orte_stufe_a			ok
+201432	reference	201432	201432	ok
+201432	name	Neubau Kinderspielplatz 'Auf dem Hügel' in Bonn-Endenich	Neubau Kinderspielplatz 'Auf dem Hügel' in Bonn-Endenich	ok
+201432	date	2020-07-28	2020-07-28	ok
+201432	paper_type	Beschlussvorlage: Einleitung	Beschlussvorlage: Einleitung	ok
+201432	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/239	https://www.bonn.sitzung-online.de/oparl/organizations/at/239	ok
+201432	beratungen	2	2	ok
+201432	orte_stufe_a			ok
 220663	reference	220663	220663	ok
 220663	name	"Überarbeitung der Anschlusssituation bzgl. Verkehrsversuch: ""Umweltspur"" auf dem Hermann-Wandersleb-Ring"	"Überarbeitung der Anschlusssituation bzgl. Verkehrsversuch: ""Umweltspur"" auf dem Hermann-Wandersleb-Ring"	ok
 220663	date	2022-05-19	2022-05-19	ok
@@ -48,27 +48,27 @@ drucksache	feld	export	oparl_api	ergebnis
 231034-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	ok
 231034-01 ST	beratungen	1	1	ok
 231034-01 ST	orte_stufe_a			ok
-200352	reference	200352	200352	ok
-200352	name	Übernahme von Gedenkstätte und NS-Dokumentationszentrum in die Trägerschaft der Stadt Bonn	Übernahme von Gedenkstätte und NS-Dokumentationszentrum in die Trägerschaft der Stadt Bonn	ok
-200352	date	2020-03-09	2020-03-09	ok
-200352	paper_type	Beschlussvorlage	Beschlussvorlage	ok
-200352	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/21	https://www.bonn.sitzung-online.de/oparl/organizations/at/21	ok
-200352	beratungen	4	4	ok
-200352	orte_stufe_a			ok
-190301	reference	190301	190301	ok
-190301	name	Fußweg zwischen der Straße Am Burggraben und dem „Endenicher Park“ (alt: 1912879)	Fußweg zwischen der Straße Am Burggraben und dem „Endenicher Park“ (alt: 1912879)	ok
-190301	date	2019-10-15	2019-10-15	ok
-190301	paper_type	Antrag	Antrag	ok
-190301	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/143	https://www.bonn.sitzung-online.de/oparl/organizations/at/143	ok
-190301	beratungen	1	1	ok
-190301	orte_stufe_a	https://www.bonn.sitzung-online.de/oparl/locations/21937;https://www.bonn.sitzung-online.de/oparl/locations/22093	https://www.bonn.sitzung-online.de/oparl/locations/21937;https://www.bonn.sitzung-online.de/oparl/locations/22093	ok
-190807	reference	190807	190807	ok
-190807	name	Maßnahmen zur Steigerung der Verkehrssicherheit- und Lenkung an der Ecke Pastoratsgasse/Am Burggraben	Maßnahmen zur Steigerung der Verkehrssicherheit- und Lenkung an der Ecke Pastoratsgasse/Am Burggraben	ok
-190807	date	2019-11-21	2019-11-21	ok
-190807	paper_type	Antrag	Antrag	ok
-190807	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-190807	beratungen	1	1	ok
-190807	orte_stufe_a			ok
+190936-1 ST	reference	190936-1 ST	190936-1 ST	ok
+190936-1 ST	name	Studentischer Wohnraum in Campus Poppelsdorf und Campus Endenich	Studentischer Wohnraum in Campus Poppelsdorf und Campus Endenich	ok
+190936-1 ST	date	2020-02-14	2020-02-14	ok
+190936-1 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
+190936-1 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	ok
+190936-1 ST	beratungen	1	1	ok
+190936-1 ST	orte_stufe_a			ok
+200797	reference	200797	200797	ok
+200797	name	Sachstand Förderprojekt „Emissionsfreie Innenstadt“	Sachstand Förderprojekt „Emissionsfreie Innenstadt“	ok
+200797	date	2020-05-14	2020-05-14	ok
+200797	paper_type	Mitteilungsvorlage	Mitteilungsvorlage	ok
+200797	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	ok
+200797	beratungen	3	3	ok
+200797	orte_stufe_a			ok
+190741	reference	190741	190741	ok
+190741	name	Genehmigung der baureifen Planung zum Ausbau des Václav-Havel-Platz im Geltungsbereich des Bebauungsplanes Nr. 6322-1 in Bonn-Endenich (alt: 1912669, FF: Amt 63)	Genehmigung der baureifen Planung zum Ausbau des Václav-Havel-Platz im Geltungsbereich des Bebauungsplanes Nr. 6322-1 in Bonn-Endenich (alt: 1912669, FF: Amt 63)	ok
+190741	date	2019-11-11	2019-11-11	ok
+190741	paper_type	Beschlussvorlage	Beschlussvorlage	ok
+190741	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/222	https://www.bonn.sitzung-online.de/oparl/organizations/at/222	ok
+190741	beratungen	1	1	ok
+190741	orte_stufe_a			ok
 252704	reference	252704	252704	ok
 252704	name	Einleitung des Vergabeverfahrens zur Ergänzung des Verkehrsgrüns in Bonn- Nordstadt, -Weststadt und -Endenich	Einleitung des Vergabeverfahrens zur Ergänzung des Verkehrsgrüns in Bonn- Nordstadt, -Weststadt und -Endenich	ok
 252704	date	2025-03-26	2025-03-26	ok
@@ -76,20 +76,20 @@ drucksache	feld	export	oparl_api	ergebnis
 252704	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/293	https://www.bonn.sitzung-online.de/oparl/organizations/at/293	ok
 252704	beratungen	1	1	ok
 252704	orte_stufe_a			ok
-190912-1 ST	reference	190912-1 ST	190912-1 ST	ok
-190912-1 ST	name	Bürgerantrag: Bewohnerparken im Bereich Euskirchener Str. [Hausnummer ausgelassen] - Stellungnahme der Verwaltung	Bürgerantrag: Bewohnerparken im Bereich Euskirchener Str. [Hausnummer ausgelassen] - Stellungnahme der Verwaltung	ok
-190912-1 ST	date	2020-01-07	2020-01-07	ok
-190912-1 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
-190912-1 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/190	https://www.bonn.sitzung-online.de/oparl/organizations/at/190	ok
-190912-1 ST	beratungen	1	1	ok
-190912-1 ST	orte_stufe_a	https://www.bonn.sitzung-online.de/oparl/locations/22996	https://www.bonn.sitzung-online.de/oparl/locations/22996	ok
-242332-03 AA	reference	242332-03 AA	242332-03 AA	ok
-242332-03 AA	name	Volt-/Grüne-Änderungsantrag: Verkauf von Ökopunkten für den 6-streifigen Ausbau der BAB 565 zwischen der AS BN-Endenich und dem AK BN-Nord Antrag zur Vorlage 242332	Volt-/Grüne-Änderungsantrag: Verkauf von Ökopunkten für den 6-streifigen Ausbau der BAB 565 zwischen der AS BN-Endenich und dem AK BN-Nord Antrag zur Vorlage 242332	ok
-242332-03 AA	date	2026-11-25	2026-11-25	ok
-242332-03 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
-242332-03 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-242332-03 AA	beratungen	2	2	ok
-242332-03 AA	orte_stufe_a			ok
+191019	reference	191019	191019	ok
+191019	name	Umsetzung der Leitlinien Bürgerbeteiligung - Veröffentlichung der Vorhabenliste	Umsetzung der Leitlinien Bürgerbeteiligung - Veröffentlichung der Vorhabenliste	ok
+191019	date	2020-01-13	2020-01-13	ok
+191019	paper_type	Beschlussvorlage	Beschlussvorlage	ok
+191019	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	ok
+191019	beratungen	2	2	ok
+191019	orte_stufe_a			ok
+262114-01 ST	reference	262114-01 ST	262114-01 ST	ok
+262114-01 ST	name	Volt-Anfrage: Feinstaubbelastung (PM2,5 und NO₂), Gesundheitsschutz und planerische Vorsorge in Bonn	Volt-Anfrage: Feinstaubbelastung (PM2,5 und NO₂), Gesundheitsschutz und planerische Vorsorge in Bonn	ok
+262114-01 ST	date	2026-12-07	2026-12-07	ok
+262114-01 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
+262114-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/303	https://www.bonn.sitzung-online.de/oparl/organizations/at/303	ok
+262114-01 ST	beratungen	2	2	ok
+262114-01 ST	orte_stufe_a			ok
 254017-01 ST	reference	254017-01 ST	254017-01 ST	ok
 254017-01 ST	name	Stellungnahme zum Bürgerantrag: Antrag auf Einrichtung von Zebrastreifen und Geschwindigkeitsbegrenzung in der Straße „Am Propsthof“	Stellungnahme zum Bürgerantrag: Antrag auf Einrichtung von Zebrastreifen und Geschwindigkeitsbegrenzung in der Straße „Am Propsthof“	ok
 254017-01 ST	date	2026-03-24	2026-03-24	ok
@@ -97,13 +97,13 @@ drucksache	feld	export	oparl_api	ergebnis
 254017-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/187	https://www.bonn.sitzung-online.de/oparl/organizations/at/187	ok
 254017-01 ST	beratungen	1	1	ok
 254017-01 ST	orte_stufe_a	https://www.bonn.sitzung-online.de/oparl/locations/21019;https://www.bonn.sitzung-online.de/oparl/locations/22309	https://www.bonn.sitzung-online.de/oparl/locations/21019;https://www.bonn.sitzung-online.de/oparl/locations/22309	ok
-200120	reference	200120	200120	ok
-200120	name	Kennzahlen Bonner Büromarkt Kalenderjahr 2019	Kennzahlen Bonner Büromarkt Kalenderjahr 2019	ok
-200120	date	2020-01-29	2020-01-29	ok
-200120	paper_type	Mitteilungsvorlage	Mitteilungsvorlage	ok
-200120	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/4	https://www.bonn.sitzung-online.de/oparl/organizations/at/4	ok
-200120	beratungen	1	1	ok
-200120	orte_stufe_a			ok
+190639-1 ST	reference	190639-1 ST	190639-1 ST	ok
+190639-1 ST	name	Endenicher Allee - Straßengestaltung nach Abschluss der Kanalsanierung	Endenicher Allee - Straßengestaltung nach Abschluss der Kanalsanierung	ok
+190639-1 ST	date	2020-01-27	2020-01-27	ok
+190639-1 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
+190639-1 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	ok
+190639-1 ST	beratungen	1	1	ok
+190639-1 ST	orte_stufe_a			ok
 253055	reference	253055	253055	ok
 253055	name	Soziale Erhaltungssatzungen in Bonn. Hier: Ergebnisse gesamtstädtisches Grobscreening und Festlegung des weiteren Vorgehens	Soziale Erhaltungssatzungen in Bonn. Hier: Ergebnisse gesamtstädtisches Grobscreening und Festlegung des weiteren Vorgehens	ok
 253055	date	2025-06-23	2025-06-23	ok
@@ -125,13 +125,13 @@ drucksache	feld	export	oparl_api	ergebnis
 201308-01 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
 201308-01 AA	beratungen	3	3	ok
 201308-01 AA	orte_stufe_a			ok
-200577	reference	200577	200577	ok
-200577	name	Endenicher Allee - Planung	Endenicher Allee - Planung	ok
-200577	date	2020-05-14	2020-05-14	ok
-200577	paper_type	Beschlussvorlage	Beschlussvorlage	ok
-200577	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	ok
-200577	beratungen	2	2	ok
-200577	orte_stufe_a			ok
+200563	reference	200563	200563	ok
+200563	name	Umfrage im Rahmen der Fortschreibung des Lärmaktionsplans	Umfrage im Rahmen der Fortschreibung des Lärmaktionsplans	ok
+200563	date	2020-04-03	2020-04-03	ok
+200563	paper_type	Mitteilungsvorlage	Mitteilungsvorlage	ok
+200563	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	ok
+200563	beratungen	2	2	ok
+200563	orte_stufe_a			ok
 212386	reference	212386	212386	ok
 212386	name	Sofortmaßnahme zur Wiederherstellung von Mindestbreiten auf Gehwegen	Sofortmaßnahme zur Wiederherstellung von Mindestbreiten auf Gehwegen	ok
 212386	date	2022-01-05	2022-01-05	ok
@@ -174,34 +174,34 @@ drucksache	feld	export	oparl_api	ergebnis
 210274-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	ok
 210274-01 ST	beratungen	1	1	ok
 210274-01 ST	orte_stufe_a			ok
-190238	reference	190238	190238	ok
-190238	name	Begrünung von Bahntrassen (alt: 1912638)	Begrünung von Bahntrassen (alt: 1912638)	ok
-190238	date	2019-10-14	2019-10-14	ok
-190238	paper_type	Antrag	Antrag	ok
-190238	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-190238	beratungen	1	1	ok
-190238	orte_stufe_a			ok
-253456	reference	253456	253456	ok
-253456	name	"Bürgerantrag: Überprüfung zur Kooperationsvereinbarung SEVAS und der Verkehrsführung ""An der Josefshöhe"""	"Bürgerantrag: Überprüfung zur Kooperationsvereinbarung SEVAS und der Verkehrsführung ""An der Josefshöhe"""	ok
-253456	date	2025-07-07	2025-07-07	ok
-253456	paper_type	Anregungen und Beschwerden	Anregungen und Beschwerden	ok
-253456	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	ok
-253456	beratungen	1	1	ok
-253456	orte_stufe_a	https://www.bonn.sitzung-online.de/oparl/locations/22564	https://www.bonn.sitzung-online.de/oparl/locations/22564	ok
-200282	reference	200282	200282	ok
-200282	name	Bürgerantrag: Verkehrssituation Peter-Klein-Str. Buschdorf	Bürgerantrag: Verkehrssituation Peter-Klein-Str. Buschdorf	ok
-200282	date	2020-02-12	2020-02-12	ok
-200282	paper_type	Bürgerantrag § 24 GO - Öffentlich	Bürgerantrag § 24 GO - Öffentlich	ok
-200282	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	https://www.bonn.sitzung-online.de/oparl/organizations/at/169	ok
-200282	beratungen	1	1	ok
-200282	orte_stufe_a			ok
-232165	reference	232165	232165	ok
-232165	name	Tagesordnungspunkte der nichtöffentlichen Sitzung des Ausschusses für Kinder, Jugend und Familie am 29.11.2023	Tagesordnungspunkte der nichtöffentlichen Sitzung des Ausschusses für Kinder, Jugend und Familie am 29.11.2023	ok
-232165	date	2023-11-15	2023-11-15	ok
-232165	paper_type	Tagesordnungspunkte in nichtöffentlicher Sitzung	Tagesordnungspunkte in nichtöffentlicher Sitzung	ok
-232165	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/24	https://www.bonn.sitzung-online.de/oparl/organizations/at/24	ok
-232165	beratungen	1	1	ok
-232165	orte_stufe_a			ok
+200398	reference	200398	200398	ok
+200398	name	Stadtradeln 2020	Stadtradeln 2020	ok
+200398	date	2020-03-03	2020-03-03	ok
+200398	paper_type	Mitteilungsvorlage	Mitteilungsvorlage	ok
+200398	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/219	https://www.bonn.sitzung-online.de/oparl/organizations/at/219	ok
+200398	beratungen	2	2	ok
+200398	orte_stufe_a			ok
+252856-05 AA	reference	252856-05 AA	252856-05 AA	ok
+252856-05 AA	name	Änderungsantrag: Erhalt der Sporthalle J des Friedrich-List-Berufskolleg – Änderungsantrag zur Prioritätenliste für Projekte/Maßnahmen im SGB, DS-Nr. 252856	Änderungsantrag: Erhalt der Sporthalle J des Friedrich-List-Berufskolleg – Änderungsantrag zur Prioritätenliste für Projekte/Maßnahmen im SGB, DS-Nr. 252856	ok
+252856-05 AA	date	2025-07-03	2025-07-03	ok
+252856-05 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
+252856-05 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+252856-05 AA	beratungen	1	1	ok
+252856-05 AA	orte_stufe_a			ok
+200250	reference	200250	200250	ok
+200250	name	Punkte der nichtöffentlichen Sitzung	Punkte der nichtöffentlichen Sitzung	ok
+200250	date	2020-02-10	2020-02-10	ok
+200250	paper_type	Tagesordnungspunkte in nichtöffentlicher Sitzung	Tagesordnungspunkte in nichtöffentlicher Sitzung	ok
+200250	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/140	https://www.bonn.sitzung-online.de/oparl/organizations/at/140	ok
+200250	beratungen	1	1	ok
+200250	orte_stufe_a			ok
+232164	reference	232164	232164	ok
+232164	name	Einleitung des Vergabeverfahrens zur Erneuerung von Palisaden und Einfassungen auf Spielplätzen im gesamten Bonner Stadtgebiet 2024	Einleitung des Vergabeverfahrens zur Erneuerung von Palisaden und Einfassungen auf Spielplätzen im gesamten Bonner Stadtgebiet 2024	ok
+232164	date	2023-12-08	2023-12-08	ok
+232164	paper_type	Beschlussvorlage: Einleitung	Beschlussvorlage: Einleitung	ok
+232164	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/298	https://www.bonn.sitzung-online.de/oparl/organizations/at/298	ok
+232164	beratungen	1	1	ok
+232164	orte_stufe_a			ok
 200532-02	reference	200532-02	200532-02	ok
 200532-02	name	BBB-Anfrage Haus der Bildung Drucksachengruppe 200532 ff	BBB-Anfrage Haus der Bildung Drucksachengruppe 200532 ff	ok
 200532-02	date	2023-01-11	2023-01-11	ok
@@ -216,55 +216,55 @@ drucksache	feld	export	oparl_api	ergebnis
 241385-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	https://www.bonn.sitzung-online.de/oparl/organizations/at/227	ok
 241385-01 ST	beratungen	1	1	ok
 241385-01 ST	orte_stufe_a			ok
-230785	reference	230785	230785	ok
-230785	name	Anpassung an den Klimawandel – Bewilligung des nachhaltigen Anpassungskonzepts im Förderschwerpunkt „Erstellung eines Anpassungskonzepts“ des BMUV	Anpassung an den Klimawandel – Bewilligung des nachhaltigen Anpassungskonzepts im Förderschwerpunkt „Erstellung eines Anpassungskonzepts“ des BMUV	ok
-230785	date	2023-05-20	2023-05-20	ok
-230785	paper_type	Mitteilungsvorlage	Mitteilungsvorlage	ok
-230785	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/300	https://www.bonn.sitzung-online.de/oparl/organizations/at/300	ok
-230785	beratungen	1	1	ok
-230785	orte_stufe_a			ok
-240500	reference	240500	240500	ok
-240500	name	Realisierung Radpendlerweg bahnparallel Bonn-Bad-Godesberg	Realisierung Radpendlerweg bahnparallel Bonn-Bad-Godesberg	ok
-240500	date	2024-03-19	2024-03-19	ok
-240500	paper_type	Anregungen und Beschwerden	Anregungen und Beschwerden	ok
-240500	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/321	https://www.bonn.sitzung-online.de/oparl/organizations/at/321	ok
-240500	beratungen	1	1	ok
-240500	orte_stufe_a			ok
-240020-02 AA	reference	240020-02 AA	240020-02 AA	ok
-240020-02 AA	name	Rhein.Grün - Änderungsantrag: Neuaufstellung eines Gesamtlandschaftsplan für die Stadt Bonn Antrag zur Vorlage 240020	Rhein.Grün - Änderungsantrag: Neuaufstellung eines Gesamtlandschaftsplan für die Stadt Bonn Antrag zur Vorlage 240020	ok
-240020-02 AA	date	2024-04-16	2024-04-16	ok
-240020-02 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
-240020-02 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-240020-02 AA	beratungen	1	1	ok
-240020-02 AA	orte_stufe_a			ok
-241031-01 ST	reference	241031-01 ST	241031-01 ST	ok
-241031-01 ST	name	BBB-Anfrage: Zivilschutz	BBB-Anfrage: Zivilschutz	ok
-241031-01 ST	date	2024-07-04	2024-07-04	ok
-241031-01 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
-241031-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/192	https://www.bonn.sitzung-online.de/oparl/organizations/at/192	ok
-241031-01 ST	beratungen	2	2	ok
-241031-01 ST	orte_stufe_a			ok
-201482-2 AA	reference	201482-2 AA	201482-2 AA	ok
-201482-2 AA	name	Sanierung Stadthalle Bad Godesberg Antrag zur Vorlage 201482	Sanierung Stadthalle Bad Godesberg Antrag zur Vorlage 201482	ok
-201482-2 AA	date	2020-09-29	2020-09-29	ok
-201482-2 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
-201482-2 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-201482-2 AA	beratungen	1	1	ok
-201482-2 AA	orte_stufe_a			ok
-253952	reference	253952	253952	ok
-253952	name	"Satzungsbeschluss der Denkmalbereichssatzung ""Combahnviertel"" im Stadtbezirk Beuel, Ortsteil Mitte"	"Satzungsbeschluss der Denkmalbereichssatzung ""Combahnviertel"" im Stadtbezirk Beuel, Ortsteil Mitte"	ok
-253952	date	2026-02-23	2026-02-23	ok
-253952	paper_type	Beschlussvorlage	Beschlussvorlage	ok
-253952	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/226	https://www.bonn.sitzung-online.de/oparl/organizations/at/226	ok
-253952	beratungen	3	3	ok
-253952	orte_stufe_a			ok
-190089	reference	190089	190089	ok
-190089	name	Bürgerantrag: Verbesserung der Verkehrssicherheit und Verkehrsberuhigung in den Fahrradstraßen Augustastraße und Teutonenstraße (alt: 1911345, FF: Dez OB)	Bürgerantrag: Verbesserung der Verkehrssicherheit und Verkehrsberuhigung in den Fahrradstraßen Augustastraße und Teutonenstraße (alt: 1911345, FF: Dez OB)	ok
-190089	date	2020-09-22	2020-09-22	ok
-190089	paper_type	Bürgerantrag § 24 GO - Öffentlich	Bürgerantrag § 24 GO - Öffentlich	ok
-190089	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/141	https://www.bonn.sitzung-online.de/oparl/organizations/at/141	ok
-190089	beratungen	1	1	ok
-190089	orte_stufe_a			ok
+230784	reference	230784	230784	ok
+230784	name	Anti-Diskriminierungs-Fortbildungen und Sensibilisierungsarbeit in Öffentlichen Diensten der Stadt	Anti-Diskriminierungs-Fortbildungen und Sensibilisierungsarbeit in Öffentlichen Diensten der Stadt	ok
+230784	date	2023-05-23	2023-05-23	ok
+230784	paper_type	Große Anfrage	Große Anfrage	ok
+230784	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/148	https://www.bonn.sitzung-online.de/oparl/organizations/at/148	ok
+230784	beratungen	1	1	ok
+230784	orte_stufe_a			ok
+240499	reference	240499	240499	ok
+240499	name	Interfraktioneller Antrag von BBB, CDU, SPD, FDP: Brunnenanlage am Ria-Maternus-Platz	Interfraktioneller Antrag von BBB, CDU, SPD, FDP: Brunnenanlage am Ria-Maternus-Platz	ok
+240499	date	2024-03-21	2024-03-21	ok
+240499	paper_type	Antrag	Antrag	ok
+240499	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+240499	beratungen	1	1	ok
+240499	orte_stufe_a			ok
+240020-01 AA	reference	240020-01 AA	240020-01 AA	ok
+240020-01 AA	name	RheinGrün-Änderungsantrag: Neuaufstellung eines Gesamtlandschaftsplan für die Stadt Bonn Antrag zur Vorlage 240020	RheinGrün-Änderungsantrag: Neuaufstellung eines Gesamtlandschaftsplan für die Stadt Bonn Antrag zur Vorlage 240020	ok
+240020-01 AA	date	2024-04-16	2024-04-16	ok
+240020-01 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
+240020-01 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+240020-01 AA	beratungen	2	2	ok
+240020-01 AA	orte_stufe_a			ok
+240679-07 AA	reference	240679-07 AA	240679-07 AA	ok
+240679-07 AA	name	Fortschreibung des Nahverkehrsplanes – Maßnahmen zum Fahrplanwechsel im Dezember 2024 Antrag zur Vorlage 240679	Fortschreibung des Nahverkehrsplanes – Maßnahmen zum Fahrplanwechsel im Dezember 2024 Antrag zur Vorlage 240679	ok
+240679-07 AA	date	2024-06-20	2024-06-20	ok
+240679-07 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
+240679-07 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+240679-07 AA	beratungen	1	1	ok
+240679-07 AA	orte_stufe_a			ok
+201681-1 ST	reference	201681-1 ST	201681-1 ST	ok
+201681-1 ST	name	Umsetzung des Beschlusses „Fassadengestaltung“ 1613217NV3	Umsetzung des Beschlusses „Fassadengestaltung“ 1613217NV3	ok
+201681-1 ST	date	2020-09-29	2020-09-29	ok
+201681-1 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
+201681-1 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/80	https://www.bonn.sitzung-online.de/oparl/organizations/at/80	ok
+201681-1 ST	beratungen	1	1	ok
+201681-1 ST	orte_stufe_a			ok
+253951	reference	253951	253951	ok
+253951	name	CDU-Anfrage: Umgang mit Baumpflanzungen und -ersatzmaßnahmen im Stadtbezirk Hardtberg – Auswirkungen auf private Anlieger und Transparenz der Entscheidungsprozesse	CDU-Anfrage: Umgang mit Baumpflanzungen und -ersatzmaßnahmen im Stadtbezirk Hardtberg – Auswirkungen auf private Anlieger und Transparenz der Entscheidungsprozesse	ok
+253951	date	2025-11-12	2025-11-12	ok
+253951	paper_type	Große Anfrage	Große Anfrage	ok
+253951	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+253951	beratungen	1	1	ok
+253951	orte_stufe_a			ok
+262334	reference	262334	262334	ok
+262334	name	Bürgerantrag: Pflanzung von Straßenbäumen in der Burbankstraße in Vilich-Müldorf	Bürgerantrag: Pflanzung von Straßenbäumen in der Burbankstraße in Vilich-Müldorf	ok
+262334	date	2026-12-07	2026-12-07	ok
+262334	paper_type	Anregungen und Beschwerden	Anregungen und Beschwerden	ok
+262334	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/149	https://www.bonn.sitzung-online.de/oparl/organizations/at/149	ok
+262334	beratungen	1	1	ok
+262334	orte_stufe_a			ok
 211403-01 ST	reference	211403-01 ST	211403-01 ST	ok
 211403-01 ST	name	Ausbau Rita-Maiburg-Straße in Bonn-Lengsdorf	Ausbau Rita-Maiburg-Straße in Bonn-Lengsdorf	ok
 211403-01 ST	date	2021-10-04	2021-10-04	ok
@@ -272,20 +272,20 @@ drucksache	feld	export	oparl_api	ergebnis
 211403-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	https://www.bonn.sitzung-online.de/oparl/organizations/at/224	ok
 211403-01 ST	beratungen	1	1	ok
 211403-01 ST	orte_stufe_a			ok
-200438-2 ST	reference	200438-2 ST	200438-2 ST	ok
-200438-2 ST	name	„Wirtschaftlichkeitsuntersuchung“ hinsichtlich der Sanierung bzw. des Neubaus des Stadthauses	„Wirtschaftlichkeitsuntersuchung“ hinsichtlich der Sanierung bzw. des Neubaus des Stadthauses	ok
-200438-2 ST	date	2020-07-20	2020-07-20	ok
-200438-2 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
-200438-2 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/197	https://www.bonn.sitzung-online.de/oparl/organizations/at/197	ok
-200438-2 ST	beratungen	1	1	ok
-200438-2 ST	orte_stufe_a			ok
-240344	reference	240344	240344	ok
-240344	name	CDU-Antrag: Sachstandsbericht zu Bahnlärm in Bonn und im Rhein-Sieg-Kreis	CDU-Antrag: Sachstandsbericht zu Bahnlärm in Bonn und im Rhein-Sieg-Kreis	ok
-240344	date	2024-02-22	2024-02-22	ok
-240344	paper_type	Antrag	Antrag	ok
-240344	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-240344	beratungen	1	1	ok
-240344	orte_stufe_a			ok
+200974-2	reference	200974-2	200974-2	ok
+200974-2	name	Erweiterung infolge der Umstellung G8 – G9 des Konrad-Adenauer-Gymnasiums, Max-Planck-Straße 24, 53177 Bonn - Pennenfeld	Erweiterung infolge der Umstellung G8 – G9 des Konrad-Adenauer-Gymnasiums, Max-Planck-Straße 24, 53177 Bonn - Pennenfeld	ok
+200974-2	date	2020-07-08	2020-07-08	ok
+200974-2	paper_type	Mitteilungsvorlage	Mitteilungsvorlage	ok
+200974-2	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/80	https://www.bonn.sitzung-online.de/oparl/organizations/at/80	ok
+200974-2	beratungen	1	1	ok
+200974-2	orte_stufe_a			ok
+240343	reference	240343	240343	ok
+240343	name	CDU-Antrag: Verkehrsführung Kaiserstraße	CDU-Antrag: Verkehrsführung Kaiserstraße	ok
+240343	date	2024-02-22	2024-02-22	ok
+240343	paper_type	Antrag	Antrag	ok
+240343	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+240343	beratungen	1	1	ok
+240343	orte_stufe_a			ok
 212084	reference	212084	212084	ok
 212084	name	Auslastungszahlen Beethoven Orchester Bonn Spielzeit 2020/2021	Auslastungszahlen Beethoven Orchester Bonn Spielzeit 2020/2021	ok
 212084	date	2021-11-11	2021-11-11	ok
@@ -293,41 +293,41 @@ drucksache	feld	export	oparl_api	ergebnis
 212084	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/135	https://www.bonn.sitzung-online.de/oparl/organizations/at/135	ok
 212084	beratungen	1	1	ok
 212084	orte_stufe_a			ok
-260788	reference	260788	260788	ok
-260788	name	Grüne-Bezirksfraktion-Große Anfrage: Nachlassende Kontrollen bei der Parkraumüberwachung in der Nordstadt	Grüne-Bezirksfraktion-Große Anfrage: Nachlassende Kontrollen bei der Parkraumüberwachung in der Nordstadt	ok
-260788	date	2026-04-28	2026-04-28	ok
-260788	paper_type	Große Anfrage	Große Anfrage	ok
-260788	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-260788	beratungen	1	1	ok
-260788	orte_stufe_a			ok
-260268-01 ST	reference	260268-01 ST	260268-01 ST	ok
-260268-01 ST	name	Bau- und Schulsanierungsmaßnahmen an der Gertrud-Bäumer-Realschule und an der Elisabeth-Selbert-Gesamtschule	Bau- und Schulsanierungsmaßnahmen an der Gertrud-Bäumer-Realschule und an der Elisabeth-Selbert-Gesamtschule	ok
-260268-01 ST	date	2026-03-09	2026-03-09	ok
-260268-01 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
-260268-01 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/357	https://www.bonn.sitzung-online.de/oparl/organizations/at/357	ok
-260268-01 ST	beratungen	1	1	ok
-260268-01 ST	orte_stufe_a			ok
-231696	reference	231696	231696	ok
-231696	name	Nutzung des Gehweges vor dem Haus Aennchenplatz [Hausnummer ausgelassen]	Nutzung des Gehweges vor dem Haus Aennchenplatz [Hausnummer ausgelassen]	ok
-231696	date	2023-09-14	2023-09-14	ok
-231696	paper_type	Große Anfrage	Große Anfrage	ok
-231696	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-231696	beratungen	1	1	ok
-231696	orte_stufe_a			ok
-230308-01	reference	230308-01	230308-01	ok
-230308-01	name	Verlängerung des Temporären Skulpturenpfades von 22 Skulpturen von Thomas Röthel rund um den Post Tower bis Ende April 2024	Verlängerung des Temporären Skulpturenpfades von 22 Skulpturen von Thomas Röthel rund um den Post Tower bis Ende April 2024	ok
-230308-01	date	2023-09-22	2023-09-22	ok
-230308-01	paper_type	Beschlussvorlage	Beschlussvorlage	ok
-230308-01	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/21	https://www.bonn.sitzung-online.de/oparl/organizations/at/21	ok
-230308-01	beratungen	1	1	ok
-230308-01	orte_stufe_a			ok
-252774	reference	252774	252774	ok
-252774	name	Antrag der CDU-Fraktion: Maßnahmen auf Basis der Jahresberichte 2023 und 2024 des Dienstleistungszentrums	Antrag der CDU-Fraktion: Maßnahmen auf Basis der Jahresberichte 2023 und 2024 des Dienstleistungszentrums	ok
-252774	date	2025-03-18	2025-03-18	ok
-252774	paper_type	Antrag	Antrag	ok
-252774	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
-252774	beratungen	2	2	ok
-252774	orte_stufe_a			ok
+260400-10 AA	reference	260400-10 AA	260400-10 AA	ok
+260400-10 AA	name	Volt-/Grüne-Änderungsantrag zur Zuständigkeitsordnung der Ausschüsse des Rates der Bundesstadt Bonn Antrag zur Vorlage 260400	Volt-/Grüne-Änderungsantrag zur Zuständigkeitsordnung der Ausschüsse des Rates der Bundesstadt Bonn Antrag zur Vorlage 260400	ok
+260400-10 AA	date	2026-04-27	2026-04-27	ok
+260400-10 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
+260400-10 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+260400-10 AA	beratungen	2	2	ok
+260400-10 AA	orte_stufe_a			ok
+260373	reference	260373	260373	ok
+260373	name	Dringlichkeitsantrag der GRÜNEN Fraktion - Weiteres Vorgehen Seilbahn	Dringlichkeitsantrag der GRÜNEN Fraktion - Weiteres Vorgehen Seilbahn	ok
+260373	date	2026-03-06	2026-03-06	ok
+260373	paper_type	Dringlichkeitsantrag	Dringlichkeitsantrag	ok
+260373	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+260373	beratungen	1	1	ok
+260373	orte_stufe_a			ok
+231695	reference	231695	231695	ok
+231695	name	Zustand der Außenflächen des Hauses Aennchenplatz 2	Zustand der Außenflächen des Hauses Aennchenplatz 2	ok
+231695	date	2023-09-14	2023-09-14	ok
+231695	paper_type	Antrag	Antrag	ok
+231695	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+231695	beratungen	1	1	ok
+231695	orte_stufe_a			ok
+231600	reference	231600	231600	ok
+231600	name	Erneuerung des Beschlusses zur Aufstellung des Bebauungsplans Nr. 6817-1 „Im Bendel“, Stadtbezirk Bad Godesberg, Ortsteil Godesberg-Nord	Erneuerung des Beschlusses zur Aufstellung des Bebauungsplans Nr. 6817-1 „Im Bendel“, Stadtbezirk Bad Godesberg, Ortsteil Godesberg-Nord	ok
+231600	date	2023-09-04	2023-09-04	ok
+231600	paper_type	Mitteilungsvorlage	Mitteilungsvorlage	ok
+231600	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/228	https://www.bonn.sitzung-online.de/oparl/organizations/at/228	ok
+231600	beratungen	1	1	ok
+231600	orte_stufe_a			ok
+240581-10 AA	reference	240581-10 AA	240581-10 AA	ok
+240581-10 AA	name	"Beschlussvorlage ""Regionales Fahrradmietsystem"" Antrag zur Vorlage 240581-04"	"Beschlussvorlage ""Regionales Fahrradmietsystem"" Antrag zur Vorlage 240581-04"	ok
+240581-10 AA	date	2025-03-18	2025-03-18	ok
+240581-10 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
+240581-10 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+240581-10 AA	beratungen	1	1	ok
+240581-10 AA	orte_stufe_a			ok
 220880	reference	220880	220880	ok
 220880	name	Bonner Klima-Preis (weiterqualifizierte Maßnahme aus dem Beschluss 200016 Klimanotstand und Umsetzung Klimamaßnahmen)	Bonner Klima-Preis (weiterqualifizierte Maßnahme aus dem Beschluss 200016 Klimanotstand und Umsetzung Klimamaßnahmen)	ok
 220880	date	2022-05-03	2022-05-03	ok
@@ -335,17 +335,17 @@ drucksache	feld	export	oparl_api	ergebnis
 220880	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/328	https://www.bonn.sitzung-online.de/oparl/organizations/at/328	ok
 220880	beratungen	1	1	ok
 220880	orte_stufe_a			ok
-190488-1 ST	reference	190488-1 ST	190488-1 ST	ok
-190488-1 ST	name	Grundstück in Bonn-Friesdorf, Weststraße [Hausnummer ausgelassen] - Umnutzung Betriebsgebäude in Kulturzentrum; DS 1611998NV5	Grundstück in Bonn-Friesdorf, Weststraße [Hausnummer ausgelassen] - Umnutzung Betriebsgebäude in Kulturzentrum; DS 1611998NV5	ok
-190488-1 ST	date	2019-11-12	2019-11-12	ok
-190488-1 ST	paper_type	Stellungnahme der Verwaltung	Stellungnahme der Verwaltung	ok
-190488-1 ST	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/32	https://www.bonn.sitzung-online.de/oparl/organizations/at/32	ok
-190488-1 ST	beratungen	2	2	ok
-190488-1 ST	orte_stufe_a			ok
-200837	reference	200837	200837	ok
-200837	name	Grundstück in Bonn, Bergstr. [Hausnummer ausgelassen] - Nutzungsänderung von Studentenwohnheim in ein Einfamilienhaus Az.: 167889 VO	Grundstück in Bonn, Bergstr. [Hausnummer ausgelassen] - Nutzungsänderung von Studentenwohnheim in ein Einfamilienhaus Az.: 167889 VO	ok
-200837	date	2020-05-19	2020-05-19	ok
-200837	paper_type	Beschlussvorlage	Beschlussvorlage	ok
-200837	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/232	https://www.bonn.sitzung-online.de/oparl/organizations/at/232	ok
-200837	beratungen	1	1	ok
-200837	orte_stufe_a	https://www.bonn.sitzung-online.de/oparl/locations/23003	https://www.bonn.sitzung-online.de/oparl/locations/23003	ok
+190714	reference	190714	190714	ok
+190714	name	Geschwindigkeitsanzeigen vor Kitas und Schulen	Geschwindigkeitsanzeigen vor Kitas und Schulen	ok
+190714	date	2019-11-08	2019-11-08	ok
+190714	paper_type	Antrag	Antrag	ok
+190714	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+190714	beratungen	3	3	ok
+190714	orte_stufe_a			ok
+200560-1 AA	reference	200560-1 AA	200560-1 AA	ok
+200560-1 AA	name	Masterplan Innere Stadt Bonn 2.0 - Antrag auf Städtebaufördermittel 2021-2025 hier: Vorschlagsliste der Projekte zur Planung und Umsetzung Antrag zur Vorlage 200560; Hier: Planerische Maßgaben für das Projekt Stiftsplatz	Masterplan Innere Stadt Bonn 2.0 - Antrag auf Städtebaufördermittel 2021-2025 hier: Vorschlagsliste der Projekte zur Planung und Umsetzung Antrag zur Vorlage 200560; Hier: Planerische Maßgaben für das Projekt Stiftsplatz	ok
+200560-1 AA	date	2020-05-05	2020-05-05	ok
+200560-1 AA	paper_type	Änderungsantrag	Änderungsantrag	ok
+200560-1 AA	under_direction_of	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	https://www.bonn.sitzung-online.de/oparl/organizations/at/160	ok
+200560-1 AA	beratungen	1	1	ok
+200560-1 AA	orte_stufe_a			ok

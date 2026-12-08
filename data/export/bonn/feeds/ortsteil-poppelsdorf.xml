@@ -3,11 +3,27 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-poppelsdorf</id>
 <title>Ratsatlas Bonn – Poppelsdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Poppelsdorf</subtitle>
-<updated>2026-11-26T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-poppelsdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:poppelsdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030845#vorlage</id>
+<title>Neue Vorlage 261700-08 ST: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027 hier: Stellungnahme zum BSW/SBI Änderungsantrag DS 261700-06 AA</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:poppelsdorf#261700-08%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030845"/>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030782#vorlage</id>
+<title>Neue Vorlage 261700-07 ST: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027 hier: Stellungnahme zur Großen Anfrage BBB DS-Nr. 261700-04</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:poppelsdorf#261700-07%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030782"/>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029348#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
 <title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „ohne Votum“ – 261700 Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
@@ -791,21 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:poppelsdorf#260745"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026718"/>
 <summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2026103#vorlage</id>
-<title>Neue Vorlage 260145-02: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2026 hier: N-Vorlage zum Verweis in die Fachausschüsse aus der Ratssitzung am 12.03.2026</title>
-<updated>2026-03-23T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:poppelsdorf#260145-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026103"/>
-<summary>Beschlussvorlage · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, die Friedhofsgebühren für 2026 zu ändern und neue Grabformen einzuführen. Dazu gehören pflegefreie Urnenwahlgräber, Bestattungsbäume und waldartige Flächen auf den Friedhöfen Poppelsdorf und Duisdorf. Auch die Gebühren für Kolumbarien werden korrigiert.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2026018#vorlage</id>
-<title>Neue Vorlage 260145-01 AA: Änderungsantrag der GRÜNEN Fraktion - Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2026 Antrag zur Vorlage 260145</title>
-<updated>2026-03-12T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:poppelsdorf#260145-01%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026018"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die GRÜNEN Fraktion beantragt Änderungen zur Gebührenkalkulation des Friedhofs- und Bestattungswesens für 2026. Die Gebühr für die Kapellennutzung soll nur auf 350 Euro steigen statt auf 532,21 Euro. Außerdem sollen neue Grabarten naturnah gestaltet und nach zwei Jahren überprüft werden.</summary>
 </entry>
 </feed>

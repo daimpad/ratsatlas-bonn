@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-ramersdorf</id>
 <title>Ratsatlas Bonn – Ramersdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Ramersdorf</subtitle>
-<updated>2026-11-28T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-ramersdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2025886#beratung-2026-12-02-Bezirksvertretung%20Beuel</id>
+<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260358 Aufforstung eines urbanen Kleinstwaldes</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#260358"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025886"/>
+<summary>Entscheidung am 2026-12-02; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030228#vorlage</id>
 <title>Neue Vorlage 262066: Einreichung von vier Förderanträgen zum Förderaufruf "Digitale Mobilitätslösungen zur Minderung der Verkehrs- und Umweltbelastung nach der Vollsperrung der Rheinbrücke Bonn-Nord" des Bundesverkehrsministeriums</title>
@@ -15,6 +23,14 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#262066"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030228"/>
 <summary>Mitteilungsvorlage · federführend: Dezernat III · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2025886#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260358 Aufforstung eines urbanen Kleinstwaldes</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#260358"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025886"/>
+<summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030656#vorlage</id>
@@ -249,14 +265,6 @@
 <summary>Empfehlung am 2026-07-15; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025886#beratung-2026-07-15-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
-<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260358 Aufforstung eines urbanen Kleinstwaldes</title>
-<updated>2026-07-15T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#260358"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025886"/>
-<summary>Empfehlung am 2026-07-15; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028236#vorlage</id>
 <title>Neue Vorlage 261165-01 ST: Bürgerantrag: Antrag auf Maßnahmen zur Reduzierung von Fremdverkehr und Parkdruck in Ramersdorf</title>
 <updated>2026-07-14T00:00:00Z</updated>
@@ -343,14 +351,6 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#260374"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025916"/>
 <summary>Anhörung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025886#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>
-<title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260358 Aufforstung eines urbanen Kleinstwaldes</title>
-<updated>2026-07-01T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#260358"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025886"/>
-<summary>Entscheidung am 2026-07-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025339#beratung-2026-07-01-Bezirksvertretung%20Beuel</id>

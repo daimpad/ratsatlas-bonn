@@ -1,4 +1,9 @@
 drucksache	zeitdimension	wert	quelle	status	bemerkung
+241829-02	datum_vorlage	2026-12-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
+241829-02	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+262114-01 ST	datum_vorlage	2026-12-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
+262114-01 ST	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+262114-01 ST	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 242332-03 AA	datum_vorlage	2026-11-25	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 242332-03 AA	beratung: Rat (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
 242332-03 AA	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)			unklar	Beratung ohne verknüpfte Sitzung
@@ -9,6 +14,7 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 262114	datum_vorlage	2026-11-10	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 262114	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 262114	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+262114	folgevorlage: 262114-01 ST	2026-12-07	oparl-bonn	belegt	Stellungnahme der Verwaltung
 261992	datum_vorlage	2026-11-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261992	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 262093	datum_vorlage	2026-11-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
@@ -565,6 +571,7 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 241829	datum_vorlage	2024-10-15	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241829	folgevorlage: 241829-01 ST	2024-10-24	oparl-bonn	belegt	Stellungnahme der Verwaltung
 241829	beratung: Bezirksvertretung Bonn (Entscheidung)	2024-11-05	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+241829	folgevorlage: 241829-02	2026-12-07	oparl-bonn	belegt	Mitteilungsvorlage
 241830	datum_vorlage	2024-10-15	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241830	folgevorlage: 241830-01 ST	2024-10-30	oparl-bonn	belegt	Stellungnahme der Verwaltung
 241830	beratung: Bezirksvertretung Bonn (Entscheidung)	2024-11-05	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt

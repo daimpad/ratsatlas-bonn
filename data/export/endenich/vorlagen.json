@@ -1,7 +1,7 @@
 {
  "meta": {
   "ortsteil": "Endenich",
-  "count": 712,
+  "count": 714,
   "sources": [
    {
     "name": "oparl-bonn",
@@ -42,6 +42,343 @@
   "note": "Einreichende (originators), fachliche Zuständigkeit (responsibility.kind = 'fachlich') und Ortsbezüge der Stufe B bzw. 'vererbt' (locations.stage, method, confidence, evidence) sind abgeleitet; ebenso Stand, Themen, Parteien und die gekennzeichneten KI-Kurzfassungen. Titel geschützter Drucksachen erscheinen ohne Hausnummer, alle Titel ohne Flurstücksnummer. Die übrigen Felder stammen aus den Quellen. Ergebnisse der Prüfungen von Hand: Dialog „Über“, „Wie sicher sind die Angaben?“."
  },
  "papers": [
+  {
+   "reference": "241829-02",
+   "name": "Steinweg Ersatzparkplatz Immenburg",
+   "paper_type": "Mitteilungsvorlage",
+   "date": "2026-12-07",
+   "amt": "61 Stadtplanungsamt",
+   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030820",
+   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=3279971&OTYP=41",
+   "responsibility": [
+    {
+     "kind": "federfuehrend",
+     "method": "underDirectionOf",
+     "evidence": null,
+     "derived": 0,
+     "label": "61 Stadtplanungsamt",
+     "name": "61-3 Stadtverkehr"
+    }
+   ],
+   "originators": [
+    {
+     "actor": "Verwaltung",
+     "actor_type": "Verwaltung",
+     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/227",
+     "method": "paper_type",
+     "evidence": "Mitteilungsvorlage",
+     "derived": 1
+    }
+   ],
+   "process": [
+    {
+     "position": 0,
+     "role": "Kenntnisnahme",
+     "authoritative": 0,
+     "meeting_id": null,
+     "gremium": "Bezirksvertretung Bonn",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    }
+   ],
+   "superordinated": [
+    {
+     "reference": "241829",
+     "paper_type": "Antrag",
+     "name": "Grüne-Antrag: Steinweg Ersatzparkplatz Immenburg",
+     "date": "2024-10-15"
+    }
+   ],
+   "subordinated": [],
+   "locations": [
+    {
+     "level": "strasse",
+     "name": "Steinweg",
+     "ortsteil": "Duisdorf",
+     "stadtbezirk": "Hardtberg",
+     "lon": 7.055914,
+     "lat": 50.725127,
+     "stage": "B",
+     "method": "strasse",
+     "confidence": "mittel",
+     "evidence": "Steinweg",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030820",
+     "source": "osm"
+    },
+    {
+     "level": "strasse",
+     "name": "Steinweg",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.064353,
+     "lat": 50.727459,
+     "stage": "B",
+     "method": "strasse",
+     "confidence": "mittel",
+     "evidence": "Steinweg",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030820",
+     "source": "osm"
+    }
+   ],
+   "plans": [],
+   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030820",
+   "stand": "offen",
+   "themes": [
+    {
+     "theme": "verkehr",
+     "method": "amt",
+     "evidence": "61-3 Stadtverkehr",
+     "confidence": "mittel"
+    }
+   ],
+   "parties": [
+    "Verwaltung"
+   ],
+   "steps": [
+    {
+     "typ": "initiierung",
+     "label": "Mitteilungsvorlage",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030820",
+     "actors": [
+      "Verwaltung"
+     ],
+     "actors_status": "abgeleitet"
+    },
+    {
+     "typ": "vorbereitung",
+     "label": "Verwaltungsinterne Vorbereitung",
+     "status": "nicht_öffentlich",
+     "note": "vorbereitung"
+    },
+    {
+     "typ": "veroeffentlichung",
+     "label": "Datum der Vorlage",
+     "status": "belegt",
+     "date": "2026-12-07",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030820",
+     "note": "datum"
+    },
+    {
+     "typ": "beratung",
+     "label": "Bezirksvertretung Bonn",
+     "role": "Kenntnisnahme",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    }
+   ],
+   "soll": {
+    "verfahren": "antrag-bv",
+    "sicherheit": "hoch",
+    "grund": "Antrag, beraten nur in Bezirksvertretungen",
+    "passung": "passt",
+    "ist": [
+     "bv"
+    ],
+    "abweichung": []
+   }
+  },
+  {
+   "reference": "262114-01 ST",
+   "name": "Volt-Anfrage: Feinstaubbelastung (PM2,5 und NO₂), Gesundheitsschutz und planerische Vorsorge in Bonn",
+   "paper_type": "Stellungnahme der Verwaltung",
+   "date": "2026-12-07",
+   "amt": "67 Amt für Umwelt und Stadtgrün",
+   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030669",
+   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=3274757&OTYP=41",
+   "responsibility": [
+    {
+     "kind": "federfuehrend",
+     "method": "underDirectionOf",
+     "evidence": null,
+     "derived": 0,
+     "label": "67 Amt für Umwelt und Stadtgrün",
+     "name": "67-7 Untere Umweltbehörde"
+    }
+   ],
+   "originators": [
+    {
+     "actor": "Verwaltung",
+     "actor_type": "Verwaltung",
+     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/303",
+     "method": "paper_type",
+     "evidence": "Stellungnahme der Verwaltung",
+     "derived": 1
+    }
+   ],
+   "process": [
+    {
+     "position": 0,
+     "role": "Kenntnisnahme",
+     "authoritative": 0,
+     "meeting_id": null,
+     "gremium": "Rat",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    },
+    {
+     "position": 1,
+     "role": "Kenntnisnahme",
+     "authoritative": 0,
+     "meeting_id": null,
+     "gremium": "Ausschuss für Umwelt, Klima und Lokale Agenda",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    }
+   ],
+   "superordinated": [
+    {
+     "reference": "262114",
+     "paper_type": "Große Anfrage",
+     "name": "Volt-Anfrage: Feinstaubbelastung (PM2,5 und NO₂), Gesundheitsschutz und planerische Vorsorge in Bonn",
+     "date": "2026-11-10"
+    }
+   ],
+   "subordinated": [],
+   "locations": [
+    {
+     "level": "ortsteil",
+     "name": "Endenich",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.070351,
+     "lat": 50.725238,
+     "stage": "B",
+     "method": "vererbt",
+     "confidence": "niedrig",
+     "evidence": "übergeordnete Vorlage 262114",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030316",
+     "source": "geo-bonn"
+    },
+    {
+     "level": "ortsteil",
+     "name": "Nordstadt",
+     "ortsteil": "Nordstadt",
+     "stadtbezirk": "Bonn",
+     "lon": 7.084052,
+     "lat": 50.743387,
+     "stage": "B",
+     "method": "vererbt",
+     "confidence": "niedrig",
+     "evidence": "übergeordnete Vorlage 262114",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030316",
+     "source": "geo-bonn"
+    },
+    {
+     "level": "ortsteil",
+     "name": "Weststadt",
+     "ortsteil": "Weststadt",
+     "stadtbezirk": "Bonn",
+     "lon": 7.084696,
+     "lat": 50.732289,
+     "stage": "B",
+     "method": "vererbt",
+     "confidence": "niedrig",
+     "evidence": "übergeordnete Vorlage 262114",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030316",
+     "source": "geo-bonn"
+    }
+   ],
+   "plans": [],
+   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030669",
+   "stand": "offen",
+   "themes": [
+    {
+     "theme": "umwelt",
+     "method": "amt",
+     "evidence": "67 Amt für Umwelt und Stadtgrün",
+     "confidence": "mittel"
+    },
+    {
+     "theme": "soziales",
+     "method": "stichwort",
+     "evidence": "gesundheit",
+     "confidence": "niedrig"
+    }
+   ],
+   "parties": [
+    "Verwaltung"
+   ],
+   "steps": [
+    {
+     "typ": "initiierung",
+     "label": "Stellungnahme der Verwaltung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030669",
+     "actors": [
+      "Verwaltung"
+     ],
+     "actors_status": "abgeleitet"
+    },
+    {
+     "typ": "vorbereitung",
+     "label": "Verwaltungsinterne Vorbereitung",
+     "status": "nicht_öffentlich",
+     "note": "vorbereitung"
+    },
+    {
+     "typ": "veroeffentlichung",
+     "label": "Datum der Vorlage",
+     "status": "belegt",
+     "date": "2026-12-07",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030669",
+     "note": "datum"
+    },
+    {
+     "typ": "beratung",
+     "label": "Rat",
+     "role": "Kenntnisnahme",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    },
+    {
+     "typ": "beratung",
+     "label": "Ausschuss für Umwelt, Klima und Lokale Agenda",
+     "role": "Kenntnisnahme",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    }
+   ],
+   "soll": {
+    "verfahren": "grosse-anfrage",
+    "sicherheit": "hoch",
+    "grund": "Vorlagenart „Große Anfrage“",
+    "passung": "passt",
+    "ist": [
+     "aus",
+     "rat"
+    ],
+    "abweichung": []
+   }
+  },
   {
    "reference": "242332-03 AA",
    "name": "Volt-/Grüne-Änderungsantrag: Verkauf von Ökopunkten für den 6-streifigen Ausbau der BAB 565 zwischen der AS BN-Endenich und dem AK BN-Nord Antrag zur Vorlage 242332",
@@ -499,6 +836,14 @@
      "derived": 0,
      "label": "01-2 Ratsbüro",
      "name": "01-2 Ratsbüro"
+    },
+    {
+     "kind": "fachlich",
+     "method": "stellungnahme",
+     "evidence": "262114-01 ST",
+     "derived": 1,
+     "label": "67 Amt für Umwelt und Stadtgrün",
+     "name": "67-7 Untere Umweltbehörde"
     }
    ],
    "originators": [
@@ -542,7 +887,14 @@
     }
    ],
    "superordinated": [],
-   "subordinated": [],
+   "subordinated": [
+    {
+     "reference": "262114-01 ST",
+     "paper_type": "Stellungnahme der Verwaltung",
+     "name": "Volt-Anfrage: Feinstaubbelastung (PM2,5 und NO₂), Gesundheitsschutz und planerische Vorsorge in Bonn",
+     "date": "2026-12-07"
+    }
+   ],
    "locations": [
     {
      "level": "ortsteil",
@@ -593,8 +945,8 @@
    "themes": [
     {
      "theme": "umwelt",
-     "method": "gremium",
-     "evidence": "Ausschuss für Umwelt, Klima und Lokale Agenda",
+     "method": "amt",
+     "evidence": "67 Amt für Umwelt und Stadtgrün",
      "confidence": "mittel"
     },
     {
@@ -650,6 +1002,15 @@
      "stand": "beraten",
      "result_source": "oparl-lite",
      "schleife": true
+    },
+    {
+     "typ": "folgevorlage",
+     "label": "Stellungnahme der Verwaltung",
+     "status": "belegt",
+     "date": "2026-12-07",
+     "source": "oparl-bonn",
+     "reference": "262114-01 ST",
+     "title": "Volt-Anfrage: Feinstaubbelastung (PM2,5 und NO₂), Gesundheitsschutz und planerische Vorsorge in Bonn"
     }
    ],
    "soll": {
@@ -33597,6 +33958,12 @@
      "paper_type": "Stellungnahme der Verwaltung",
      "name": "Grüne-Antrag: Steinweg Ersatzparkplatz Immenburg",
      "date": "2024-10-24"
+    },
+    {
+     "reference": "241829-02",
+     "paper_type": "Mitteilungsvorlage",
+     "name": "Steinweg Ersatzparkplatz Immenburg",
+     "date": "2026-12-07"
     }
    ],
    "locations": [
@@ -33686,6 +34053,15 @@
      "result": "ungeändert beschlossen",
      "stand": "beraten",
      "result_source": "oparl-lite"
+    },
+    {
+     "typ": "folgevorlage",
+     "label": "Mitteilungsvorlage",
+     "status": "belegt",
+     "date": "2026-12-07",
+     "source": "oparl-bonn",
+     "reference": "241829-02",
+     "title": "Steinweg Ersatzparkplatz Immenburg"
     },
     {
      "typ": "vollzug",

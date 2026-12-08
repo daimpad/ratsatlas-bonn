@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-kuedinghoven</id>
 <title>Ratsatlas Bonn – Küdinghoven</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Küdinghoven</subtitle>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-kuedinghoven.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030902#vorlage</id>
+<title>Neue Vorlage 262316-01 AA: FDP-Änderungsantrag: Grüne Antrag: Fahrradabstellmöglichkeiten und Beleuchtung an der Ennerthalle Antrag zur Vorlage 262316</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#262316-01%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030902"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030847#vorlage</id>
 <title>Neue Vorlage 262316: Grüne Antrag: Fahrradabstellmöglichkeiten und Beleuchtung an der Ennerthalle</title>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252983"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022511"/>
 <summary>Mitteilungsvorlage · federführend: Geschäftsbereich OB-2: Strategische Programmsteuerung · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Bonner Energie Agentur informiert über ihren Tätigkeitsbericht 2024 und die Planungen für 2025. Sie berichtet über Beratungen, Veranstaltungen und Projekte wie den ausgezeichneten Sanierungssprint. Ab 2025 bietet sie in Beuel und Bad Godesberg mit „BEA nebenan“ Beratungen an, besonders in Friesdorf und Küdinghoven.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2022213#vorlage</id>
-<title>Neue Vorlage 252848: Bürgerantrag: Optimierung der Grünabfall-Entsorgung in Geislar</title>
-<updated>2025-04-22T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252848"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022213"/>
-<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
 </entry>
 </feed>

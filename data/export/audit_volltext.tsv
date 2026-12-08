@@ -16007,6 +16007,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261218	kein Ort						
 261218-01	kein Ort						
 261218-03	kein Ort						
+261218-04 ST	kein Ort						
 261220	verortet	Hauptteil	volltext_strasse	Budapester Straße	Bonn-Zentrum	mittel	1
 261220	verortet	Hauptteil	volltext_strasse	Kaiserplatz	Bonn-Zentrum	mittel	1
 261220	verortet	Hauptteil	volltext_strasse	Kaiserplatz	Südstadt	mittel	1
@@ -16175,6 +16176,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261307-02 ST	kein Ort						
 261307-04	verortet	Hauptteil	volltext_strasse	Marktplatz	Alt-Godesberg	niedrig	2
 261307-05 AA	kein Ort						
+261307-06 AA	kein Ort						
 261308	Titel ohne gemeinsamen Ort, nicht verortet						
 261309	Titel ohne gemeinsamen Ort, nicht verortet						
 261311	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16533,6 +16535,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261700-04	kein Ort						
 261700-05 AA	kein Ort						
 261700-06 AA	kein Ort						
+261700-08 ST	kein Ort						
 261701	verortet	Hauptteil	volltext_ortsteil_name	Geislar	Geislar	niedrig	1
 261701-01 AA	kein Ort						
 261703	kein Ort						
@@ -16585,6 +16588,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261769-02 ST	kein Ort						
 261770	nur in Anlagen genannt, nicht verortet						
 261771	kein Ort						
+261771-01	nur in Anlagen genannt, nicht verortet						
 261772	verortet	Hauptteil	volltext_ortsteil_name	Dransdorf	Dransdorf	niedrig	1
 261773	Titel ohne gemeinsamen Ort, nicht verortet						
 261775	kein Ort						
@@ -16787,6 +16791,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261982-01 ST	kein Ort						
 261984	Titel ohne gemeinsamen Ort, nicht verortet						
 261988	kein Ort						
+261988-03 ST	kein Ort						
 261990	kein Ort						
 261990-01 ST	kein Ort						
 261991	kein Ort						
@@ -16986,6 +16991,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262226-01 ST	kein Ort						
 262227	Titel ohne gemeinsamen Ort, nicht verortet						
 262228	kein Ort						
+262228-01 ST	kein Ort						
 262229	nur in Anlagen genannt, nicht verortet						
 262235	kein Ort						
 262238	verortet	Hauptteil	volltext_ortsteil_name	Pützchen/Bechlinghoven	Pützchen/Bechlinghoven	niedrig	1
@@ -17020,5 +17026,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262297	nur in Anlagen genannt, nicht verortet						
 262299	kein Ort						
 262309	Titel ohne gemeinsamen Ort, nicht verortet						
+262320	kein Ort						
+262322	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	mittel	1
 262325	kein Ort						
 262327	kein Ort						

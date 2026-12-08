@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-muffendorf</id>
 <title>Ratsatlas Bonn – Muffendorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Muffendorf</subtitle>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-muffendorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:muffendorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030857#vorlage</id>
+<title>Neue Vorlage 261778-02 ST: Ergänzende Stellungnahme zum Bebauungsplan Nr. 8215-44, „Siebengebirgsterrassen“, Deutschherrenstraße, Fuß- und Fahrradweg zur Saint-Cloud-Straße</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:muffendorf#261778-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030857"/>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030583#vorlage</id>
 <title>Neue Vorlage 260581-01 ST: Grüne-Antrag: Goldbergweg</title>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:muffendorf#240277"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2015973"/>
 <summary>Kenntnisnahme am 2025-03-12; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2021710#vorlage</id>
-<title>Neue Vorlage 241754-03 ST: Bürgerantrag: Maßnahmen zur Verbesserung der Verkehrssituation im Bereich der unteren Muffendorfer Straße</title>
-<updated>2025-02-28T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:muffendorf#241754-03%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2021710"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass sie die Verkehrssituation in der unteren Muffendorfer Straße prüft. Sie untersucht, ob die Höchstgeschwindigkeit dort auf 30 km/h gesenkt werden kann. Ein Ortstermin mit dem Antragsteller ist geplant. Die Prüfung dauert noch an.</summary>
 </entry>
 </feed>
