@@ -3,20 +3,20 @@
   "abruf": "2026-10-21T05:32:33+00:00",
   "anzahl": 46,
   "erfolg": false,
-  "fehler": "Thema 14698: 10 Versuche ohne gültige Antwort (HTTP Error 502: Bad Gateway)",
+  "fehler": "Thema 14698: 10 Versuche ohne gültige Antwort (unvollständige Antwort (None erwartet, 0 erhalten))",
   "inhalt": "0f26418124031d71",
   "thema": 14698,
-  "versuch": "2026-12-07T03:43:27+00:00",
+  "versuch": "2026-12-08T03:41:34+00:00",
   "versuche": 1
  },
  "geplant_30_tage": {
   "abruf": "2026-10-21T05:32:33+00:00",
   "anzahl": 46,
   "erfolg": false,
-  "fehler": "Thema 14755: 10 Versuche ohne gültige Antwort (HTTP Error 503: Service Temporarily Unavailable)",
+  "fehler": "Thema 14755: 10 Versuche ohne gültige Antwort (unvollständige Antwort (None erwartet, 0 erhalten))",
   "inhalt": "11c062e9ebb89b7b",
   "thema": 14755,
-  "versuch": "2026-12-07T03:43:27+00:00",
+  "versuch": "2026-12-08T03:41:34+00:00",
   "versuche": 1
  },
  "tagesaktuell": {
@@ -26,7 +26,7 @@
   "fehler": "Thema 14403: 10 Versuche ohne gültige Antwort (unvollständige Antwort (None erwartet, 0 erhalten))",
   "inhalt": "d06c071bad4a7280",
   "thema": 14403,
-  "versuch": "2026-12-07T03:43:27+00:00",
+  "versuch": "2026-12-08T03:41:34+00:00",
   "versuche": 1
  }
 }
