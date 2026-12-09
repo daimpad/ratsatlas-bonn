@@ -6581,6 +6581,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 221297	kein Ort						
 221297-01 AA	kein Ort						
 221297-02	kein Ort						
+221297-03 ST	kein Ort						
 221300	kein Ort						
 221308	kein Ort						
 221308-01 ST	kein Ort						
@@ -10274,6 +10275,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 232211-07 ST	nur in Anlagen genannt, nicht verortet						
 232211-08	kein Ort						
 232211-09 ST	kein Ort						
+232211-10 ST	kein Ort						
 232212	kein Ort						
 232212-01 ST	kein Ort						
 232214	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -11306,7 +11308,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240786-01	kein Ort						
 240786-02 AA	kein Ort						
 240787	kein Ort						
-240791	verortet	Hauptteil	volltext_strasse	Karlstraße	Weststadt	niedrig	1
 240792	kein Ort						
 240793	verortet	Hauptteil	volltext_stadtbezirk_name	Hardtberg		mittel	1
 240793-01 ST	kein Ort						
@@ -12657,7 +12658,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242109	Titel ohne gemeinsamen Ort, nicht verortet						
 242112	nur in Anlagen genannt, nicht verortet						
 242114	kein Ort						
-242116	kein Ort						
 242117	kein Ort						
 242118	kein Ort						
 242119	kein Ort						
@@ -13839,6 +13839,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 253210-04	verortet	Hauptteil	volltext_strasse+ortsteil	Buschdorfer Straße	Buschdorf	niedrig	1
 253210-04	verortet	Hauptteil	volltext_strasse+ortsteil	Schickgasse	Buschdorf	mittel	5
 253210-05 AA	kein Ort						
+253210-06 ST	kein Ort						
 253215	verortet	Hauptteil	volltext_ortsteil_adjektiv	Lessenich/Meßdorf	Lessenich/Meßdorf	mittel	1
 253215-01 ST	kein Ort						
 253217	kein Ort						
@@ -15065,6 +15066,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260396-05 AA	kein Ort						
 260396-06 AA	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 260396-07 AA	verortet	Hauptteil	volltext_stadtbezirk_name	Bad Godesberg		mittel	1
+260396-08 AA	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 260397	Titel ohne gemeinsamen Ort, nicht verortet						
 260398	kein Ort						
 260399	kein Ort						
@@ -16233,6 +16235,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261397	kein Ort						
 261397-01 ST	kein Ort						
 261398	kein Ort						
+261398-01 ST	kein Ort						
 261401	kein Ort						
 261403	kein Ort						
 261403-01 ST	kein Ort						
@@ -16308,6 +16311,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261484	kein Ort						
 261489	nur in Anlagen genannt, nicht verortet						
 261489-01	kein Ort						
+261489-02	kein Ort						
 261491	nur in Anlagen genannt, nicht verortet						
 261491-01 AA	kein Ort						
 261491-02 ST	kein Ort						
@@ -16535,6 +16539,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261700-04	kein Ort						
 261700-05 AA	kein Ort						
 261700-06 AA	kein Ort						
+261700-07 ST	verortet	Hauptteil	volltext_ortsteil_name	Küdinghoven	Küdinghoven	niedrig	1
 261700-08 ST	kein Ort						
 261701	verortet	Hauptteil	volltext_ortsteil_name	Geislar	Geislar	niedrig	1
 261701-01 AA	kein Ort						
@@ -16720,6 +16725,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261896	kein Ort						
 261897	kein Ort						
 261897-01 ST	kein Ort						
+261897-02	kein Ort						
 261898	nur in Anlagen genannt, nicht verortet						
 261899	kein Ort						
 261900	kein Ort						
@@ -16874,6 +16880,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262079	kein Ort						
 262079-01 ST	kein Ort						
 262080	kein Ort						
+262080-01 ST	Liste (9 Ortsteile), nicht verortet	Hauptteil					
 262081	nur in Anlagen genannt, nicht verortet						
 262082	Liste (7 Ortsteile), nicht verortet	Hauptteil					
 262084	kein Ort						
@@ -16893,6 +16900,11 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262101	kein Ort						
 262103	nur in Anlagen genannt, nicht verortet						
 262104	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
+262104-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Geislar	Geislar	niedrig	1
+262104-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Oberkassel	Oberkassel	niedrig	1
+262104-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Plittersdorf	Plittersdorf	niedrig	1
+262104-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Tannenbusch	Tannenbusch	niedrig	1
+262104-01 ST	verortet	Hauptteil	volltext_strasse+ortsteil	An der Josefshöhe	Graurheindorf	niedrig	1
 262106	verortet	Hauptteil	volltext_strasse	Salierweg	Graurheindorf	mittel	2
 262107	verortet	Hauptteil	volltext_ortsteil_name	Auerberg	Auerberg	niedrig	1
 262107	verortet	Hauptteil	volltext_ortsteil_name	Graurheindorf	Graurheindorf	niedrig	1
@@ -16902,6 +16914,10 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262114	verortet	Hauptteil	volltext_ortsteil_name	Endenich	Endenich	niedrig	1
 262114	verortet	Hauptteil	volltext_ortsteil_name	Nordstadt	Nordstadt	niedrig	1
 262114	verortet	Hauptteil	volltext_ortsteil_name	Weststadt	Weststadt	niedrig	1
+262114-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Auerberg	Auerberg	niedrig	1
+262114-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Endenich	Endenich	niedrig	1
+262114-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Weststadt	Weststadt	niedrig	1
+262114-01 ST	verortet	Hauptteil	volltext_strasse+ortsteil	Bornheimer Straße	Nordstadt	niedrig	1
 262116	kein Ort						
 262116-01 ST	kein Ort						
 262117	nur in Anlagen genannt, nicht verortet						
@@ -16981,6 +16997,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262212	Titel ohne gemeinsamen Ort, nicht verortet						
 262213	kein Ort						
 262219	verortet	Hauptteil	volltext_strasse	Moltkestraße	Alt-Godesberg	mittel	3
+262219-01 ST	verortet	Hauptteil	volltext_strasse	Moltkestraße	Alt-Godesberg	mittel	6
+262219-01 ST	verortet	Hauptteil	volltext_strasse+hausnummer	Karl-Finkelnburg-Straße	Rüngsdorf	mittel	4
 262220	kein Ort						
 262221	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Holtorf	niedrig	1
 262221	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Ramersdorf	niedrig	1
@@ -17002,6 +17020,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262244	kein Ort						
 262244-01 ST	kein Ort						
 262245	verortet	Hauptteil	volltext_strasse	Kiefernweg	Venusberg	niedrig	1
+262245-01 ST	kein Ort						
 262246	kein Ort						
 262248	kein Ort						
 262249	kein Ort						
@@ -17024,9 +17043,12 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262295	kein Ort						
 262296	kein Ort						
 262297	nur in Anlagen genannt, nicht verortet						
+262298	verortet	Hauptteil	volltext_ortsteil_name	Plittersdorf	Plittersdorf	niedrig	1
+262298	verortet	Hauptteil	volltext_ortsteil_name	Röttgen	Röttgen	niedrig	1
 262299	kein Ort						
 262309	Titel ohne gemeinsamen Ort, nicht verortet						
 262320	kein Ort						
 262322	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	mittel	1
 262325	kein Ort						
 262327	kein Ort						
+262344	verortet	Hauptteil	volltext_ortsteil_name	Pennenfeld	Pennenfeld	niedrig	1

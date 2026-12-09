@@ -86,7 +86,7 @@
     "level": "ortsteil",
     "ortsteil": "Endenich",
     "stage": "B",
-    "method": "vererbt",
+    "method": "volltext_ortsteil_name",
     "confidence": "niedrig",
     "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030669"
    }
