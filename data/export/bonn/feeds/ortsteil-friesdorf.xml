@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-friesdorf</id>
 <title>Ratsatlas Bonn – Friesdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Friesdorf</subtitle>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-friesdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030937#vorlage</id>
+<title>Neue Vorlage 262354: Bürgerantrag: Verkehrsberuhigende Maßnahmen im Bereich "In der Kumme" in Bonn-Friesdorf</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262354"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030937"/>
+<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030815#beratung-2026-12-02-Bezirksvertretung%20Bad%20Godesberg</id>
 <title>Bezirksvertretung Bad Godesberg: „abgelehnt“ – 262018-01 AA Volt-Änderungsantrag zu Neubau von zwei 4-gruppigen Kindertagesstätten in der Neckarstraße und Margaretenstraße und einer Mensa für die Servatiusschule Antrag zur Vorlage 262018</title>
@@ -38,7 +46,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#220380-06%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030080"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum CDU-Antrag zur Umgestaltung der Kreuzung Hochkreuzallee/Klufterstraße/Friesdorfer Straße Stellung. Nur wenn der Antrag angenommen wird, will die Verwaltung die Planung vertiefen und Untersuchungen durchführen. Erst nach einer Priorisierung im Haushalt würde die Entwurfsplanung der Bezirksvertretung vorgelegt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030116#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
@@ -134,7 +142,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262018"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030116"/>
-<summary>Beschlussvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: entschieden</summary>
+<summary>Beschlussvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, in der Neckarstraße und Margaretenstraße je eine Kindertagesstätte mit vier Gruppen sowie eine Mensa für die Servatiusschule mit Bolz- und Spielplatz neu zu bauen. Ein einziges Unternehmen soll planen und bauen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028269#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
@@ -150,7 +158,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261901-03%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030306"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BSW/SBI-Gruppe beantragt, dass die Verwaltung das Anmeldeverfahren an weiterführenden Schulen in Bonn überprüft und Vorschläge zur Weiterentwicklung erarbeitet. Dabei sollen transparente Auswahlverfahren, Vergleiche mit anderen Kommunen und gleiche Bildungschancen geprüft werden. Die Ergebnisse sollen dem Schulausschuss vor dem Anmeldeverfahren für das Schuljahr 2028/29 vorgelegt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030306#beratung-2026-11-04-Schulausschuss</id>
@@ -166,7 +174,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281-12%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030252"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die SPD-Fraktion beantragt, den Passus zum Panoramabad Rüngsdorf im Rahmenplan zur Neuordnung der Bonner Bäderlandschaft zu ändern. Die Verwaltung soll prüfen, ob Vereine beim Betrieb des Panoramabades mitwirken können und wie sich durch Technik-Erneuerung in den Bädern Kurfürstenbad, Panoramabad Rüngsdorf und Freibad Friesdorf der Bedarf an Fachkräften reduzieren lässt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029960#beratung-2026-11-04-Schulausschuss</id>
@@ -190,7 +198,7 @@
 <updated>2026-11-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262012-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030153"/>
-<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung bittet darum, die Große Anfrage der FDP-Gruppe zum Bäderkonzept um eine Sitzung zu vertagen. Dafür werden Stellungnahmen weiterer Fachämter benötigt, die kurzfristig nicht möglich waren. Zu den Folgesitzungen der Gremien wird die Verwaltung eine Stellungnahme abgeben können.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030160#vorlage</id>
@@ -198,7 +206,7 @@
 <updated>2026-10-29T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261901-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030160"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktionen BSW/SBI schlagen vor, das Anmeldeverfahren an weiterführenden Schulen in Bonn um eine Untersuchung der Aufnahmezahlen und Schülerschaftszusammensetzung zu ergänzen. Die Verwaltung soll mit der Schulaufsicht prüfen, ob Kinder mit Migrationshintergrund gleiche Chancen auf einen Schulplatz haben, und dem Schulausschuss berichten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030102#vorlage</id>
@@ -798,14 +806,6 @@
 <updated>2026-04-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#254013-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024907"/>
-<summary>Kenntnisnahme am 2026-04-22; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2024772#beratung-2026-04-22-Bezirksvertretung%20Bad%20Godesberg</id>
-<title>Bezirksvertretung Bad Godesberg: „zur Kenntnis genommen“ – 254013 GRÜNE Große Anfrage: Bauarbeiten zur Nachverdichtung im „Margarineviertel“</title>
-<updated>2026-04-22T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#254013"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024772"/>
 <summary>Kenntnisnahme am 2026-04-22; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

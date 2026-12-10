@@ -3,17 +3,33 @@
 <id>tag:allris-bonn,2026:feed/vorlage/262238</id>
 <title>Vorlage 262238: Volt-Dringlichkeitsantrag: Mittelfreigabe Mitmachbudget</title>
 <subtitle>Verlauf der Vorlage 262238: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2026-11-19T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/262238.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262238"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030618#folge-262238-01</id>
+<title>Dringlichkeitsantrag 262238-01: Volt-Dringlichkeitsantrag: Mittelfreigabe Mitmachbudget</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262238"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030618"/>
+<summary>Folgevorlage zu 262238</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030618#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
+<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 262238 Volt-Dringlichkeitsantrag: Mittelfreigabe Mitmachbudget</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262238"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030618"/>
+<summary>Entscheidung am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030618#vorlage</id>
 <title>Neue Vorlage 262238: Volt-Dringlichkeitsantrag: Mittelfreigabe Mitmachbudget</title>
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262238"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030618"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, dass die Verwaltung die Mittel für acht Projekte aus dem Mitmachbudget freigibt, darunter Spielplätze in Pützchen, am Beueler Rheinufer und am Ledenhof sowie kostenlose Periodenprodukte.</summary>
 </entry>
 </feed>

@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-lessenich-messdorf</id>
 <title>Ratsatlas Bonn – Lessenich/Meßdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Lessenich/Meßdorf</subtitle>
-<updated>2026-11-30T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-lessenich-messdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lessenich-messdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029985#vorlage</id>
+<title>Neue Vorlage 261884-01 ST: Einwohnerfrage: Einrichtung von Baustellenstraßen im Meßdorfer Feld wegen Elektrifizierung der S-Bahnlinie 23</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lessenich-messdorf#261884-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029985"/>
+<summary>Stellungnahme der Verwaltung · federführend: 66 Tiefbauamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030710#vorlage</id>
 <title>Neue Vorlage 262255-01 ST: Bürgerantrag: Austausch der Mülleimer auf dem Meßdorfer Feld gegen tiergeschützte Abfallbehälter</title>
@@ -70,7 +78,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lessenich-messdorf#261962-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030172"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass auf der Bahnhofstraße zwischen Bahnübergang und Bezirksgrenze kein Tempo 30 angeordnet werden kann. Am Bahnübergang besteht keine Geschwindigkeitsbeschränkung, daher fehlt die rechtliche Grundlage für einen Lückenschluss.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030029#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lessenich-messdorf#241177-13%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022751"/>
 <summary>Entscheidung am 2025-05-12; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2022743#beratung-2025-05-12-Rat</id>
-<title>Rat: „geändert beschlossen“ – 241177-12 AA Änderungsantrag der Koalition: Flächenerweiterung des Bonner Tierheims Antrag zur Vorlage 241177</title>
-<updated>2025-05-12T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lessenich-messdorf#241177-12%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022743"/>
-<summary>Entscheidung am 2025-05-12; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

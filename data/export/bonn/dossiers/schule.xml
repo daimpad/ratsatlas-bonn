@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/thema/schule</id>
 <title>Ratsatlas Bonn – Schule und Bildung</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Schule und Bildung (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-08T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/schule.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/schule-und-bildung/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030936#vorlage</id>
+<title>Neue Vorlage 262353: Bürgerantrag: Einrichtung einer Tempo 30-Zone im Bereich der Grundschule Haager Weg</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ippendorf#262353"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030936"/>
+<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030928#vorlage</id>
 <title>Neue Vorlage 262348: Bürgerantrag: Einrichtung einer Fahrradstraße auf der Beueler Straße in Vilich-Müldorf und der Schultheißstraße in Vilich</title>
@@ -38,7 +46,7 @@
 <updated>2026-12-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich#221938-04%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030373"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung empfiehlt, den Bürgerantrag zur Öffnung der Schultheißstraße und Beueler Straße für den Autoverkehr zurückzustellen und das Verkehrskonzept für Schwarzrheindorf-Ost und Vilich abzuwarten. Die Bezirksvertretung soll dies zur Kenntnis nehmen und die Vorgehensweise befürworten. Die Ergebnisse sollen im ersten Halbjahr 2027 vorgestellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030762#vorlage</id>
@@ -54,7 +62,7 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:buschdorf#261871-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030235"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen Ratsfraktion zu Schulstraßen: Derzeit gibt es sieben Schulstraßen, darunter eine neue an der GGS Gotenschule, und eine Evaluation läuft, deren Ergebnisse zur Verkehrssicherheit noch nicht vorliegen. Eine Teilnahme am Förderwettbewerb des MUNV wurde wegen technischer, personeller und finanzieller Bedenken abgelehnt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029795#vorlage</id>
@@ -230,7 +238,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
-<summary>Stellungnahme der Verwaltung · federführend: 20 Stadtkämmerei · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 20 Stadtkämmerei · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung bittet in ihrer Stellungnahme um Vertagung der Anfrage von FDP und CDU zu Kosten externer Beratung, weil die Abfrage noch nicht abgeschlossen ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030363#vorlage</id>
@@ -238,7 +246,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262051-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030363"/>
-<summary>Stellungnahme der Verwaltung · federführend: 66 Tiefbauamt · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 66 Tiefbauamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die Fahrbahnschwellen vor der Montessori-Schule bei der Straßenerneuerung regelkonform in Asphalt erneuert wurden, weil die alten Kissen nicht mehr den Richtlinien entsprachen. Die Markierung vor und hinter den Schwellen wird noch aufgebracht, sobald das Wetter es zulässt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030591#vorlage</id>
@@ -246,7 +254,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262224"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030591"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen Ratsfraktion stellt eine Große Anfrage zu Verkehrsunfällen mit Kindern und Jugendlichen in Bonn. Sie möchte wissen, wie viele Unfälle es in den vergangenen fünf Jahren gab, aufgeschlüsselt nach Alter, Verletzung und Ursache, sowie Entwicklungen in den Stadtbezirken und Unfallhäufungen. Außerdem fragt sie nach Unfällen auf dem Schulweg, in Tempo-30-Zonen und Schulstraßen sowie nach geplanten Maßnahmen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030544#vorlage</id>
@@ -254,7 +262,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262151-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030544"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage von FDP und Volt zur künftigen Unterbringung des Stadtmuseums in der Alten Münsterschule. Sie berichtet über Gespräche seit dem 15. Juli 2026 und den Stand der Machbarkeitsstudie, die sich in den letzten Zügen befindet. Eine Entscheidungsvorlage soll Anfang des kommenden Jahres beraten werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030478#vorlage</id>
@@ -262,7 +270,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#253164-04%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030478"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zum Schulwegplan für die Derletalschule. Der Plan ist in der dritten Projektphase vorgesehen, aber wegen laufender Haushaltsberatungen und ausstehender Entscheidungen kann kein Beginn genannt werden. Geprüft werden sichere Querungen, Tempo-Reduzierungen und Haltemöglichkeiten, Ergebnisse liegen noch nicht vor.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030455#vorlage</id>
@@ -270,7 +278,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dottendorf#261985-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030455"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass das Städtische Gebäudemanagement schon länger nach Ersatzräumen für das Schulmuseum sucht und Räume im OTZ Dottendorf in Betracht gezogen hat. Nur wenn der Antrag angenommen wird, prüft das Gebäudemanagement zusammen mit der Kulturverwaltung, ob die Räume passen, und erstellt einen Kosten- und Zeitplan für die Instandsetzung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030022#beratung-2026-11-19-Betriebsausschuss%20SGB</id>
@@ -294,7 +302,7 @@
 <updated>2026-11-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262202"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030529"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion fragt die Verwaltung nach dem Microsoft-365-Vertrag an Bonner Schulen ab 01.07.2027: Ein- oder Dreijahresvertrag, wer entscheidet, welche Mehrkosten? Sie will auch wissen, wann das openDesk-Pilotprojekt startet und welchen Umfang der Ausfall am 12. und 13.11.2026 an städtischen Schulen hatte.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029547#beratung-2026-11-17-Ausschuss%20f%C3%BCr%20Planen%2C%20Bauen%20und%20Denkmalschutz</id>
@@ -334,7 +342,7 @@
 <updated>2026-11-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#262084-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030320"/>
-<summary>Stellungnahme der Verwaltung · federführend: Bezirksverwaltungsstelle Bonn · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: Bezirksverwaltungsstelle Bonn · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einem Antrag der CDU/SPD-Bezirksfraktion. Falls der Antrag angenommen wird, will sie prüfen, ob 20 Prozent der Zuschüsse an Vereine und Schulen im Stadtbezirk Bonn noch 2026 nachgezahlt werden. Wegen der Haushaltssperre fehlen bisher 10.334,60 Euro aus dem Stadtbezirksbudget.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029897#beratung-2026-11-12-Rat</id>
@@ -382,7 +390,7 @@
 <updated>2026-11-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262070"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030234"/>
-<summary>Mitteilungsvorlage · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über Befragungsergebnisse zu Gewalt unter jungen Menschen in Bonn. Fast drei Viertel der Neuntklässler erlebten oder übten Gewalt aus. Die Verwaltung empfiehlt mehr Prävention und besser sichtbare Hilfsangebote.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030323#vorlage</id>
@@ -390,7 +398,7 @@
 <updated>2026-11-06T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030323"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU- und FDP-Fraktion richten eine große Anfrage an die Verwaltung zum IT-Support an Bonner Schulen. Sie fragen nach Sicherstellung, Kosten, zeitlichem Aufwand, Vertragslaufzeit und Zufriedenheit der Schulen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030312#vorlage</id>
@@ -398,7 +406,7 @@
 <updated>2026-11-06T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kessenich#262112"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030312"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die FDP-Fraktion beantragt, dass die Verwaltung prüft, ob die August-Bier-Straße zwischen Bonner Talweg und Hausdorffstraße als Einbahnstraße ausgewiesen wird. Die Fahrtrichtung soll vom Bonner Talweg zur Hausdorffstraße verlaufen. Der Status als Fahrradstraße bleibt davon unberührt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#vorlage</id>
@@ -414,7 +422,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261901-03%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030306"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BSW/SBI-Gruppe beantragt, dass die Verwaltung das Anmeldeverfahren an weiterführenden Schulen in Bonn überprüft und Vorschläge zur Weiterentwicklung erarbeitet. Dabei sollen transparente Auswahlverfahren, Vergleiche mit anderen Kommunen und gleiche Bildungschancen geprüft werden. Die Ergebnisse sollen dem Schulausschuss vor dem Anmeldeverfahren für das Schuljahr 2028/29 vorgelegt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030306#beratung-2026-11-04-Schulausschuss</id>
@@ -430,7 +438,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:gronau#190692-11%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030284"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grüne-Fraktion beantragt zusätzliche Maßnahmen zur Schulwegsicherung an der Friedrich-Ebert-Allee im Bereich der Stadtbahnhaltestelle Ollenhauerstraße. Sie fordert, die Fußgängerampel mit der Gleisquerung zu synchronisieren und eine eigene Ampel für den Radverkehr einzurichten. Der Antrag ersetzt den ursprünglichen Antrag.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030284#beratung-2026-11-04-Ausschuss%20f%C3%BCr%20Mobilit%C3%A4t%20und%20Verkehr</id>
@@ -454,7 +462,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261901-02%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030256"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktionen beantragen, dass die Verwaltung die Auswahlverfahren in vergleichbaren Kommunen untersucht und auswertet. Sie soll dem Schulausschuss vor Beginn des Anmeldeverfahrens für das Schuljahr 2028/29 Vorschläge zur Weiterentwicklung des Anmeldeverfahrens an weiterführenden Schulen vorlegen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030256#beratung-2026-11-04-Schulausschuss</id>
@@ -614,7 +622,7 @@
 <updated>2026-11-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf#260956-02%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030200"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktion der GRÜNEN beantragt, dass die Verwaltung einen Zebrastreifen im Bereich der KGS Donatusschule plant. Der Fußgängerüberweg soll in die Prioritätenliste aufgenommen werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030189#vorlage</id>
@@ -638,7 +646,7 @@
 <updated>2026-10-29T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261901-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030160"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktionen BSW/SBI schlagen vor, das Anmeldeverfahren an weiterführenden Schulen in Bonn um eine Untersuchung der Aufnahmezahlen und Schülerschaftszusammensetzung zu ergänzen. Die Verwaltung soll mit der Schulaufsicht prüfen, ob Kinder mit Migrationshintergrund gleiche Chancen auf einen Schulplatz haben, und dem Schulausschuss berichten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030112#vorlage</id>
@@ -646,7 +654,7 @@
 <updated>2026-10-29T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261735-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030112"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung empfiehlt, den Bürgerantrag zur Schulplatzvergabe an weiterführenden Schulen in Bonn abzulehnen. Die Schulleitungen entscheiden über die Aufnahme, die Stadt kann ihnen keine verbindlichen Vorgaben machen. Weil es keine Schuleinzugsbereiche gibt, besteht freie Schulwahl.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030111#vorlage</id>
@@ -654,7 +662,7 @@
 <updated>2026-10-27T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261923-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030111"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet Fragen zur OGS-Ferienbetreuung. Eine neue Regelung ist erst ab den Osterferien 2027 möglich. Ab dem Schuljahr 2026/2027 soll eine stadtweite Kooperation der OGS-Träger die Betreuung ohne finanziellen Mehraufwand abdecken.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030105#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260945-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029761"/>
 <summary>Beschlussvorlage · federführend: 40 Schulamt · Stand: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029834#vorlage</id>
-<title>Neue Vorlage 261879: Volt-Anfrage: Wartezeiten und Verfahren bei verspäteter Busbegleitung im Schülerspezialverkehr</title>
-<updated>2026-10-12T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261879"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029834"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion fragt die Verwaltung, welche Regeln zu Wartezeiten und Verfahren bei verspäteter Busbegleitung im Schülerspezialverkehr in Bonn gelten. Sie möchte wissen, wie oft Schüler deshalb nicht befördert wurden, wie viel Puffer zur Unterrichtszeit eingeplant ist und wie behinderungsbedingte Bedarfe berücksichtigt werden.</summary>
 </entry>
 </feed>

@@ -692,6 +692,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung teilt mit, dass die Parkplätze am Endenicher Sportpark in Endenich vollständig für die Sportanlagen benötigt werden. Eine Freigabe für Anwohnende ist zwischen 7 und 22 Uhr nicht erlaubt und außerhalb dieser Zeiten wegen Lärmschutz problematisch.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-09"
    }
   },
   {
@@ -1037,6 +1042,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Volt-Fraktion stellt eine Große Anfrage zur Feinstaub- und Stickstoffdioxidbelastung in Endenich, Weststadt, Nordstadt und an der A 565. Sie fragt nach vorhandenen Messdaten, der Bewertung der ab 2030 geltenden EU-Grenzwerte und möglichen Maßnahmen der Stadt.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-09"
    }
   },
   {
@@ -1221,15 +1231,15 @@
      "position": 1,
      "role": "Entscheidung",
      "authoritative": 1,
-     "meeting_id": null,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/2005813",
      "gremium": "Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",
-     "meeting": null,
-     "start_date": null,
-     "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "meeting": "Sitzung des Ausschusses für Soziales, Migration, Gesundheit, Wohnen und Senioren",
+     "start_date": "2026-12-08T17:03:00.000Z",
+     "cancelled": 0,
+     "number": "5.1",
+     "result": "ungeändert beschlossen - mit Protokollnotiz",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [],
@@ -1308,7 +1318,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030278",
-   "stand": "offen",
+   "stand": "entschieden",
    "themes": [
     {
      "theme": "soziales",
@@ -1369,9 +1379,19 @@
      "role": "Entscheidung",
      "status": "belegt",
      "source": "oparl-bonn",
-     "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "date": "2026-12-08",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "5.1",
+     "result": "ungeändert beschlossen - mit Protokollnotiz",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
+    },
+    {
+     "typ": "vollzug",
+     "label": "Umsetzung durch die Verwaltung",
+     "status": "unklar",
+     "note": "vollzug"
     }
    ],
    "soll": {
@@ -1542,6 +1562,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung teilt mit: Der wissenschaftliche Beirat für Gedenkstätte und NS-Dokumentationszentrum hat am 5. Oktober 2026 seine Verfahrensordnung beraten. Diese wurde unverändert beschlossen.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-09"
    }
   },
   {

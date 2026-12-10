@@ -19,7 +19,7 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 261992	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 262093	datum_vorlage	2026-11-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 262093	beratung: Ausschuss für Chancengerechtigkeit und Integration (Anhörung)			unklar	Beratung ohne verknüpfte Sitzung
-262093	beratung: Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
+262093	beratung: Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren (Entscheidung)	2026-12-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260640-02	datum_vorlage	2026-11-03	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260640-02	beratung: Kulturausschuss (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 260640-02	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung

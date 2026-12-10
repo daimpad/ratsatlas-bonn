@@ -3,11 +3,27 @@
 <id>tag:allris-bonn,2026:feed/bezirk-beuel</id>
 <title>Ratsatlas Bonn – Stadtbezirk Beuel, ohne genaueren Ort</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Stadtbezirk Beuel, ohne genaueren Ort</subtitle>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/bezirk-beuel.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030938#vorlage</id>
+<title>Neue Vorlage 262355: FDP/BBB Große Anfrage: Demarkierung von Fahrradstraßen in Beuel</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262355"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030938"/>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030250#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
+<title>Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren: „zur Kenntnis genommen“ – 261954-01 ST Stellungnahme zur Volt-Anfrage: Hitzeschutz für Wohnungslose</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030250"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030814#vorlage</id>
 <title>Neue Vorlage 262162-02 AA: Volt-Änderungsantrag zu Linke-Antrag: Errichtung zusätzlicher Trinkbrunnen im Stadtbezirk Beuel Antrag zur Vorlage 262162</title>
@@ -47,6 +63,14 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262161-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030677"/>
 <summary>Kenntnisnahme am 2026-12-02; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030250#beratung-2026-12-02-Bezirksvertretung%20Beuel</id>
+<title>Bezirksvertretung Beuel: „zur Kenntnis genommen“ – 261954-01 ST Stellungnahme zur Volt-Anfrage: Hitzeschutz für Wohnungslose</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030250"/>
+<summary>Kenntnisnahme am 2026-12-02; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030176#beratung-2026-12-02-Bezirksvertretung%20Beuel</id>
@@ -94,7 +118,7 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#260932-08"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030506"/>
-<summary>Beschlussvorlage · federführend: 33 Bürgerdienste · Stand: offen</summary>
+<summary>Beschlussvorlage · federführend: 33 Bürgerdienste · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, Ziffer 4 des Ratsbeschlusses zur „Brötchentaste“ im Stadtbezirk Beuel aufzuheben. Damit entfällt der Vorbehalt eines gesonderten Beschlusses, sodass die Kurzparkfunktion an den Parkscheinautomaten in Beuel eingeführt werden kann.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030728#vorlage</id>
@@ -121,6 +145,14 @@
 <summary>Entscheidung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030250#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „zur Kenntnis genommen“ – 261954-01 ST Stellungnahme zur Volt-Anfrage: Hitzeschutz für Wohnungslose</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030250"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028269#beratung-2026-11-19-Betriebsausschuss%20SGB</id>
 <title>Betriebsausschuss SGB: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 261281 Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft</title>
 <updated>2026-11-19T00:00:00Z</updated>
@@ -134,7 +166,7 @@
 <updated>2026-11-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262169-01%20DA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030465"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion beantragt dringend, dass die Verwaltung Fragen zur Übermittagsbetreuung an der KGS Josefschule in Beuel beantwortet. Gefragt wird, ob die Betreuung für rund 50 Kinder ersatzlos ausläuft, welche Gründe es gibt und wie sie bis 14 Uhr erhalten bleiben kann. Zudem soll die Verwaltung Vorschläge unterbreiten, falls Betreuungsplätze gefährdet sind.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029671#vorlage</id>
@@ -150,7 +182,7 @@
 <updated>2026-11-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262173"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030440"/>
-<summary>Kleine Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Kleine Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion stellt eine Anfrage zu Führerscheinprüfungen in Beuel. Sie fragt, auf welchen Plätzen dort noch praktische Prüfungen stattfinden und welche Parkplätze der TÜV künftig zusätzlich nutzen könnte. Hintergrund sind Meldungen, dass Beueler Fahrschulen dafür ins Stadtgebiet Bad Honnef/Königswinter ausweichen müssen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029922#vorlage</id>
@@ -158,7 +190,7 @@
 <updated>2026-11-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261913"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029922"/>
-<summary>Beschlussvorlage · federführend: 33 Bürgerdienste · Stand: entschieden</summary>
+<summary>Beschlussvorlage · federführend: 33 Bürgerdienste · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, dass 2027 die geplanten Märkte und Feste im Stadtbezirk Beuel stattfinden dürfen. Am Beueler Rheinufer zwischen Gierponte und Mirecourtplatz sind insgesamt 12 Veranstaltungen pro Jahr erlaubt, davon höchstens an zwei aufeinanderfolgenden Wochenenden. Außerdem ist der Bonner Weihnachtscircus im Dezember 2027 auf den Marktwiesen in Pützchen geplant.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2027809#beratung-2026-11-12-Rat</id>
@@ -182,7 +214,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262162"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030415"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke-Fraktion beantragt, dass die Verwaltung Standorte für zusätzliche Trinkbrunnen am Beueler Rheinufer prüft und der Bezirksvertretung vorlegt. Außerdem sollen bestehende und zukünftige Brunnen besser ausgeschildert werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030414#vorlage</id>
@@ -190,7 +222,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262161"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030414"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktion Die Linke stellt eine Große Anfrage zu den Verkehrsflüssen im Stadtbezirk Beuel nach der Sperrung der A565-Nordbrücke am 3. Juni 2026. Sie will wissen, wo genau Verkehr gezählt wurde, wo die größten Engpässe sind und ob es Schleichwege durch Wohngebiete gibt. Außerdem fragt sie nach dem weiteren Monitoring und möglichen Entlastungsmaßnahmen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030328#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
@@ -206,15 +238,15 @@
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030250"/>
-<summary>Stellungnahme der Verwaltung · federführend: 53 Gesundheitsamt · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 53 Gesundheitsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage von Volt zum Hitzeschutz für wohnungslose Menschen. Sie teilt mit, dass es keine Statistik zu hitzebedingten Notfällen gibt, Mitarbeitende bei Platzverweisen auf schattige Orte hinweisen und der Hitzeaktionsplan im Frühjahr 2027 veröffentlicht wird. Zudem informiert sie über Trinkbrunnen, Wasserspiele und kühle Orte in Beuel.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030007#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
-<title>Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren: „vertagt“ – 261954 Volt-Anfrage zu Hitzeschutz für Wohnungslose</title>
+<title>Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren: „zur Kenntnis genommen“ – 261954 Volt-Anfrage zu Hitzeschutz für Wohnungslose</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030007"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028269#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
@@ -230,7 +262,7 @@
 <updated>2026-11-05T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030328"/>
-<summary>Stellungnahme der Verwaltung · federführend: 53 Gesundheitsamt · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 53 Gesundheitsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung bittet um Vertagung der Volt-Anfrage zum Hitzeschutz für Wohnungslose. Die Stellungnahme befindet sich noch in der Abstimmung und soll voraussichtlich im Dezember 2026 vorgelegt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029737#vorlage</id>
@@ -246,7 +278,7 @@
 <updated>2026-11-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262071"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030232"/>
-<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Beuel · Stand: beraten, ohne Entscheidung</summary>
+<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Beuel · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt die Sitzungstermine der Bezirksvertretung Beuel für das Jahr 2027 mit. Die Treffen finden überwiegend im Rathaus Beuel statt, eine Sitzung ist auf dem Marktgelände Pützchens Markt angesetzt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030176#vorlage</id>
@@ -254,7 +286,7 @@
 <updated>2026-11-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262043"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030176"/>
-<summary>Beschlussvorlage · federführend: Bezirksverwaltungsstelle Beuel · Stand: entschieden</summary>
+<summary>Beschlussvorlage · federführend: Bezirksverwaltungsstelle Beuel · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, Heimat- und Brauchtumsvereinen im Stadtbezirk Beuel für 2026 Zuschüsse in Höhe von 80 Prozent der Mittel zu zahlen. Insgesamt sind 600 Euro dafür vorgesehen. Aufgrund einer Haushaltssperre dürfen maximal 80 Prozent ausgezahlt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030007#vorlage</id>
@@ -262,7 +294,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261954"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030007"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion stellt eine Große Anfrage zum Hitzeschutz für wohnungslose Menschen. Sie fragt nach hitzebedingten Notfällen, dem Zugang zu kühlen Orten, der Vermittlung von Verhaltenstipps und dem Hitze-Aktionsplan 2027. Außerdem geht es um begrünte Haltestellen am Bahnhofsvorplatz Beuel und Wasserspiele im Stadtbezirk Beuel.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion stellt eine Große Anfrage zum Hitzeschutz für wohnungslose Menschen. Sie fragt nach hitzebedingten Notfällen, dem Zugang zu kühlen Orten, der Vermittlung von Verhaltenstipps und dem Hitze-Aktionsplan 2027. Außerdem geht es um begrünte Haltestellen am Bahnhofsvorplatz Beuel und Wasserspiele im Stadtbezirk Beuel.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029669#vorlage</id>
@@ -775,37 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261335-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029052"/>
 <summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029035#vorlage</id>
-<title>Neue Vorlage 261493-01 ST: CDU/SPD-Antrag: Planung einer Quartiersgarage</title>
-<updated>2026-08-27T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261493-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029035"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum CDU/SPD-Antrag zur Planung einer Quartiersgarage Stellung. Der vorgeschlagene Standort wird in die stadtweite Potentialanalyse für Quartiersgaragen aufgenommen und bewertet. Eine genauere Prüfung hängt vom Ergebnis ab und könnte in einer Machbarkeitsstudie erfolgen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028957#vorlage</id>
-<title>Neue Vorlage 252954-02: Gewährung eines Zuschusses sowie Anmeldung für die Heimatförderung NRW - Aufstellung einer Bronzeskulptur zur Erinnerung an den „Stitze Maenn“</title>
-<updated>2026-08-27T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#252954-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028957"/>
-<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Beuel · Stand: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029055#vorlage</id>
-<title>Neue Vorlage 261281-05 AA: Interfraktioneller Änderungsantrag GRÜNE-BBB-FDP: Gleichwertige Versorgung aller Bonner Stadtbezirke mit Freibädern- Auswirkungen des geplanten ganzjährigen Betriebs des Kurfürstenbades</title>
-<updated>2026-08-25T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261281-05%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029055"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028813#vorlage</id>
-<title>Neue Vorlage 261448-01 ST: Stellungnahme zum FDP-Antrag: Verbesserung der Sicherheit für Fußgänger auf der Kennedybrücke, sichtbare Trennung von Radweg und Fußweg</title>
-<updated>2026-08-25T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#261448-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028813"/>
-<summary>Stellungnahme der Verwaltung · federführend: 66 Tiefbauamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt in ihrer Stellungnahme zum FDP-Antrag bekannt, dass auf der Kennedybrücke keine zusätzliche Markierung nötig ist, da Rad- und Fußweg bereits farblich getrennt sind. Für eine taktile Trennung oder Noppenplatten wären Kosten nötig, für die keine Haushaltsmittel zur Verfügung stehen.</summary>
 </entry>
 </feed>

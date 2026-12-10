@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-venusberg</id>
 <title>Ratsatlas Bonn – Venusberg</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Venusberg</subtitle>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-venusberg.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030936#vorlage</id>
+<title>Neue Vorlage 262353: Bürgerantrag: Einrichtung einer Tempo 30-Zone im Bereich der Grundschule Haager Weg</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#262353"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030936"/>
+<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030863#vorlage</id>
 <title>Neue Vorlage 262245-01 ST: BBB-Anfrage: Hubschrauberlandeplatz des Universitätsklinikums Bonn (UKB) – Entwicklung und Anzahl sowie Überprüfung der Flugbewegungen hier: Vertagungsbitte</title>
@@ -118,7 +126,7 @@
 <updated>2026-11-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#260919-11%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030468"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt Änderungen zum Bebauungsplan „UKB“ in Venusberg. Die Verwaltung soll dem Rat spätestens ab dem 30. Juni 2028 alle zwei Jahre über das Mobilitätsmanagement berichten und bei Zielverfehlung innerhalb von sechs Monaten ein finanziertes Nachsteuerungskonzept vorlegen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030459#vorlage</id>
@@ -126,7 +134,7 @@
 <updated>2026-11-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#260919-10%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030459"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion beantragt, den Bebauungsplan „UKB“ in Venusberg vor dem Beschluss so zu ändern, dass nur bestehende Gebäude bebaut und keine neuen Flächen versiegelt werden dürfen. Der Beschluss soll verschoben werden, bis eine überarbeitete Fassung vorliegt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030459#beratung-2026-11-12-Rat</id>
@@ -142,7 +150,7 @@
 <updated>2026-11-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#262006"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030088"/>
-<summary>Beschlussvorlage · federführend: 66 Tiefbauamt · Stand: entschieden</summary>
+<summary>Beschlussvorlage · federführend: 66 Tiefbauamt · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, den Planungen für den barrierefreien Ausbau der Bushaltestellen Auerberger Mitte, Kopenhagener Straße und Marienhospital zuzustimmen und 300.000 Euro Haushaltsmittel für 2027/2028 zu entsperren. Damit soll bis zum 31.03.2027 eine Förderung von 100 Prozent beim Zweckverband go.Rheinland beantragt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2027418#beratung-2026-11-12-Rat</id>
@@ -158,7 +166,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#260919-09%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030418"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktionen CDU, Grüne, SPD und FDP beantragen Änderungen zum Bebauungsplan für das Universitätsklinikum auf dem Venusberg. Sie fordern ein neues Parkhaus mit rund 300 Stellplätzen, einen Hol- und Bringservice zur geplanten Seilbahn sowie Maßnahmen zur Verringerung des Autoverkehrs um 10 Prozent bis 2035.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030241#vorlage</id>
@@ -230,7 +238,7 @@
 <updated>2026-11-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#260919-08%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029967"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung legt eine Stellungnahme zum Bebauungsplan Nr. 6618-1 „UKB“ im Ortsteil Venusberg vor. Nach einem Gespräch am 12.10.2026 bittet sie den Rat, einer klareren Begründung zum ruhenden Verkehr zuzustimmen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029812#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#260124"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025304"/>
 <summary>Mitteilungsvorlage · federführend: 41 Kulturamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über die Wanderausstellung zum 200-jährigen Jubiläum der 1826 gegründeten Bönnischen Karnevalsgesellschaft. Von Januar bis Oktober 2026 ist sie an Standorten wie dem Markt in Bonn, dem Theaterplatz in Bad Godesberg und dem Rheinufer in Beuel zu sehen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2024851#beratung-2026-01-20-Bezirksvertretung%20Bonn</id>
-<title>Bezirksvertretung Bonn: „zur Kenntnis genommen“ – 232168-04 Schutz der Hirschkäfer am Venusberg durch Geschwindigkeitsbeschränkung Hier: Rückmeldung zum geänderten Beschluss aus der Sitzung der BV Bonn am 11.03.2025</title>
-<updated>2026-01-20T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#232168-04"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024851"/>
-<summary>Kenntnisnahme am 2026-01-20; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

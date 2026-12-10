@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/thema/kultur</id>
 <title>Ratsatlas Bonn – Kunst und Kultur</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Kunst und Kultur (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/kultur.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/kunst-und-kultur/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030881#vorlage</id>
+<title>Neue Vorlage 262005-01 ST: ergänzende Stellungnahme der Verwaltung zur Beschlussvorlage: Öffentlich geförderter Glasfaserausbau – Nachträgliche Genehmigung der Antragstellung nach der Bundesrichtlinie „Gigabit RL-2.0“ (Dunkelgraue Flecken) und Bereitstellung der Eigenanteile im kommenden Doppelhaushalt</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262005-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030881"/>
+<summary>Stellungnahme der Verwaltung · federführend: 03 Amt für Wirtschaftsförderung · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030780#vorlage</id>
 <title>Neue Vorlage 262244-01 ST: Antrag - Grüne: Effizienzprüfung und Kostentransparenz der Ratsausschüsse während der aktuellen Haushaltssperre</title>
@@ -238,7 +246,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262111-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030603"/>
-<summary>Stellungnahme der Verwaltung · federführend: 20 Stadtkämmerei · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 20 Stadtkämmerei · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung bittet in ihrer Stellungnahme um Vertagung der Anfrage von FDP und CDU zu Kosten externer Beratung, weil die Abfrage noch nicht abgeschlossen ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030578#vorlage</id>
@@ -254,7 +262,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262151-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030544"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage von FDP und Volt zur künftigen Unterbringung des Stadtmuseums in der Alten Münsterschule. Sie berichtet über Gespräche seit dem 15. Juli 2026 und den Stand der Machbarkeitsstudie, die sich in den letzten Zügen befindet. Eine Entscheidungsvorlage soll Anfang des kommenden Jahres beraten werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030405#vorlage</id>
@@ -294,7 +302,7 @@
 <updated>2026-11-16T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261813-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030524"/>
-<summary>Mitteilungsvorlage · federführend: 20 Stadtkämmerei · Stand: beraten, ohne Entscheidung</summary>
+<summary>Mitteilungsvorlage · federführend: 20 Stadtkämmerei · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über den Umgang mit Maßnahmen, die 2024 noch nicht budgetiert waren, und erklärt die 80-Prozent-Regelung bei der vorläufigen Haushaltsführung. Außerdem nennt sie den Anteil der Kulturausgaben am Gesamthaushalt: 0,26 Prozent für die freie Szene und 4,87 Prozent für die gesamte Kulturszene ohne Wissenschaft.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030524#beratung-2026-11-16-Rat</id>
@@ -318,7 +326,7 @@
 <updated>2026-11-16T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261921-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030245"/>
-<summary>Stellungnahme der Verwaltung · federführend: Dezernat II · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: Dezernat II · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt in einer Stellungnahme mit, dass der Bericht zur haushaltswirtschaftlichen Lage nach dem 3. Quartal 2026 nachgereicht wird.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029933#beratung-2026-11-16-Rat</id>
@@ -342,7 +350,7 @@
 <updated>2026-11-15T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261982-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030311"/>
-<summary>Stellungnahme der Verwaltung · federführend: 46 Theater der Bundesstadt Bonn · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 46 Theater der Bundesstadt Bonn · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage zu Beratungen für das Theater Bonn. Das Theater beauftragte die Firma Wolffberg für strategische und organisatorische Aufgaben; die Kosten trug das Theater aus seinem Wirtschaftsplan. Der Kulturausschuss war nicht beteiligt, da die Theaterleitung als Eigenbetrieb zuständig war.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030270#vorlage</id>
@@ -350,7 +358,7 @@
 <updated>2026-11-15T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262088"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030270"/>
-<summary>Beschlussvorlage · federführend: 41 Kulturamt · Stand: in Beratung</summary>
+<summary>Beschlussvorlage · federführend: 41 Kulturamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, neue Allgemeine Bewilligungsbedingungen für Betriebsmittelzuschüsse und Investitionskostenzuschüsse im Kulturbereich zu beschließen. Die Regeln sollen an die geänderte Vergabeordnung angepasst werden, damit freie Kultureinrichtungen bei Auftragsvergaben nicht schlechter gestellt sind als die Stadtverwaltung. Außerdem soll die Abgrenzung zwischen beiden Zuschussarten geändert werden, um bei kleinen Investitionen Verwaltungsaufwand zu vermeiden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030407#vorlage</id>
@@ -358,7 +366,7 @@
 <updated>2026-11-12T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262131-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030407"/>
-<summary>Stellungnahme der Verwaltung · federführend: 41 Kulturamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 41 Kulturamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die kulturelle Projektförderung für die erste Jahreshälfte 2027 wie üblich mit Mitteln aus 2026 umgesetzt wird. Die Bewilligungsbescheide werden in Kürze versendet. Die jährliche Haushaltsbelastung beträgt 36.200 Euro.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030047#beratung-2026-11-12-Rat</id>
@@ -374,7 +382,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262163"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030419"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, die Bürgerbeteiligung zur Zukunft der Bonner Bühnen vorzubereiten. Die Verwaltung soll dazu ein Konzept mit Online-Beteiligung und Planungszelle entwickeln und dem Kulturausschuss vorlegen. Dabei sollen die Auswirkungen der Haushaltssperre und die Kosten transparent dargestellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030397#vorlage</id>
@@ -390,7 +398,7 @@
 <updated>2026-11-11T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261724-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030348"/>
-<summary>Stellungnahme der Verwaltung · federführend: 42 Stadtbibliothek · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 42 Stadtbibliothek · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zur Neufassung der Nutzungs- und Gebührenordnung der Stadtbibliothek Bonn. Sie erklärt, dass Erinnerungen per E-Mail zwar Portokosten sparen, aber Gebühreneinnahmen wegfallen würden und der Haushalt sich um rund 1.850 Euro verschlechtern würde. Deshalb empfiehlt sie, die Gebührenordnung unverändert zu beschließen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030417#vorlage</id>
@@ -398,7 +406,7 @@
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261813-02%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030417"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke-Fraktion beantragt, dass die Verwaltung im Jahr 2026 für das Jahr 2027 verbindliche Bescheide oder Zuwendungsverträge für Zuschüsse und Zuwendungen im sozialen und kulturellen Bereich in gleicher Höhe wie 2026 erlässt oder abschließt. Damit sollen Träger und Vereine Planungssicherheit erhalten, weil der Haushalt 2027 voraussichtlich erst spät verabschiedet wird.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030099#vorlage</id>
@@ -406,7 +414,7 @@
 <updated>2026-11-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262010"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030099"/>
-<summary>Mitteilungsvorlage · federführend: 01-5 Abteilung Bürgerbeteiligung · Stand: in Beratung</summary>
+<summary>Mitteilungsvorlage · federführend: 01-5 Abteilung Bürgerbeteiligung · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass wegen der Haushaltssperre keine Mittel für neun ausgewählte Projekte des Mitmachbudgets freigegeben werden können. Darunter sind Vorhaben in Pützchen, am Beueler Rheinufer, in Bad Godesberg, an der Paracelsusstraße, im Kurpark, am Ledenhof und am Frankenbad. Diese Projekte können daher nicht umgesetzt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#vorlage</id>
@@ -454,7 +462,7 @@
 <updated>2026-11-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#260640-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030144"/>
-<summary>Mitteilungsvorlage · federführend: 41 Kulturamt · Stand: in Beratung</summary>
+<summary>Mitteilungsvorlage · federführend: 41 Kulturamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit: Der wissenschaftliche Beirat für Gedenkstätte und NS-Dokumentationszentrum hat am 5. Oktober 2026 seine Verfahrensordnung beraten. Diese wurde unverändert beschlossen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030132#vorlage</id>
@@ -798,14 +806,6 @@
 <updated>2026-09-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261403-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029159"/>
-<summary>Kenntnisnahme am 2026-09-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028975#beratung-2026-09-09-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
-<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „zur Kenntnis genommen“ – 261567 Controllingbericht der Stabsstelle Konferenzzentrum/Beethovenhalle für das I.-II. Quartal 2026 (Stichtag 30. Juni 2026)</title>
-<updated>2026-09-09T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#261567"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028975"/>
 <summary>Kenntnisnahme am 2026-09-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>
