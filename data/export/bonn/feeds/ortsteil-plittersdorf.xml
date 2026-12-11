@@ -3,18 +3,26 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-plittersdorf</id>
 <title>Ratsatlas Bonn – Plittersdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Plittersdorf</subtitle>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-plittersdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030815#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „abgelehnt“ – 262018-01 AA Volt-Änderungsantrag zu Neubau von zwei 4-gruppigen Kindertagesstätten in der Neckarstraße und Margaretenstraße und einer Mensa für die Servatiusschule Antrag zur Vorlage 262018</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf#262018-01%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030815"/>
+<summary>Empfehlung am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030753#vorlage</id>
 <title>Neue Vorlage 262298: Bewilligung von Zuschüssen an Sportvereine nach Abschnitt I, Ziffer 3.1 der Sportförderrichtlinien der Bundesstadt Bonn</title>
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf#262298"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030753"/>
-<summary>Mitteilungsvorlage · federführend: 52 Sport- und Bäderamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 52 Sport- und Bäderamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über Zuschussanträge von Sportvereinen. Vier Anträge mit Ausgaben über 20.000 Euro können wegen fehlender Unterlagen noch nicht entschieden werden. Vier weitere Anträge mit geringeren Beträgen werden kurzfristig bewilligt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030690#vorlage</id>
@@ -22,7 +30,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf#262104-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030690"/>
-<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Linken zu Bonner Kunstrasenplätzen. Sie teilt mit, dass die Haushaltssperre den Sanierungszeitplan bis 2031 nicht beeinflusst, aber Maßnahmen in Oberkassel, am Franz-Elbern-Stadion und in Plittersdorf sich auf 2027 verschieben. Zudem informiert sie über den Stand der Flutlicht-Erneuerungen auf mehreren Sportplätzen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030235#vorlage</id>
@@ -62,7 +70,7 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf#262018-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030815"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, dass die Verwaltung in die Planung für die beiden Kitas in der Neckarstraße und Margaretenstraße aufnimmt, dass die Gebäude später ohne großen Umbau anders genutzt werden können. So könnten sie bei weniger Bedarf zum Beispiel als Ganztagsschule oder Familienzentrum dienen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030116#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
@@ -798,14 +806,6 @@
 <updated>2026-05-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf#260668-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026591"/>
-<summary>Kenntnisnahme am 2026-05-07; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2024737#beratung-2026-05-07-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 253999-01 ST Stellungnahme der Verwaltung zum Antrag: Pilotprojekt Revitalisierung und Umnutzung</title>
-<updated>2026-05-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:plittersdorf#253999-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024737"/>
 <summary>Kenntnisnahme am 2026-05-07; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

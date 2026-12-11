@@ -3,11 +3,91 @@
 <id>tag:allris-bonn,2026:feed/ganz-bonn</id>
 <title>Ratsatlas Bonn – ganz Bonn</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: ganz Bonn</subtitle>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ganz-bonn.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bonn:ganz"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030971#vorlage</id>
+<title>Neue Vorlage 260961-04 AA: Änderungsantrag: Rückbau Klimaplan (Aktualisierung)</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260961-04%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030971"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030967#vorlage</id>
+<title>Neue Vorlage 261700-10 AA: Änderungsantrag BSF/SBI: Prüfung der Gebürenkalkulation des Friedhofs- und Bestattungswesen für das Jahr 2027</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261700-10%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030967"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030964#vorlage</id>
+<title>Neue Vorlage 262365: Dringlichkeitsantrag von Grüne, Link und Volt: Zwischennutzungsvertrag der Alten VHS in der Engetalstraße</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262365"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030964"/>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030961#vorlage</id>
+<title>Neue Vorlage 261701-03 AA: Änderungsantrag CDU/SPD/FDP: 4. Satzung zur Änderung der Satzung über das Friedhofs- und Begräbniswesen der Bundesstadt Bonn Antrag zur Vorlage 261701</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261701-03%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030961"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030960#vorlage</id>
+<title>Neue Vorlage 261700-09 AA: Änderungsantrag CDU/SPD/FDP: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027 Antrag zur Vorlage 261700</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261700-09%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030960"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030959#vorlage</id>
+<title>Neue Vorlage 262363: FDP/BBB Große Anfrage: Erfolgskontrolle der Radverkehrsförderung im Beueler Stadtgebiet und tatsächliche Verkehrsentwicklung</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262363"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030959"/>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030958#vorlage</id>
+<title>Neue Vorlage 261578-04 AA: Änderungsantrag der SPD-Fraktion: Wirtschaftsplan SGB 2027 Antrag zur Vorlage 261578</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261578-04%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030958"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030927#vorlage</id>
+<title>Neue Vorlage 262347: Antrag Grüne-Fraktion – Nordbrückensperrung - Konsequente Beschleunigung der Busse auf der Kennedybrücke</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262347"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030927"/>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030914#vorlage</id>
+<title>Neue Vorlage 261433-01: Bau einer Rad- und Fußwegbrücke über die Bahngleise zwischen Heinrich-Böll-Ring/Thomastraße und Immenburgstraße (Innovationsdreieck); hier Kostensteigerung</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#261433-01"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030914"/>
+<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030760#vorlage</id>
+<title>Neue Vorlage 261201-04 ST: Ergänzende ST zum Zielbeschluss über die Entwicklung der Fläche "Petrusacker" im Ortsteil Buschdorf, Stadtbezirk Bonn.</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:buschdorf#261201-04%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030760"/>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030951#vorlage</id>
 <title>Neue Vorlage 262361: Bürgerantrag: Erhalt alter Bäume (Stamm und Stumpf) als Habitat im Regelfall</title>
@@ -22,7 +102,7 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261019-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030950"/>
-<summary>Stellungnahme der Verwaltung · federführend: 01-4 Liegenschaften · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 01-4 Liegenschaften · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die Große Anfrage zum ehemaligen Amerikanischen Club / Open Embassy for Democracy in der nichtöffentlichen Sitzung beantwortet wird. Es geht um Verantwortung, Verkehrswert und Haushaltsrisiken.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030947#vorlage</id>
@@ -38,7 +118,7 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261324-03%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030946"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion beantragt, dass die Verwaltung ein Konzept für ein flächendeckendes Netz von Hitzeschutzräumen in ganz Bonn vorlegt. Dabei sollen besonders Orte mit vielen Menschen in prekären Wohnsituationen berücksichtigt werden. Die Verwaltung soll dazu früh mit sozialen Einrichtungen, Kirchen und anderen Partnern zusammenarbeiten und bis zum zweiten Quartal 2027 einen ersten Bericht abgeben.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030941#vorlage</id>
@@ -62,7 +142,7 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262355"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030938"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die FDP/BBB-Fraktion fragt die Verwaltung, ob sie die durchgehende rote Markierung auf Fahrradstraßen in Beuel (Ringstraße, Holtorfer Straße, Ennertbad) entfernen und durch unterbrochene Streifen ersetzen will. Sie stellt sieben Fragen zu weiteren betroffenen Straßen, Zeitplan, Kosten und Maßnahmen gegen Mikroplastik-Emissionen bei den Arbeiten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030937#vorlage</id>
@@ -86,7 +166,15 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262352"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030934"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030934#beratung-2026-12-09-Ausschuss%20f%C3%BCr%20Beteiligung%20der%20B%C3%BCrgerinnen%20und%20B%C3%BCrger</id>
+<title>Ausschuss für Beteiligung der Bürgerinnen und Bürger: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 262352 Dringlichkeitsantrag Grüne/Volt: Sicherstellung der Finanzierung der Mitmach-Budget-Projekte</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262352"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030934"/>
+<summary>Entscheidung am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030933#vorlage</id>
@@ -94,7 +182,7 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262238-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030933"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt als Dringlichkeitsantrag, dass die Verwaltung die Mittel für acht beschlossene Mitmachbudget-Projekte freigibt. Dazu gehören unter anderem Spielplätze in Pützchen, Beuel, am Ledenhof und im Kurpark sowie ein Projekt für kostenlose Periodenprodukte. Die Entscheidung soll noch in diesem Jahr erfolgen, damit die Projekte 2026 umgesetzt werden können.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030932#vorlage</id>
@@ -116,7 +204,7 @@
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030904#vorlage</id>
 <title>Neue Vorlage 262246-01 ST: Stellungnahme zum BBB-Antrag: Regionale Verkehrskonferenz zur Bewältigung des Verkehrsinfarkts und Vorbereitung des DB-Schienenersatzverkehrs 2028</title>
 <updated>2026-12-09T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262246-01%20ST"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262246-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030904"/>
 <summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
 </entry>
@@ -140,9 +228,81 @@
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030838#vorlage</id>
 <title>Neue Vorlage 262314: Bonner Klimaviertel: Sachstand, Evaluation und befristete Verlängerung</title>
 <updated>2026-12-09T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262314"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:godesberg-nord#262314"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030838"/>
 <summary>Mitteilungsvorlage · federführend: 01-5 Abteilung Bürgerbeteiligung · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030834#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „vertagt“ – 261832-02 ST Vertagungsbitte: Rechtsanspruch schulische Ganztagsbetreuung</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261832-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030834"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030831#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262226-01 ST Stellungnahme der Verwaltung zur Große Anfrage der Grünen Ratsfraktion zur Beteiligung der Stadt Bonn am Landesförderprogramm 1000 coole Schulen und 1000 coole Kitas</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262226-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030831"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030815#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „abgelehnt“ – 262018-01 AA Volt-Änderungsantrag zu Neubau von zwei 4-gruppigen Kindertagesstätten in der Neckarstraße und Margaretenstraße und einer Mensa für die Servatiusschule Antrag zur Vorlage 262018</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262018-01%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030815"/>
+<summary>Empfehlung am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030769#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262116-01 ST Kosten und Aufwand des IT Supports an Bonner Schulen</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030769"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030762#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262202-01 ST Vertragslaufzeit von Microsoft 365 an Bonner Schulen ab 01.07.2027 und Folgen des Ausfalls vom 12./13.11.2026</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262202-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030762"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030691#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262267 Tagesordnungspunkte in nichtöffentlicher Sitzung des Schulausschusses am 09.12.2026</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262267"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030691"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030593#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262226 Große Anfrage der Grünen Ratsfraktion zur Beteiligung der Stadt Bonn am Landesförderprogramm 1000 coole Schulen und 1000 coole Kitas</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262226"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030593"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030591#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „vertagt - mit Maßgabe“ – 262224 Große Anfrage der Grünen Ratsfraktion zu Unfallzahlen von Kindern und Jugendlichen in Bonn</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262224"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030591"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030529#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262202 Volt-Anfrage: Vertragslaufzeit von Microsoft 365 an Bonner Schulen ab 01.07.2027 und Folgen des Ausfalls vom 12./13.11.2026</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262202"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030529"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030358#vorlage</id>
@@ -151,6 +311,22 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:buschdorf#261457-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030358"/>
 <summary>Beschlussvorlage · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030323#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262116 Große Anfrage von CDU und FDP: Kosten und Aufwand des IT Supports an Bonner Schulen</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030323"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030105#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262013 Sitzungstermine des Schulausschusses im Jahr 2027</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262013"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030105"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029985#vorlage</id>
@@ -174,7 +350,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:holzlar#221646-10%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030926"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grüne-Fraktion beantragt, dass am Knotenpunkt B56/Reinold-Hagen-Straße/Bundesgrenzschutzstraße bei Verzicht auf Tunnelvarianten eine signalisierte Querung der B56 für Fuß- und Radverkehr dauerhaft in die Planung aufgenommen wird. Zudem sollen keine baulichen Festlegungen spätere Unterführungen ausschließen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030923#vorlage</id>
@@ -182,7 +358,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260396-08%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030923"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD/FDP-Koalition beantragt, dass der Rat sich für den dauerhaften Erhalt von „Rhein in Flammen“ ausspricht und die Verwaltung beauftragt, die Neukonzeption zügig voranzutreiben. Dabei sollen neben der Innenstadt auch die Rheinaue und der Stadtbezirk Beuel einbezogen werden, wobei für 2029 eine Durchführung in der Rheinaue vorrangig geplant werden soll, soweit Sanierungsstand und rechtliche Rahmenbedingungen dies ermöglichen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030917#vorlage</id>
@@ -198,7 +374,15 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:pennenfeld#262344"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030908"/>
-<summary>Beschlussvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen</summary>
+<summary>Beschlussvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, am Bundesprogramm „Sanierung kommunaler Sportstätten“ (SKS II) teilzunehmen. Im Sportpark Pennenfeld soll dafür eine 6-fach Sporthalle neu gebaut werden. Die Projektskizze muss bis zum 01.02.2027 eingereicht werden.</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030876#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „geändert beschlossen“ – 261976-02 AA Grüner Änderungsantrag: Parksituation für Mitarbeitende des Bundesamts für Bevölkerungsschutz und Katastrophenhilfe (BBK) sowie der Bundesanstalt Technisches Hilfswerk (THW) in 53127 Bonn - Lengsdorf Antrag zur Vorlage 261976</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lengsdorf#261976-02%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030876"/>
+<summary>Entscheidung am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030873#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
@@ -214,7 +398,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262305"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030812"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die bonnorange AöR teilt mit, dass ihr Verwaltungsrat am 1. Dezember 2026 Änderungen der Abfallsatzung und der Straßenreinigungssatzung beschlossen hat. Die genauen Beschlüsse stehen in der Anlage.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030754#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
@@ -230,7 +414,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260000-14"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030708"/>
-<summary>Mitteilungsvorlage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass auf Vorschlag der Volt-Gruppe im Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren ein stellvertretendes Mitglied neu benannt wurde. Auf Vorschlag des Jugendamtselternbeirates wurden im Ausschuss für Kinder, Jugend und Familie ein beratendes und ein stellvertretend beratendes Mitglied neu benannt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030696#vorlage</id>
@@ -238,7 +422,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#262032-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030696"/>
-<summary>Stellungnahme der Verwaltung · federführend: 66 Tiefbauamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 66 Tiefbauamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung berichtet über den Stand des Verfahrens für die Rampe der Guido-Westerwelle-Brücke. Ende Oktober 2026 gingen überarbeitete Unterlagen an die Bezirksregierung, die Anfang November Nachweise nachgefordert hat. Wegen der langen Bearbeitungszeit ist ein Bau der Rampe 2028 kaum noch realisierbar; die Kosten steigen von 16 auf etwa 23 Millionen Euro.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030679#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
@@ -289,12 +473,28 @@
 <summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030561#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „geändert beschlossen“ – 262216 CDU/SPD-Antrag: Verkehrssicherheit vor der Freiwilligen Feuerwehr Lengsdorf</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lengsdorf#262216"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030561"/>
+<summary>Entscheidung am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030556#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
 <title>Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren: „ungeändert beschlossen“ – 261220-09 AA Volt-/Grüne-/SPD-/Linke-Änderungsantrag zu: Maßnahmen zur Bewältigung des gestiegenen Drogenkonsums (insbes. Crack) und zur Stärkung der Versorgungs- und Beratungsstrukturen in Bonn Antrag zur Vorlage 261220</title>
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#261220-09%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030556"/>
 <summary>Empfehlung am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030536#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „geändert beschlossen“ – 262206 Grüne-Antrag: Sanierung der Treppe zwischen Lengsdorfer Hauptstraße und Provinzialstraße</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#262206"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030536"/>
+<summary>Entscheidung am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030532#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
@@ -326,7 +526,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#261931-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030406"/>
-<summary>Stellungnahme der Verwaltung · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt eine Stellungnahme zur Großen Anfrage der BBB-Fraktion ab. Sie berichtet über die finanziellen Belastungen durch auswärtige Kinder an Schulen und Kitas. Rund 20 Prozent der Schülerinnen und Schüler kommen nicht aus Bonn.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030354#vorlage</id>
@@ -334,7 +534,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#240255-22%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030354"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der BBB-Fraktion zum Schutz vor Bahnlärm an den links- und rechtsrheinischen Strecken. Sie berichtet, dass sie die Deutsche Bahn und das Eisenbahn-Bundesamt mehrfach angeschrieben hat, aber bisher keine Antwort erhalten hat. Die Stadt hat keine Weisungsbefugnis gegenüber den Bundesbehörden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030353#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
@@ -361,6 +561,22 @@
 <summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030038#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen - mit Protokollnotiz“ – 261975 CDU/SPD-Große Anfrage: Sachstand Neugestaltung B56/Am Burgweiher</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261975"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030038"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030037#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen - mit Protokollnotiz“ – 222181-03 CDU/SPD-Große Anfrage: Beschlusskontrolle: CDU-Antrag: Fahrradabstellmöglichkeiten auf waldnahen Parkplätzen</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#222181-03"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030037"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029916#beratung-2026-12-08-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
 <title>Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren: „zur Kenntnis genommen“ – 261908 Wohnungsmarktbericht 2026 (Bericht über die Ergebnisse der Wohnungsmarktbeobachtung 2024 und 2025 in Bonn)</title>
 <updated>2026-12-08T00:00:00Z</updated>
@@ -374,7 +590,15 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#261374-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029549"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zu einem Bürgerantrag zum Combahn-Viertel Stellung. Sie erklärt, dass eine Ausweisung als Anliegergebiet rechtlich nicht möglich ist und Einbahnstraßen dort bereits bestehen. Die Bezirksvertretung soll dies zur Kenntnis nehmen.</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029470#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen - mit Protokollnotiz“ – 261757 CDU/SPD-Große Anfrage: Unbepflanzte Baumscheiben im Stadtbezirk Hardtberg</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029470"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030913#vorlage</id>
@@ -382,7 +606,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#261307-06%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030913"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Ein Änderungsantrag fordert, die für den 1. April 2027 geplante neue Ausschreibung des Bonner Wochenmarkts auszusetzen und ein Jahr lang eine Übergangslösung zu ermöglichen. Dabei soll vorrangig eine Verlängerung des bestehenden Vertrags geprüft werden. Die Zeit soll genutzt werden, um mit dem Beschickerbeirat Organisation und Kosten zu überprüfen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030903#vorlage</id>
@@ -390,7 +614,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261771-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030903"/>
-<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Das SGB berichtet über den Stand der Bestandsbewertung öffentlicher Toilettenanlagen in Bonn. Die Mitteilung hat finanzielle Auswirkungen und erfolgt vorbehaltlich weiterer Prüfung im Rahmen der Aufgabenkritik, des Haushaltsplanentwurfs 2027/2028 und der mittelfristigen Finanzplanung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030902#vorlage</id>
@@ -470,7 +694,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lengsdorf#261976-02%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030876"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030873#vorlage</id>
@@ -486,7 +710,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lengsdorf#261328-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030868"/>
-<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet in einer Stellungnahme Fragen zum Bau eines Kunstrasenplatzes in Lengsdorf. Sie verweist dabei auf die Stellungnahme zur CDU/SPD-Großen Anfrage zu diesem Thema.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030863#vorlage</id>
@@ -502,7 +726,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261988-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030860"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung bittet um Vertagung der BBB-Anfrage zur Amokfahrt vom 3. Dezember 2025 in der Bonner Innenstadt. Die Stellungnahme konnte wegen interner und ämterübergreifender Prüfungen nicht rechtzeitig fertiggestellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030857#vorlage</id>
@@ -534,7 +758,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262321"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030853"/>
-<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert die Bezirksvertretung Hardtberg über Zuschüsse für die Städtepartnerschaft mit Villemomble. Im Jahr 2026 erhielt das Helmholtz-Gymnasium für zwei Begegnungen in Villemomble und Bonn insgesamt 1.570,20 Euro. Die Bezirksvertretung soll dies zur Kenntnis nehmen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030852#vorlage</id>
@@ -550,7 +774,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261700-08%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030845"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Änderungsantrag von BSW/SBI zur Gebührenkalkulation für Friedhöfe und Bestattungen 2027 Stellung. Sie beantwortet Fragen zu Transparenz, Personalkosten, Maschinenkosten und öffentlichen Grünflächen auf Bonner Friedhöfen. Außerdem geht es um bezahlbare Bestattungen und neue Bestattungsformen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030841#vorlage</id>
@@ -558,7 +782,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261538-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030841"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass am 13.10.2026 beschlossen wurde, die restliche Schotterfläche des Gehwegs an der Stichstraße Kranenweg/Ecke Karl-Legien-Straße zu pflastern. Die Telekom kann den Mast dort derzeit nicht zurückbauen, weil dort noch ein Anschluss in der Estermannstraße läuft. Die Fläche bis zum Mast soll dennoch im Frühjahr 2027 bei entsprechender Witterung geschlossen werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030821#vorlage</id>
@@ -574,7 +798,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#241829-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030820"/>
-<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Stadtverwaltung informiert über Gespräche mit der Universität Bonn zu Ersatzparkplätzen für Anwohnende des Steinwegs. Auf den Parkplätzen An der Immenburg können Externe außerhalb der Universitätszeiten für 2 Euro pro Tag parken, dauerhafte Stellplätze sind jedoch nicht möglich.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030807#vorlage</id>
@@ -582,230 +806,6 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:brueser-berg#253946-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030807"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030783#vorlage</id>
-<title>Neue Vorlage 261759-01 ST: CDU/SPD-Große Anfrage: Sanierung Boule-Anlagen Stadtbezirk Hardtberg</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261759-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030783"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030782#vorlage</id>
-<title>Neue Vorlage 261700-07 ST: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027 hier: Stellungnahme zur Großen Anfrage BBB DS-Nr. 261700-04</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#261700-07%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030782"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030777#vorlage</id>
-<title>Neue Vorlage 261989-02 ST: AfD-Anfrage: Obdachlosenunterkunft in der Karl-Finkelnburg-Straße</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ruengsdorf#261989-02%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030777"/>
-<summary>Stellungnahme der Verwaltung · federführend: 50 Amt für Soziales und Wohnen · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030774#vorlage</id>
-<title>Neue Vorlage 262301: Beantragung von Fördermitteln aus dem Bundesprogramm „Sanierung kommunaler Sportstätten“, Projektaufruf 2026/2027 (SKS II), für die Maßnahme „Umwandlung des Großspielfeldes am Sportplatz Lengsdorf in ein Kunstrasenfeld und Modernisierung von Schulsportanlagen“</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lengsdorf#262301"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030774"/>
-<summary>Beschlussvorlage · federführend: 52 Sport- und Bäderamt · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030768#vorlage</id>
-<title>Neue Vorlage 261897-02: Ergänzende Stellungnahme Grüne-Antrag: Einführung eines Tarifkorridors für vorbestellte Taxifahrten</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261897-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030768"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030755#vorlage</id>
-<title>Neue Vorlage 260814-01 ST: CDU-Bezirksfraktion-Antrag: Integriertes Maßnahmenkonzept zur Aufwertung der Düne im Tannenbusch</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:tannenbusch#260814-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030755"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030754#vorlage</id>
-<title>Neue Vorlage 262219-01 ST: Große Anfrage der Grünen Ratsfraktion: Notschlafplätze für Frauen – Zuweisungsverfahren und Unterbringung besonders vulnerabler wohnungsloser Menschen</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:alt-godesberg#262219-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030754"/>
-<summary>Stellungnahme der Verwaltung · federführend: 50 Amt für Soziales und Wohnen · Stand: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030753#vorlage</id>
-<title>Neue Vorlage 262298: Bewilligung von Zuschüssen an Sportvereine nach Abschnitt I, Ziffer 3.1 der Sportförderrichtlinien der Bundesstadt Bonn</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:roettgen#262298"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030753"/>
-<summary>Mitteilungsvorlage · federführend: 52 Sport- und Bäderamt · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030752#vorlage</id>
-<title>Neue Vorlage 261489-02: Vertretung der Bundesstadt Bonn in Organen wirtschaftlicher Unternehmen, hier: Entsendung in die Verbandsversammlung des Zweckverbandes go.Rheinland ab dem 01.01.2027</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261489-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030752"/>
-<summary>Beschlussvorlage · federführend: Dezernat OB · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030714#vorlage</id>
-<title>Neue Vorlage 261398-01 ST: Grüne-Bezirksfraktion-Große Anfrage: Ausnahmegenehmigungen für Bauen im Überschwemmungsgebiet</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261398-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030714"/>
-<summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030713#vorlage</id>
-<title>Neue Vorlage 261407-01 ST: GRÜNE Große Anfrage: Ausnahmegenehmigungen für Bauen im Überschwemmungsgebiet</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:bad-godesberg#261407-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030713"/>
-<summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030690#vorlage</id>
-<title>Neue Vorlage 262104-01 ST: Linke-Große Anfrage: Sachstand und künftiges Vorgehen bei der Sanierung von Bonner Kunstrasenplätzen</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#262104-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030690"/>
-<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030686#vorlage</id>
-<title>Neue Vorlage 261597-01 ST: Bürgerantrag: Entwicklung eines zeitgemäßen Konzepts für die Betriebszeiten der Außengastronomie</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261597-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030686"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030669#vorlage</id>
-<title>Neue Vorlage 262114-01 ST: Volt-Anfrage: Feinstaubbelastung (PM2,5 und NO₂), Gesundheitsschutz und planerische Vorsorge in Bonn</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:auerberg#262114-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030669"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030657#vorlage</id>
-<title>Neue Vorlage 261369-01 ST: Bürgerantrag: Einrichtung eines Zebrastreifens im Bereich der Kreuzung Julius-Leber-Straße/Fontainengraben</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261369-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030657"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030530#vorlage</id>
-<title>Neue Vorlage 262080-01 ST: Große Anfrage GRÜNE-Fraktion - Nordbrückensperrung - Nutzung der novellierten Befugnisse des Ordnungsbehördengesetzes zur Sicherung des Verkehrsflusses und des Anwohnerschutzes</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262080-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030530"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass sie die neuen Befugnisse zur mobilen Geschwindigkeitskontrolle auf Autobahnen seit Juli 2026 gezielt an Gefahrenstellen nutzt. Im Zusammenhang mit der Nordbrückensperrung wurden bereits Kontrollen auf mehreren Umleitungsstraßen durchgeführt, eine pauschale Ausweitung ist jedoch nicht geplant.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029957#vorlage</id>
-<title>Neue Vorlage 232211-10 ST: BBB-Anfrage: Leistungsquote der SWBV und Fremdleister in 2025; Ausfälle bei Bussen und Bahnen im Zeitraum Drucksachengruppe 232211</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#232211-10%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029957"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der BBB zum Bus- und Bahnverkehr 2025. Sie nennt Leistungsquoten von SWBV (99,44 %), Univers (99,96 %) und RVK (93,25 %) sowie Ausfallquoten von 1,18 %, 0,71 % und 7,24 %. Der Qualitätsbericht 2025 wird am 26.11.2026 im Ausschuss für Mobilität und Verkehr vorgelegt; Fremdleistungen kosten teils mehr, teils weniger als die der SWBV.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029764#vorlage</id>
-<title>Neue Vorlage 261668-01 ST: Bürgerantrag: Nachnutzungskonzept Frankenbad und Fortschreibung Bäderkonzept: transparente, vollständige und sachgerechte Entscheidungsgrundlagen schaffen!</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#261668-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029764"/>
-<summary>Stellungnahme der Verwaltung · federführend: 52 Sport- und Bäderamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung antwortet auf einen Bürgerantrag zum Frankenbad. Sie will ein Nachnutzungskonzept im Rahmen des neuen Bäderkonzepts erstellen, lehnt aber feste Flächenvorgaben und einen bestimmten Kostenvergleich ab. Der Bürgerausschuss soll dies zur Kenntnis nehmen und den Antrag für erledigt erklären.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030878#vorlage</id>
-<title>Neue Vorlage 262333: Bürgerantrag: Antrag auf Anpassung der Gebäudehöhen und -abstände sowie Überprüfung der baulichen Dichte im Bereich des Bebauungsplans Nr. 6823-2</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262333"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030878"/>
-<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030871#vorlage</id>
-<title>Neue Vorlage 262331: Bürgerantrag: Sicherung der bestehenden Photovoltaikanlage auf der Bildhauerhalle Nonnenpfad durch Verschattungsgutachten und Planungsanpassung</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich#262331"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030871"/>
-<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030867#vorlage</id>
-<title>Neue Vorlage 262329: Bürgerantrag: Antrag auf gutachterliche Untersuchung des Baumbestandes am Nonnenpfad vor Beginn der Bauarbeiten</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich#262329"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030867"/>
-<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030604#vorlage</id>
-<title>Neue Vorlage 261837-01 ST: Große Anfrage - CDU: Anbindung LVR Klinik/Agnesstift durch einen Serviceweg</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-castell#261837-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030604"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass für den geplanten Serviceweg zwischen der LVR-Klinik und dem Therapiezentrum St. Agnes-Stift noch kein Antrag vorliegt. Die Naturschutzbehörde kann den Weg nicht genehmigen, weil der Park geschützt ist und ein Fußweg nur wenige Minuten länger dauert. Die Denkmalbehörde kann ohne Unterlagen nicht prüfen, da die Klinik denkmalgeschützt ist.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030373#vorlage</id>
-<title>Neue Vorlage 221938-04 ST: Bürgerantrag: Aufhebung der Schließung der Schultheißstraße für den PKW Verkehr auf der Schultheißstraße /Beueler Straße</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich#221938-04%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030373"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung empfiehlt, den Bürgerantrag zur Öffnung der Schultheißstraße und Beueler Straße für den Autoverkehr zurückzustellen und das Verkehrskonzept für Schwarzrheindorf-Ost und Vilich abzuwarten. Die Bezirksvertretung soll dies zur Kenntnis nehmen und die Vorgehensweise befürworten. Die Ergebnisse sollen im ersten Halbjahr 2027 vorgestellt werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030295#beratung-2026-12-04-Beirat%20B%C3%BCrgerbeteiligung</id>
-<title>Beirat Bürgerbeteiligung: „geändert beschlossen“ – 262103 Veröffentlichung der Vorhabenliste: 164705 - Aufstellung des Bebauungsplanes Nr. 6718-1 „Neues Quartier Bundesviertel“</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262103"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030295"/>
-<summary>Empfehlung am 2026-12-04; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028123#vorlage</id>
-<title>Neue Vorlage 252403-05: N-Vorlage zur Frühzeitigen Beteiligung der Öffentlichkeit gemäß § 3 Abs. 1 BauGB für die Aufstellung des Bebauungsplanes Nr. 7114-2 „Deichmanns Aue“ im Stadtbezirk Bad Godesberg, Ortsteil Rüngsdorf</title>
-<updated>2026-12-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ruengsdorf#252403-05"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028123"/>
-<summary>Beschlussvorlage · federführend: 61 Stadtplanungsamt · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, drei frühere Vorgaben für das Baugebiet „Deichmanns Aue“ in Rüngsdorf zu streichen. Diese sind laut Prüfung nicht umsetzbar. So kann der Bau von etwa 85 Wohnungen und einer Kita vorangetrieben werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030869#vorlage</id>
-<title>Neue Vorlage 253419-05: Umsetzung der Besuchstickets in Gebieten mit flächendeckender kostenpflichtiger Parkraumbewirtschaftung</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#253419-05"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030869"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030864#vorlage</id>
-<title>Neue Vorlage 262328: Bürgerantrag: Antrag auf Änderung der geplanten Anfahrtswege für Baufahrzeuge zum Baugebiet Gartenstraße</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich#262328"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030864"/>
-<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030862#vorlage</id>
-<title>Neue Vorlage 262327: CDU/SPD-Antrag: Glasfaserausbau in Bonn beschleunigen – Infrastrukturmaßnahmen besser koordinieren</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262327"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030862"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über den Stand des Begegnungsorts auf dem Brüser Berg im Mitmachbudget. Für Bänke und Tische wurden bereits 2.926,45 Euro ausgegeben. Die Bauarbeiten vor Ort übernimmt der Gartenmeisterbezirk und schließt sie bis Ende 2026 ab.</summary>
 </entry>
 </feed>

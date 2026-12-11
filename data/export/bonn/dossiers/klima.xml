@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/thema/klima</id>
 <title>Ratsatlas Bonn – Klima und Umwelt</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Klima und Umwelt (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/klima.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/klima-und-umwelt/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030971#vorlage</id>
+<title>Neue Vorlage 260961-04 AA: Änderungsantrag: Rückbau Klimaplan (Aktualisierung)</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260961-04%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030971"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030951#vorlage</id>
 <title>Neue Vorlage 262361: Bürgerantrag: Erhalt alter Bäume (Stamm und Stumpf) als Habitat im Regelfall</title>
@@ -22,7 +30,7 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261324-03%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030946"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion beantragt, dass die Verwaltung ein Konzept für ein flächendeckendes Netz von Hitzeschutzräumen in ganz Bonn vorlegt. Dabei sollen besonders Orte mit vielen Menschen in prekären Wohnsituationen berücksichtigt werden. Die Verwaltung soll dazu früh mit sozialen Einrichtungen, Kirchen und anderen Partnern zusammenarbeiten und bis zum zweiten Quartal 2027 einen ersten Bericht abgeben.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030941#vorlage</id>
@@ -36,7 +44,7 @@
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030838#vorlage</id>
 <title>Neue Vorlage 262314: Bonner Klimaviertel: Sachstand, Evaluation und befristete Verlängerung</title>
 <updated>2026-12-09T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262314"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:godesberg-nord#262314"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030838"/>
 <summary>Mitteilungsvorlage · federführend: 01-5 Abteilung Bürgerbeteiligung · Stand: offen</summary>
 </entry>
@@ -57,6 +65,14 @@
 <summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029470#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen - mit Protokollnotiz“ – 261757 CDU/SPD-Große Anfrage: Unbepflanzte Baumscheiben im Stadtbezirk Hardtberg</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029470"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030863#vorlage</id>
 <title>Neue Vorlage 262245-01 ST: BBB-Anfrage: Hubschrauberlandeplatz des Universitätsklinikums Bonn (UKB) – Entwicklung und Anzahl sowie Überprüfung der Flugbewegungen hier: Vertagungsbitte</title>
 <updated>2026-12-07T00:00:00Z</updated>
@@ -70,7 +86,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261700-08%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030845"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Änderungsantrag von BSW/SBI zur Gebührenkalkulation für Friedhöfe und Bestattungen 2027 Stellung. Sie beantwortet Fragen zu Transparenz, Personalkosten, Maschinenkosten und öffentlichen Grünflächen auf Bonner Friedhöfen. Außerdem geht es um bezahlbare Bestattungen und neue Bestattungsformen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030807#vorlage</id>
@@ -78,7 +94,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:brueser-berg#253946-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030807"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über den Stand des Begegnungsorts auf dem Brüser Berg im Mitmachbudget. Für Bänke und Tische wurden bereits 2.926,45 Euro ausgegeben. Die Bauarbeiten vor Ort übernimmt der Gartenmeisterbezirk und schließt sie bis Ende 2026 ab.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030783#vorlage</id>
@@ -86,7 +102,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261759-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030783"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass sie die Boule-Anlagen im Stadtbezirk Hardtberg, einschließlich der Fläche im Kreuzbergpark Lengsdorf, auf ihren Zustand prüft, um die 5.000 Euro aus dem Feuerwehrtopf des Stadtbezirks Hardtberg zu verwenden. Anschließend werden die städtischen Bouleflächen innerhalb dieses Budgets saniert.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030782#vorlage</id>
@@ -94,7 +110,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#261700-07%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030782"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einer Großen Anfrage der BBB zur Gebührenkalkulation für das Friedhofs- und Bestattungswesen 2027. Sie erläutert darin die Berechnung von Personal- und Maschinenkosten sowie die Aufteilung der Gebühren auf verschiedene Bestattungsarten. Dabei nennt sie auch die Friedhöfe Küdinghoven und Om Berg mit neuen Urnengemeinschaftsgrabanlagen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030755#vorlage</id>
@@ -102,7 +118,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:tannenbusch#260814-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030755"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag der CDU-Bezirksfraktion zur Aufwertung der Düne im Tannenbusch Stellung. Sie weist darauf hin, dass im Naturschutzgebiet Änderungen am Wegenetz verboten sind und nur Instandhaltung erlaubt ist. Eine komplette Erneuerung der Besucherlenkung wird angestrebt, für 2027 sind Haushaltsmittel für vier Sandflächen angemeldet.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030714#vorlage</id>
@@ -110,7 +126,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261398-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030714"/>
-<summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der Grünen-Bezirksfraktion zu Ausnahmegenehmigungen für Bauen in Überschwemmungsgebieten. Sie bestätigt 21 Genehmigungen seit Juli 2021 für Bäche, weist aber darauf hin, dass die Bezirksregierung Köln für Rhein und Sieg zuständig ist. Bauen ist dort nicht generell verboten, sondern unter Auflagen erlaubt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030713#vorlage</id>
@@ -118,7 +134,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:bad-godesberg#261407-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030713"/>
-<summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der GRÜNEN Fraktion zu Ausnahmegenehmigungen für Bauen im Überschwemmungsgebiet (HQ100). Sie teilt mit, dass seit Juli 2021 21 Genehmigungen für Bäche erteilt wurden, während für Rhein und Sieg die Bezirksregierung zuständig ist. Bauen ist dort unter Auflagen erlaubt, neue Baugebiete werden nicht ausgewiesen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030669#vorlage</id>
@@ -126,7 +142,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:auerberg#262114-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030669"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet in einer Stellungnahme eine Anfrage der Volt-Fraktion zur Feinstaubbelastung in Endenich, Weststadt, Nordstadt und an der A 565. Sie teilt mit, dass amtliche Daten vorliegen und keine relevanten Lücken bestehen. Für die ab 2030 geltenden EU-Grenzwerte sieht sie kein strukturelles Risiko.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030871#vorlage</id>
@@ -166,7 +182,7 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262325"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030859"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU-Fraktion stellt der Verwaltung eine große Anfrage zu Luftbelastungen durch Holzöfen und gewerbliche Küchen in Bonn. Sie will wissen, wie viele verbotene Öfen noch laufen, wie mit Beschwerden umgegangen wird und wie Bäckereien in Wohngebieten kontrolliert werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030571#vorlage</id>
@@ -174,7 +190,7 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#230255-06%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030571"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zum Schwammstadtkonzept im Stadtbezirk Hardtberg. Für die Pflanzperiode 2026/2027 sind 28 neue Bäume geplant, und für den Spielplatz Morseweg wurden Mittel für 2027/28 angemeldet. Eine vollständige Übersicht möglicher Maßnahmen im Bezirk ist aus personellen Gründen nicht möglich.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zum Schwammstadtkonzept im Stadtbezirk Hardtberg. Für die Pflanzperiode 2026/2027 sind 28 neue Bäume geplant, und für den Spielplatz Morseweg wurden Mittel für 2027/28 angemeldet. Eine vollständige Übersicht möglicher Maßnahmen im Bezirk ist aus personellen Gründen nicht möglich.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030017#vorlage</id>
@@ -198,7 +214,7 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262162-02%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030814"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt eine Ergänzung des Antrags der Linken: Die Verwaltung soll neun Standorte im Stadtbezirk Beuel auf Kosten und Nutzen für Trinkbrunnen prüfen. Genannt werden Orte in Oberkassel, Beuel-Mitte, Holzlar, Niederholtorf und Küdinghoven.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030814#beratung-2026-12-02-Bezirksvertretung%20Beuel</id>
@@ -246,7 +262,7 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261758-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030360"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zu einer Anfrage zum Spielplatz Europaring Stellung. Das große Klettergerät wurde wegen Sicherheitsmängeln abgebaut, da eine Reparatur nicht mehr wirtschaftlich war. Neue Spielgeräte und Bänke werden erst nach Freigabe des Doppelhaushalts 2027/28 beschafft, weil derzeit wegen Haushaltssperre kein Ersatz möglich ist.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zu einer Anfrage zum Spielplatz Europaring Stellung. Das große Klettergerät wurde wegen Sicherheitsmängeln abgebaut, da eine Reparatur nicht mehr wirtschaftlich war. Neue Spielgeräte und Bänke werden erst nach Freigabe des Doppelhaushalts 2027/28 beschafft, weil derzeit wegen Haushaltssperre kein Ersatz möglich ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030728#vorlage</id>
@@ -254,7 +270,7 @@
 <updated>2026-11-29T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262162-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030728"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: in Beratung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag der Linken Stellung: Bei Annahme prüft sie ab 2027 Standorte für weitere Trinkbrunnen am Rhein in Beuel. 2026 wurde bereits ein Trinkbrunnen am Skatepark in Beuel installiert. Der Beschluss hätte finanzielle Auswirkungen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030466#vorlage</id>
@@ -262,7 +278,15 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261959-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030466"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass der Spielplatz Auf dem Kirchbüchel derzeit sicher ist. Sie plant, den Belag zu erneuern und das fehlende Netz an der Tischtennisplatte im Doppelhaushalt 2027/2028 zu ersetzen, kann dies aber noch nicht verbindlich garantieren.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass der Spielplatz Auf dem Kirchbüchel derzeit sicher ist. Sie plant, den Belag zu erneuern und das fehlende Netz an der Tischtennisplatte im Doppelhaushalt 2027/2028 zu ersetzen, kann dies aber noch nicht verbindlich garantieren.</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029349#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
+<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „ohne Votum“ – 261701 4. Satzung zur Änderung der Satzung über das Friedhofs- und Begräbniswesen der Bundesstadt Bonn</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261701"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029349"/>
+<summary>Empfehlung am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029348#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
@@ -294,7 +318,7 @@
 <updated>2026-11-25T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261700-06%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030716"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BSW/SBI-Gruppe beantragt, dass die Verwaltung die Gebührenkalkulation für Friedhöfe und Bestattungen 2027 grundlegend überprüft und transparent darstellt. Dabei sollen Kosten, Einsparpotenziale und der öffentliche Grünanteil geprüft sowie bezahlbare Bestattungen in Bonn sichergestellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030705#vorlage</id>
@@ -302,7 +326,7 @@
 <updated>2026-11-25T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#242332-03%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030705"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-/Grüne-Fraktion beantragt, den Verkauf von Ökopunkten für den 6-streifigen Ausbau der BAB 565 zwischen der Anschlussstelle Bonn-Endenich und dem Autobahnkreuz Bonn-Nord so zu ergänzen, dass er keine Zustimmung zum Ausbau darstellt, bei Nichtumsetzung nicht rückabgewickelt wird und die Bedingungen vom 8. Mai 2025 weiter gelten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030689#vorlage</id>
@@ -337,6 +361,14 @@
 <summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029349#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „ohne Votum“ – 261701 4. Satzung zur Änderung der Satzung über das Friedhofs- und Begräbniswesen der Bundesstadt Bonn</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261701"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029349"/>
+<summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029348#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
 <title>Ausschuss für Umwelt, Klima und Lokale Agenda: „ohne Votum“ – 261700 Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
 <updated>2026-11-25T00:00:00Z</updated>
@@ -350,6 +382,14 @@
 <updated>2026-11-25T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261324"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028421"/>
+<summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028418#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 261321 Dringlichkeitsantrag GRÜNE Fraktion - Bonn klimafit machen: Tempo erhöhen beim Hitzeschutz!</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:auerberg#261321"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028418"/>
 <summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
@@ -369,6 +409,14 @@
 <summary>Anhörung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2027538#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260961 Fortschreibung Klimaplan</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260961"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027538"/>
+<summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025886#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
 <title>Ausschuss für Umwelt, Klima und Lokale Agenda: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260358 Aufforstung eines urbanen Kleinstwaldes</title>
 <updated>2026-11-25T00:00:00Z</updated>
@@ -382,7 +430,7 @@
 <updated>2026-11-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261929-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030682"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke-Fraktion beantragt, die Überdeckung von gut zwei Millionen Euro aus dem Jahr 2024 in die Abfallgebühren für 2027 einzustellen. Damit sollen die Belastungen der Bonner Haushalte im Jahr 2027 gemildert werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030680#vorlage</id>
@@ -390,7 +438,7 @@
 <updated>2026-11-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261700-05%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030680"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen beantragen, die Gebührenkalkulation für das Friedhofs- und Bestattungswesen 2027 zu überarbeiten. Dabei sollen Gebühren für Bestattungen durch private Unternehmen, gärtnerbetreute Grabfelder und Kinderreihengräber nur inflationsbedingt steigen, fehlende Einnahmen ausgeglichen umverteilt, die Gebühr für Aschefelder an pflegefreie Urnenreihengräber angeglichen und Kolumbarien-Neubauten reduziert werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030678#vorlage</id>
@@ -414,7 +462,7 @@
 <updated>2026-11-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030416"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der CDU/SPD-Fraktion: Im Stadtbezirk Hardtberg sind derzeit 41 Baumstandorte unbepflanzt, davon verbleiben 22 regulär zu ersetzende Bäume. Bis Ende März 2027 ist die Pflanzung von 28 Bäumen vorgesehen.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der CDU/SPD-Fraktion: Im Stadtbezirk Hardtberg sind derzeit 41 Baumstandorte unbepflanzt, davon verbleiben 22 regulär zu ersetzende Bäume. Bis Ende März 2027 ist die Pflanzung von 28 Bäumen vorgesehen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030131#vorlage</id>
@@ -642,19 +690,19 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030011#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 230255-05 Grüne Große Anfrage: Umsetzung des Schwammstadtkonzepts im Stadtbezirk Hardtberg</title>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen“ – 230255-05 Grüne Große Anfrage: Umsetzung des Schwammstadtkonzepts im Stadtbezirk Hardtberg</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#230255-05"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030011"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030009#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 253946-02 Grüne Große Anfrage: Sachstand und Umsetzung des Projekts "Begegnungsort im Schatten der Bäume mitten auf dem Brüser Berg" im Rahmen des Bonner Mitmachbudgets 2025/2026</title>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen“ – 253946-02 Grüne Große Anfrage: Sachstand und Umsetzung des Projekts "Begegnungsort im Schatten der Bäume mitten auf dem Brüser Berg" im Rahmen des Bonner Mitmachbudgets 2025/2026</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:brueser-berg#253946-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030009"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030007#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
@@ -687,14 +735,6 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:holtorf#261823"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029625"/>
 <summary>Dringlichkeitsentscheidung BV · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, die Fällung von zwei Himalaya-Zedern in der Saynstraße in Bonn zu genehmigen. Die Fällung ist für Sanierungsarbeiten und eine Dränage am Gebäude nötig. Dafür müssen zwei Laubbäume als Ersatz gepflanzt werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029470#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 261757 CDU/SPD-Große Anfrage: Unbepflanzte Baumscheiben im Stadtbezirk Hardtberg</title>
-<updated>2026-11-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029470"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029469#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
@@ -767,45 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:auerberg#262107"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030303"/>
 <summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grüne-Fraktion stellt eine Große Anfrage zum Landschaftsschutzgebiet Lausacker. Sie fragt, warum verwahrloste Gärten und Hütten dort geduldet werden und ob das Ordnungsamt gegen Vermüllung und Verstöße kontrolliert. Zudem möchte sie wissen, ob ein Schutzkonzept geplant ist und externe Pflege möglich wäre.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030302#vorlage</id>
-<title>Neue Vorlage 262106: Große Anfrage Grüne-Fraktion - Vierte Reinigungsstufe an den Bonner Kläranlagen</title>
-<updated>2026-11-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#262106"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030302"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030207#vorlage</id>
-<title>Neue Vorlage 261324-01 ST: Stellungnahme zum Dringlichkeitsantrag der Gruppe BSW/SBI – Vorläufige Übersicht kühler Orte und Stand des Hitzeaktionsplans</title>
-<updated>2026-11-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261324-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030207"/>
-<summary>Stellungnahme der Verwaltung · federführend: 53 Gesundheitsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Dringlichkeitsantrag der Gruppe BSW/SBI Stellung. Sie verweist für die Ratssitzung am 09.07.2026 auf eine andere Stellungnahme, weil der Antrag denselben Inhalt hat.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029906#vorlage</id>
-<title>Neue Vorlage 261876-02 ST: Stellungnahme: Geschützt Silvester feiern/Schutz in der Silvesternacht</title>
-<updated>2026-11-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261876-02%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029906"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung erklärt, dass ein Böllerverbot in Bonn rechtlich grundsätzlich möglich wäre, aber Feuerwehr, Polizei und Ordnungsbehörde es derzeit nicht befürworten. Sie sehen Probleme bei der Kontrolle und befürchten, dass Feuerwerk dann in Nachbargebiete verlagert wird. Eine dauerhafte Lösung sei nur durch eine bundesweite Regelung möglich.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029906#beratung-2026-11-05-Hauptausschuss</id>
-<title>Hauptausschuss: „zur Kenntnis genommen“ – 261876-02 ST Stellungnahme: Geschützt Silvester feiern/Schutz in der Silvesternacht</title>
-<updated>2026-11-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261876-02%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029906"/>
-<summary>Kenntnisnahme am 2026-11-05; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030300#vorlage</id>
-<title>Neue Vorlage 262077-01 ST: SPD-Bezirksfraktion-Antrag: Installation eines Trinkbrunnens in Kessenich</title>
-<updated>2026-11-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kessenich#262077-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030300"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag der SPD-Bezirksfraktion Stellung: Bei Annahme prüft sie einen Trinkbrunnen in Kessenich am vorgeschlagenen Standort. Die Maßnahme wird zeitlich geprüft, hat finanzielle Auswirkungen und steht unter dem Vorbehalt der Prüfung im Rahmen der Aufgabenkritik und des Haushaltsplanentwurfs 2027/2028.</summary>
 </entry>
 </feed>

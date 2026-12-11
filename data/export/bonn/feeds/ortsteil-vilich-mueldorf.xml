@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-vilich-mueldorf</id>
 <title>Ratsatlas Bonn – Vilich- Müldorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Vilich- Müldorf</subtitle>
-<updated>2026-12-08T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-vilich-mueldorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich-mueldorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030838#vorlage</id>
+<title>Neue Vorlage 262314: Bonner Klimaviertel: Sachstand, Evaluation und befristete Verlängerung</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich-mueldorf#262314"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030838"/>
+<summary>Mitteilungsvorlage · federführend: 01-5 Abteilung Bürgerbeteiligung · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030928#vorlage</id>
 <title>Neue Vorlage 262348: Bürgerantrag: Einrichtung einer Fahrradstraße auf der Beueler Straße in Vilich-Müldorf und der Schultheißstraße in Vilich</title>
@@ -22,7 +30,7 @@
 <updated>2026-12-08T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich-mueldorf#221646-10%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030926"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grüne-Fraktion beantragt, dass am Knotenpunkt B56/Reinold-Hagen-Straße/Bundesgrenzschutzstraße bei Verzicht auf Tunnelvarianten eine signalisierte Querung der B56 für Fuß- und Radverkehr dauerhaft in die Planung aufgenommen wird. Zudem sollen keine baulichen Festlegungen spätere Unterführungen ausschließen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030879#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich-mueldorf#240777-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2017765"/>
 <summary>Mitteilungsvorlage · federführend: Dezernat OB · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt die Antworten städtischer Beteiligungsgesellschaften auf Fragen des Rates wieder. Die SWB hat 18 Betriebswohnungen, plant Neubau in Beuel und am Miesengelände sowie Kooperationen. BonnOrange hat keine Betriebswohnungen und plant keine. Die VEBOWAG will bauen, sucht aber bezahlbare Grundstücke, etwa in Vilich-Müldorf oder Buschdorf.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2017771#vorlage</id>
-<title>Neue Vorlage 241073: Bebauungsplanverfahren Nr. 8124-24 - Wohnpark II in Vilich-Müldorf, Sachstand und weiteres Vorgehen</title>
-<updated>2024-08-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:vilich-mueldorf#241073"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2017771"/>
-<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: in Beratung</summary>
 </entry>
 </feed>

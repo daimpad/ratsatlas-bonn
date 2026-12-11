@@ -10,7 +10,7 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 241344-04	datum_vorlage	2026-11-20	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241344-04	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 262206	datum_vorlage	2026-11-18	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-262206	beratung: Bezirksvertretung Hardtberg (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
+262206	beratung: Bezirksvertretung Hardtberg (Entscheidung)	2026-12-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 262114	datum_vorlage	2026-11-10	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 262114	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 262114	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung

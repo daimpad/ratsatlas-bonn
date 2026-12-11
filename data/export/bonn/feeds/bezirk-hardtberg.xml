@@ -3,18 +3,34 @@
 <id>tag:allris-bonn,2026:feed/bezirk-hardtberg</id>
 <title>Ratsatlas Bonn – Stadtbezirk Hardtberg, ohne genaueren Ort</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Stadtbezirk Hardtberg, ohne genaueren Ort</subtitle>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-08T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/bezirk-hardtberg.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030037#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen - mit Protokollnotiz“ – 222181-03 CDU/SPD-Große Anfrage: Beschlusskontrolle: CDU-Antrag: Fahrradabstellmöglichkeiten auf waldnahen Parkplätzen</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#222181-03"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030037"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029470#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen - mit Protokollnotiz“ – 261757 CDU/SPD-Große Anfrage: Unbepflanzte Baumscheiben im Stadtbezirk Hardtberg</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029470"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030853#vorlage</id>
 <title>Neue Vorlage 262321: Gewährung von Zuschüssen an Schulen und Vereine im Rahmen der Städtepartnerschaft zwischen Villemomble und dem Stadtbezirk Hardtberg im Jahr 2026</title>
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262321"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030853"/>
-<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert die Bezirksvertretung Hardtberg über Zuschüsse für die Städtepartnerschaft mit Villemomble. Im Jahr 2026 erhielt das Helmholtz-Gymnasium für zwei Begegnungen in Villemomble und Bonn insgesamt 1.570,20 Euro. Die Bezirksvertretung soll dies zur Kenntnis nehmen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030783#vorlage</id>
@@ -22,7 +38,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261759-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030783"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass sie die Boule-Anlagen im Stadtbezirk Hardtberg, einschließlich der Fläche im Kreuzbergpark Lengsdorf, auf ihren Zustand prüft, um die 5.000 Euro aus dem Feuerwehrtopf des Stadtbezirks Hardtberg zu verwenden. Anschließend werden die städtischen Bouleflächen innerhalb dieses Budgets saniert.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030571#vorlage</id>
@@ -30,7 +46,7 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#230255-06%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030571"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zum Schwammstadtkonzept im Stadtbezirk Hardtberg. Für die Pflanzperiode 2026/2027 sind 28 neue Bäume geplant, und für den Spielplatz Morseweg wurden Mittel für 2027/28 angemeldet. Eine vollständige Übersicht möglicher Maßnahmen im Bezirk ist aus personellen Gründen nicht möglich.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zum Schwammstadtkonzept im Stadtbezirk Hardtberg. Für die Pflanzperiode 2026/2027 sind 28 neue Bäume geplant, und für den Spielplatz Morseweg wurden Mittel für 2027/28 angemeldet. Eine vollständige Übersicht möglicher Maßnahmen im Bezirk ist aus personellen Gründen nicht möglich.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030675#vorlage</id>
@@ -38,7 +54,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262215-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030675"/>
-<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030416#vorlage</id>
@@ -46,7 +62,7 @@
 <updated>2026-11-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030416"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der CDU/SPD-Fraktion: Im Stadtbezirk Hardtberg sind derzeit 41 Baumstandorte unbepflanzt, davon verbleiben 22 regulär zu ersetzende Bäume. Bis Ende März 2027 ist die Pflanzung von 28 Bäumen vorgesehen.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der CDU/SPD-Fraktion: Im Stadtbezirk Hardtberg sind derzeit 41 Baumstandorte unbepflanzt, davon verbleiben 22 regulär zu ersetzende Bäume. Bis Ende März 2027 ist die Pflanzung von 28 Bäumen vorgesehen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030563#vorlage</id>
@@ -54,7 +70,7 @@
 <updated>2026-11-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262217"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030563"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt in einer Großen Anfrage Fragen zum Stand der Wartehäuschen an Haltestellen im Hardtberg. Sie möchte wissen, welche bereits stehen, welche geplant sind und welche nicht aufgestellt werden können und warum. Genannt wird die Haltestelle Lengsdorf Vereinshaus stadteinwärts.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt in einer Großen Anfrage Fragen zum Stand der Wartehäuschen an Haltestellen im Hardtberg. Sie möchte wissen, welche bereits stehen, welche geplant sind und welche nicht aufgestellt werden können und warum. Genannt wird die Haltestelle Lengsdorf Vereinshaus stadteinwärts.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030560#vorlage</id>
@@ -62,15 +78,15 @@
 <updated>2026-11-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262215"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030560"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion fragt die Verwaltung, ob ihr bekannt ist, dass die Evangelische Kirchengemeinde im Bonner Westen die KiTa JoKi im August 2028 schließt. Sie will wissen, was das für die betreuten Kinder und die KiTa-Plätze im Stadtbezirk Hardtberg bedeutet, besonders bei den Neubauten Ossietzkystraße und KiTa am TÜV, und ob die Stadt die Trägerschaft übernimmt.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion fragt die Verwaltung, ob ihr bekannt ist, dass die Evangelische Kirchengemeinde im Bonner Westen die KiTa JoKi im August 2028 schließt. Sie will wissen, was das für die betreuten Kinder und die KiTa-Plätze im Stadtbezirk Hardtberg bedeutet, besonders bei den Neubauten Ossietzkystraße und KiTa am TÜV, und ob die Stadt die Trägerschaft übernimmt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030011#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 230255-05 Grüne Große Anfrage: Umsetzung des Schwammstadtkonzepts im Stadtbezirk Hardtberg</title>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen“ – 230255-05 Grüne Große Anfrage: Umsetzung des Schwammstadtkonzepts im Stadtbezirk Hardtberg</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#230255-05"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030011"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029840#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
@@ -90,19 +106,11 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029472#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 261759 CDU/SPD-Große Anfrage: Sanierung Boule-Anlagen Stadtbezirk Hardtberg</title>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen“ – 261759 CDU/SPD-Große Anfrage: Sanierung Boule-Anlagen Stadtbezirk Hardtberg</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261759"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029472"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029470#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 261757 CDU/SPD-Große Anfrage: Unbepflanzte Baumscheiben im Stadtbezirk Hardtberg</title>
-<updated>2026-11-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029470"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029201#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
@@ -118,7 +126,7 @@
 <updated>2026-11-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261915"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029924"/>
-<summary>Beschlussvorlage · federführend: 33 Bürgerdienste · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, dass im Stadtbezirk Hardtberg im Jahr 2027 die aufgeführten Märkte, Volksfeste und volksfestähnlichen Veranstaltungen stattfinden können.</summary>
+<summary>Beschlussvorlage · federführend: 33 Bürgerdienste · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, dass im Stadtbezirk Hardtberg im Jahr 2027 die aufgeführten Märkte, Volksfeste und volksfestähnlichen Veranstaltungen stattfinden können.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029357#vorlage</id>
@@ -142,7 +150,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#222181-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030037"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion fragt mit einer Großen Anfrage nach dem Stand des Prüfauftrags vom 24. Januar 2023 zu Fahrradabstellmöglichkeiten auf Parkplätzen am Hardtbergwald und Kottenforst im Stadtbezirk Hardtberg. Sie möchte wissen, wie weit die Prüfung ist, wann Ergebnisse vorliegen und ob Teilergebnisse existieren.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion fragt mit einer Großen Anfrage nach dem Stand des Prüfauftrags vom 24. Januar 2023 zu Fahrradabstellmöglichkeiten auf Parkplätzen am Hardtbergwald und Kottenforst im Stadtbezirk Hardtberg. Sie möchte wissen, wie weit die Prüfung ist, wann Ergebnisse vorliegen und ob Teilergebnisse existieren.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030018#vorlage</id>
@@ -158,7 +166,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#230255-05"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030011"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen fragen die Verwaltung nach dem Stand der Umsetzung des Schwammstadtkonzepts im Stadtbezirk Hardtberg. Sie wollen wissen, wo Baumbeete vergrößert, Regenwasser in Grünflächen geleitet, Flächen entsiegelt und Bäume neu gepflanzt werden sollen. Außerdem fragen sie nach dem Zeitraum für den zweiten Bauabschnitt am Spielplatz Morseweg.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen fragen die Verwaltung nach dem Stand der Umsetzung des Schwammstadtkonzepts im Stadtbezirk Hardtberg. Sie wollen wissen, wo Baumbeete vergrößert, Regenwasser in Grünflächen geleitet, Flächen entsiegelt und Bäume neu gepflanzt werden sollen. Außerdem fragen sie nach dem Zeitraum für den zweiten Bauabschnitt am Spielplatz Morseweg.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029520#vorlage</id>
@@ -170,7 +178,7 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029520#beratung-2026-09-22-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 261281-11 AA BBB-Änderungsantrag zur Vorlage 261281 Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft</title>
+<title>Bezirksvertretung Hardtberg: „vertagt“ – 261281-11 AA BBB-Änderungsantrag zur Vorlage 261281 Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft</title>
 <updated>2026-09-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261281-11%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029520"/>
@@ -186,7 +194,7 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029518#beratung-2026-09-22-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 261281-10 AA BBB-Änderungsantrag zur Vorlage 261281-01 AA Bonner Bäderlandschaft</title>
+<title>Bezirksvertretung Hardtberg: „vertagt“ – 261281-10 AA BBB-Änderungsantrag zur Vorlage 261281-01 AA Bonner Bäderlandschaft</title>
 <updated>2026-09-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261281-10%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029518"/>
@@ -194,7 +202,7 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029365#beratung-2026-09-22-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 261281-09 AA Grüne-Änderungsantrag: Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft Antrag zur Vorlage 261281</title>
+<title>Bezirksvertretung Hardtberg: „vertagt“ – 261281-09 AA Grüne-Änderungsantrag: Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft Antrag zur Vorlage 261281</title>
 <updated>2026-09-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261281-09%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029365"/>
@@ -214,7 +222,7 @@
 <updated>2026-09-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261759"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029472"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029470#vorlage</id>
@@ -222,7 +230,7 @@
 <updated>2026-09-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#261757"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029470"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt eine Große Anfrage zu unbepflanzten Baumscheiben im Stadtbezirk Hardtberg. Sie fragt, an welchen Standorten es solche Baumscheiben gibt, wo eine Wiederbepflanzung bis wann geplant ist und wo stattdessen welche Alternativbepflanzung vorgesehen ist. Als Beispiel wird die Rochusstraße genannt.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt eine Große Anfrage zu unbepflanzten Baumscheiben im Stadtbezirk Hardtberg. Sie fragt, an welchen Standorten es solche Baumscheiben gibt, wo eine Wiederbepflanzung bis wann geplant ist und wo stattdessen welche Alternativbepflanzung vorgesehen ist. Als Beispiel wird die Rochusstraße genannt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029365#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#254044"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024859"/>
 <summary>Beschlussvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, den „Feuerwehrtopf“ im Stadtbezirk Hardtberg in „Stadtbezirksbudget Hardtberg“ umzubenennen. Die Mittel sollen künftig für „stadtbezirklich relevante Maßnahmen“ verwendet werden. Die Änderung gilt ab sofort für alle Haushaltsjahre.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2024988#vorlage</id>
-<title>Neue Vorlage 254092: Übersicht über die Baumaßnahmen im öffentlichen Verkehrsbereich im Jahr 2026 - Stadtbezirk Hardtberg</title>
-<updated>2025-12-26T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#254092"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024988"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

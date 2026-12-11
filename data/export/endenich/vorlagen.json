@@ -186,6 +186,11 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Stadtverwaltung informiert über Gespräche mit der Universität Bonn zu Ersatzparkplätzen für Anwohnende des Steinwegs. Auf den Parkplätzen An der Immenburg können Externe außerhalb der Universitätszeiten für 2 Euro pro Tag parken, dauerhafte Stellplätze sind jedoch nicht möglich.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-10"
    }
   },
   {
@@ -391,6 +396,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Verwaltung beantwortet in einer Stellungnahme eine Anfrage der Volt-Fraktion zur Feinstaubbelastung in Endenich, Weststadt, Nordstadt und an der A 565. Sie teilt mit, dass amtliche Daten vorliegen und keine relevanten Lücken bestehen. Für die ab 2030 geltenden EU-Grenzwerte sieht sie kein strukturelles Risiko.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-10"
    }
   },
   {
@@ -554,6 +564,11 @@
      "rat"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Volt-/Grüne-Fraktion beantragt, den Verkauf von Ökopunkten für den 6-streifigen Ausbau der BAB 565 zwischen der Anschlussstelle Bonn-Endenich und dem Autobahnkreuz Bonn-Nord so zu ergänzen, dass er keine Zustimmung zum Ausbau darstellt, bei Nichtumsetzung nicht rückabgewickelt wird und die Bedingungen vom 8. Mai 2025 weiter gelten.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-10"
    }
   },
   {
@@ -732,15 +747,15 @@
      "position": 0,
      "role": "Entscheidung",
      "authoritative": 1,
-     "meeting_id": null,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/2005628",
      "gremium": "Bezirksvertretung Hardtberg",
-     "meeting": null,
-     "start_date": null,
-     "cancelled": null,
-     "number": null,
-     "result": null,
-     "public": null,
-     "status": "offen"
+     "meeting": "Sitzung der Bezirksvertretung Hardtberg",
+     "start_date": "2026-12-08T17:00:00.000Z",
+     "cancelled": 0,
+     "number": "6.10",
+     "result": "geändert beschlossen",
+     "public": 1,
+     "status": "beraten"
     }
    ],
    "superordinated": [],
@@ -791,7 +806,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030536",
-   "stand": "offen",
+   "stand": "entschieden",
    "themes": [],
    "parties": [
     "Grüne"
@@ -823,9 +838,19 @@
      "role": "Entscheidung",
      "status": "belegt",
      "source": "oparl-bonn",
-     "date_status": "unklar",
-     "stand": "offen",
-     "note": "ohne_sitzung"
+     "date": "2026-12-08",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "6.10",
+     "result": "geändert beschlossen",
+     "stand": "beraten",
+     "result_source": "oparl-lite"
+    },
+    {
+     "typ": "vollzug",
+     "label": "Umsetzung durch die Verwaltung",
+     "status": "unklar",
+     "note": "vollzug"
     }
    ],
    "soll": {

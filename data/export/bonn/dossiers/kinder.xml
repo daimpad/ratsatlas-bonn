@@ -3,11 +3,35 @@
 <id>tag:allris-bonn,2026:feed/thema/kinder</id>
 <title>Ratsatlas Bonn – Kinder, Jugend und Familie</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Kinder, Jugend und Familie (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/kinder.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/kinder-jugend-und-familie/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030831#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262226-01 ST Stellungnahme der Verwaltung zur Große Anfrage der Grünen Ratsfraktion zur Beteiligung der Stadt Bonn am Landesförderprogramm 1000 coole Schulen und 1000 coole Kitas</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262226-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030831"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030815#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „abgelehnt“ – 262018-01 AA Volt-Änderungsantrag zu Neubau von zwei 4-gruppigen Kindertagesstätten in der Neckarstraße und Margaretenstraße und einer Mensa für die Servatiusschule Antrag zur Vorlage 262018</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262018-01%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030815"/>
+<summary>Empfehlung am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030593#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262226 Große Anfrage der Grünen Ratsfraktion zur Beteiligung der Stadt Bonn am Landesförderprogramm 1000 coole Schulen und 1000 coole Kitas</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262226"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030593"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030856#vorlage</id>
 <title>Neue Vorlage 262228-01 ST: AfD-Anfrage: Den linken Sumpf trockenlegen. Hier: „Ausbilden statt Abschieben e. V.“</title>
@@ -22,7 +46,7 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262226-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030831"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung der Stadt Bonn nimmt Stellung zur Anfrage der Grünen Ratsfraktion zum Landesförderprogramm „1000 coole Schulen und 1000 coole Kitas“. Sie bereitet Anträge für geplante Baumaßnahmen an Schulgebäuden und Kitas vor, um das Mindestvolumen von 50.000 Euro zu erreichen, und prüft einen Sammelantrag für mehrere Einrichtungen. Konkrete Förderbeträge sind derzeit nicht abschätzbar.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030815#beratung-2026-12-02-Bezirksvertretung%20Bad%20Godesberg</id>
@@ -46,7 +70,7 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262018-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030815"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, dass die Verwaltung in die Planung für die beiden Kitas in der Neckarstraße und Margaretenstraße aufnimmt, dass die Gebäude später ohne großen Umbau anders genutzt werden können. So könnten sie bei weniger Bedarf zum Beispiel als Ganztagsschule oder Familienzentrum dienen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030758#vorlage</id>
@@ -54,7 +78,7 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#220386-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030758"/>
-<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet Fragen der Bezirksvertretung Hardtberg und teilt mit, dass der Ersatzbau für die Kita Ossietzkystraße wegen sinkender Kinderzahlen nicht mehr gebaut wird. Stattdessen startet die Kita Edith-Stein-Anlage ab Januar 2027. Auch der Neubau der Kita am TÜV Medinghoven entfällt, wenn ein Umbau möglich ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030749#vorlage</id>
@@ -70,7 +94,7 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261758-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030360"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zu einer Anfrage zum Spielplatz Europaring Stellung. Das große Klettergerät wurde wegen Sicherheitsmängeln abgebaut, da eine Reparatur nicht mehr wirtschaftlich war. Neue Spielgeräte und Bänke werden erst nach Freigabe des Doppelhaushalts 2027/28 beschafft, weil derzeit wegen Haushaltssperre kein Ersatz möglich ist.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zu einer Anfrage zum Spielplatz Europaring Stellung. Das große Klettergerät wurde wegen Sicherheitsmängeln abgebaut, da eine Reparatur nicht mehr wirtschaftlich war. Neue Spielgeräte und Bänke werden erst nach Freigabe des Doppelhaushalts 2027/28 beschafft, weil derzeit wegen Haushaltssperre kein Ersatz möglich ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030688#vorlage</id>
@@ -78,7 +102,7 @@
 <updated>2026-11-28T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262264"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030688"/>
-<summary>Mitteilungsvorlage · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit: Am 2. November 2026 wählten Elternvertreter von 54 der 227 Bonner Kindergärten im Ratssaal einen neuen Jugendamtselternbeirat. Dieser besteht aus neun Mitgliedern und zwei Ersatzmitgliedern für das Kindergartenjahr 2026/2027.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030675#vorlage</id>
@@ -86,7 +110,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262215-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030675"/>
-<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030466#vorlage</id>
@@ -94,7 +118,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261959-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030466"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass der Spielplatz Auf dem Kirchbüchel derzeit sicher ist. Sie plant, den Belag zu erneuern und das fehlende Netz an der Tischtennisplatte im Doppelhaushalt 2027/2028 zu ersetzen, kann dies aber noch nicht verbindlich garantieren.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass der Spielplatz Auf dem Kirchbüchel derzeit sicher ist. Sie plant, den Belag zu erneuern und das fehlende Netz an der Tischtennisplatte im Doppelhaushalt 2027/2028 zu ersetzen, kann dies aber noch nicht verbindlich garantieren.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030683#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
@@ -174,7 +198,7 @@
 <updated>2026-11-23T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261514-04%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030647"/>
-<summary>Änderungsantrag · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: entschieden</summary>
+<summary>Änderungsantrag · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Ein Änderungsantrag schlägt vor, das Förderwesen des Jugendamtes auf das städtische digitale Fördermittelportal umzustellen. Außerdem sollen die Richtlinien zur Jugendarbeitsförderung geändert werden: Zuschüsse für Beschaffungen sollen nur juristische Personen und Jugendverbände erhalten, und die Fördersätze für Freizeiten und andere Maßnahmen sollen um rund 10 Prozent erhöht werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030634#vorlage</id>
@@ -182,7 +206,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:heiderhof#262169-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030634"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet Fragen zur Übermittagsbetreuung an der KGS Josefschule. Weil für das Schuljahr 2026/2027 nur zwei Eltern Bedarf angemeldet haben, soll das Angebot schrittweise auslaufen. Die Verwaltung informiert außerdem über die Betreuung an weiteren Schulen und die bisherigen Zuschüsse.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030593#vorlage</id>
@@ -190,15 +214,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262226"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030593"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen Ratsfraktion stellt eine Große Anfrage an die Verwaltung. Sie fragt, mit welchen Kita- und Schulprojekten die Stadt Bonn am Landesprogramm „1000 coole Schulhöfe, 1000 coole Kitas“ teilnehmen will und in welcher Höhe Fördermittel sowie städtische Eigenanteile erwartet werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030591#vorlage</id>
-<title>Neue Vorlage 262224: Große Anfrage der Grünen Ratsfraktion zu Unfallzahlen von Kindern und Jugendlichen in Bonn</title>
-<updated>2026-11-19T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262224"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030591"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen Ratsfraktion stellt eine Große Anfrage zu Verkehrsunfällen mit Kindern und Jugendlichen in Bonn. Sie möchte wissen, wie viele Unfälle es in den vergangenen fünf Jahren gab, aufgeschlüsselt nach Alter, Verletzung und Ursache, sowie Entwicklungen in den Stadtbezirken und Unfallhäufungen. Außerdem fragt sie nach Unfällen auf dem Schulweg, in Tempo-30-Zonen und Schulstraßen sowie nach geplanten Maßnahmen.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen Ratsfraktion stellt eine Große Anfrage an die Verwaltung. Sie fragt, mit welchen Kita- und Schulprojekten die Stadt Bonn am Landesprogramm „1000 coole Schulhöfe, 1000 coole Kitas“ teilnehmen will und in welcher Höhe Fördermittel sowie städtische Eigenanteile erwartet werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030125#beratung-2026-11-19-Betriebsausschuss%20SGB</id>
@@ -230,7 +246,7 @@
 <updated>2026-11-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262215"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030560"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion fragt die Verwaltung, ob ihr bekannt ist, dass die Evangelische Kirchengemeinde im Bonner Westen die KiTa JoKi im August 2028 schließt. Sie will wissen, was das für die betreuten Kinder und die KiTa-Plätze im Stadtbezirk Hardtberg bedeutet, besonders bei den Neubauten Ossietzkystraße und KiTa am TÜV, und ob die Stadt die Trägerschaft übernimmt.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion fragt die Verwaltung, ob ihr bekannt ist, dass die Evangelische Kirchengemeinde im Bonner Westen die KiTa JoKi im August 2028 schließt. Sie will wissen, was das für die betreuten Kinder und die KiTa-Plätze im Stadtbezirk Hardtberg bedeutet, besonders bei den Neubauten Ossietzkystraße und KiTa am TÜV, und ob die Stadt die Trägerschaft übernimmt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030511#vorlage</id>
@@ -314,15 +330,15 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030012#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 261959 Grüne Große Anfrage: Spielplatz "Auf dem Kirchbüchel"</title>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen“ – 261959 Grüne Große Anfrage: Spielplatz "Auf dem Kirchbüchel"</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261959"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030012"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029228#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt - mit Maßgabe“ – 220386-01 Aufhebung des Grundsatzbeschlusses: Schaffung eines Ersatzbaus für die dreigruppige städtische Einrichtung Ossietzkystraße</title>
+<title>Bezirksvertretung Hardtberg: „ungeändert beschlossen“ – 220386-01 Aufhebung des Grundsatzbeschlusses: Schaffung eines Ersatzbaus für die dreigruppige städtische Einrichtung Ossietzkystraße</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#220386-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029228"/>
@@ -390,7 +406,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261959"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030012"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029951#vorlage</id>
@@ -606,7 +622,7 @@
 <updated>2026-09-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261758"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029471"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt eine Große Anfrage zum Spielplatz Europaring. Sie fragt die Verwaltung, warum dort früher das große Spielgerät und Sitzbänke entfernt wurden. Außerdem möchte sie wissen, wann neuer Spielgeräteaufbau und neue Sitzbänke erfolgen.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt eine Große Anfrage zum Spielplatz Europaring. Sie fragt die Verwaltung, warum dort früher das große Spielgerät und Sitzbänke entfernt wurden. Außerdem möchte sie wissen, wann neuer Spielgeräteaufbau und neue Sitzbänke erfolgen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028894#vorlage</id>
@@ -791,21 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261445-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028876"/>
 <summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung erklärt, dass der Spielplatz an der Karl-Legien-Straße in Graurheindorf ausreichend ausgestattet ist und weitere Geräte aus Platzgründen nicht möglich sind. Zusätzliche Angebote werden bei künftigen Erneuerungen geprüft. Die Bezirksvertretung soll die Stellungnahme zur Kenntnis nehmen und den Bürgerantrag für erledigt erklären.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028830#vorlage</id>
-<title>Neue Vorlage 261494: Sonderbericht zur Kinder- und Jugendgesundheit</title>
-<updated>2026-08-31T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261494"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028830"/>
-<summary>Mitteilungsvorlage · federführend: 53 Gesundheitsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über einen Bericht zur Kinder- und Jugendgesundheit in Bonn. Er wertet Schuleingangsuntersuchungen aus und vergleicht Kinder mit deutscher und anderer Erstsprache. Dargestellt werden unter anderem Impfquoten, Sprachkenntnisse und Entwicklung sowie Empfehlungen für die Stadt.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028997#vorlage</id>
-<title>Neue Vorlage 253787-01: Monitoringbericht zur Datenbasis zur Betreuungsreduktion und -ausfall in städtischen Kindertageseinrichtungen für das Kita-Jahr 2025/2026</title>
-<updated>2026-08-25T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#253787-01"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028997"/>
-<summary>Mitteilungsvorlage · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

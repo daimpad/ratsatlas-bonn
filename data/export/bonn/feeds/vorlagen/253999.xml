@@ -5,14 +5,14 @@
 <subtitle>Verlauf der Vorlage 253999: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
 <updated>2026-05-07T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/253999.xml"/>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253999"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#253999"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024725#beratung-2026-05-07-Rat</id>
 <title>Rat: „erledigt durch Stellungnahme der Verwaltung“ – 253999 Grüne-Antrag: Pilotprojekt Revitalisierung und Umnutzung</title>
 <updated>2026-05-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253999"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#253999"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024725"/>
 <summary>Entscheidung am 2026-05-07; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
@@ -20,7 +20,7 @@
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024725#beratung-2026-03-24-Ausschuss%20f%C3%BCr%20Planen%2C%20Bauen%20und%20Denkmalschutz</id>
 <title>Ausschuss für Planen, Bauen und Denkmalschutz: „erledigt durch Stellungnahme der Verwaltung“ – 253999 Grüne-Antrag: Pilotprojekt Revitalisierung und Umnutzung</title>
 <updated>2026-03-24T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253999"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#253999"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024725"/>
 <summary>Empfehlung am 2026-03-24; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
@@ -28,7 +28,7 @@
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024725#folge-253999-01%20ST</id>
 <title>Stellungnahme der Verwaltung 253999-01 ST: Stellungnahme der Verwaltung zum Antrag: Pilotprojekt Revitalisierung und Umnutzung</title>
 <updated>2025-12-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253999"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#253999"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024725"/>
 <summary>Folgevorlage zu 253999</summary>
 </entry>
@@ -36,8 +36,8 @@
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2024725#vorlage</id>
 <title>Neue Vorlage 253999: Grüne-Antrag: Pilotprojekt Revitalisierung und Umnutzung</title>
 <updated>2025-11-20T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253999"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#253999"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024725"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grüne-Fraktion beantragt, dass die Verwaltung leerstehende städtische Gebäude wie die Engeltalstraße, das Klösterchen Kessenich und die Hicog-Siedlungen in Pennenfeld und Tannenbusch auf Eignung für Wohnraum prüft. Die Stadtentwicklungsgesellschaft soll federführend Wohnungen entwickeln und das Ergebnis mit Zeitplan bis Ende des ersten Quartals 2026 vorlegen.</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
 </entry>
 </feed>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:allris-bonn,2026:feed/vorlage/253888</id>
+<title>Vorlage 253888: Bürgerantrag: Informationskampagne zur Förderung der deutschen Sprache für ein nachbarschaftliches Miteinander</title>
+<subtitle>Verlauf der Vorlage 253888: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2026-02-20T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/253888.xml"/>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253888"/>
+<author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2024517#folge-253888-01%20ST</id>
+<title>Stellungnahme der Verwaltung 253888-01 ST: Bürgerantrag: Informationskampagne zur Förderung der deutschen Sprache für ein nachbarschaftliches Miteinander</title>
+<updated>2026-02-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253888"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024517"/>
+<summary>Folgevorlage zu 253888</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2024517#vorlage</id>
+<title>Neue Vorlage 253888: Bürgerantrag: Informationskampagne zur Förderung der deutschen Sprache für ein nachbarschaftliches Miteinander</title>
+<updated>2025-11-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2025#253888"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024517"/>
+<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: offen</summary>
+</entry>
+</feed>

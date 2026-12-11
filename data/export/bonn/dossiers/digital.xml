@@ -3,18 +3,50 @@
 <id>tag:allris-bonn,2026:feed/thema/digital</id>
 <title>Ratsatlas Bonn – Digitale Verwaltung</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Digitale Verwaltung (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/digital.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/digitale-verwaltung/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030769#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262116-01 ST Kosten und Aufwand des IT Supports an Bonner Schulen</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030769"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030762#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262202-01 ST Vertragslaufzeit von Microsoft 365 an Bonner Schulen ab 01.07.2027 und Folgen des Ausfalls vom 12./13.11.2026</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262202-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030762"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030529#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262202 Volt-Anfrage: Vertragslaufzeit von Microsoft 365 an Bonner Schulen ab 01.07.2027 und Folgen des Ausfalls vom 12./13.11.2026</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262202"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030529"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030323#beratung-2026-12-09-Schulausschuss</id>
+<title>Schulausschuss: „zur Kenntnis genommen“ – 262116 Große Anfrage von CDU und FDP: Kosten und Aufwand des IT Supports an Bonner Schulen</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030323"/>
+<summary>Kenntnisnahme am 2026-12-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030762#vorlage</id>
 <title>Neue Vorlage 262202-01 ST: Vertragslaufzeit von Microsoft 365 an Bonner Schulen ab 01.07.2027 und Folgen des Ausfalls vom 12./13.11.2026</title>
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262202-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030762"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet Fragen zum Microsoft-365-Vertrag an Bonner Schulen: Ab 01.07.2027 ist ein Dreijahresvertrag geplant, sofern jährliche Kündigung möglich bleibt. Ein Pilotprojekt mit Nextcloud startet frühestens Anfang 2027 an einer Grundschule und einem Gymnasium. Zum Ausfall am 12./13.11.2026 liegen keine genauen Zahlen vor.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030114#beratung-2026-12-03-Hauptausschuss</id>
@@ -30,7 +62,7 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030769"/>
-<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 40 Schulamt · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030748#vorlage</id>
@@ -38,7 +70,7 @@
 <updated>2026-11-27T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262295"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030748"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grüne-Fraktion beantragt, dass die Verwaltung prüft, bei welchen Vorgängen im Mängelmelder ein zusätzlicher Status „Erledigt“ gemeldet und per E-Mail mitgeteilt werden kann. Wo das möglich ist, soll das eingeführt werden. Wo nicht, soll dem Ausschuss berichtet werden, warum.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030519#vorlage</id>
@@ -70,7 +102,7 @@
 <updated>2026-11-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262202"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030529"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion fragt die Verwaltung nach dem Microsoft-365-Vertrag an Bonner Schulen ab 01.07.2027: Ein- oder Dreijahresvertrag, wer entscheidet, welche Mehrkosten? Sie will auch wissen, wann das openDesk-Pilotprojekt startet und welchen Umfang der Ausfall am 12. und 13.11.2026 an städtischen Schulen hatte.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion fragt die Verwaltung nach dem Microsoft-365-Vertrag an Bonner Schulen ab 01.07.2027: Ein- oder Dreijahresvertrag, wer entscheidet, welche Mehrkosten? Sie will auch wissen, wann das openDesk-Pilotprojekt startet und welchen Umfang der Ausfall am 12. und 13.11.2026 an städtischen Schulen hatte.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029331#beratung-2026-11-16-Rat</id>
@@ -110,7 +142,7 @@
 <updated>2026-11-06T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262116"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030323"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU- und FDP-Fraktion richten eine große Anfrage an die Verwaltung zum IT-Support an Bonner Schulen. Sie fragen nach Sicherstellung, Kosten, zeitlichem Aufwand, Vertragslaufzeit und Zufriedenheit der Schulen.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU- und FDP-Fraktion richten eine große Anfrage an die Verwaltung zum IT-Support an Bonner Schulen. Sie fragen nach Sicherstellung, Kosten, zeitlichem Aufwand, Vertragslaufzeit und Zufriedenheit der Schulen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029963#beratung-2026-11-04-Schulausschuss</id>
@@ -775,37 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260988"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027608"/>
 <summary>Empfehlung am 2026-07-07; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027600#beratung-2026-07-07-Ausschuss%20f%C3%BCr%20Digitalisierung%2C%20Dienstleistung%20und%20Verwaltungsmodernisierung</id>
-<title>Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung: „abgelehnt“ – 260984 Prüfauftrag zur Einführung einer „Digitalen Bürgerwabe“ für den Bonner Bürgerservice</title>
-<updated>2026-07-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260984"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027600"/>
-<summary>Empfehlung am 2026-07-07; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027599#beratung-2026-07-07-Ausschuss%20f%C3%BCr%20Digitalisierung%2C%20Dienstleistung%20und%20Verwaltungsmodernisierung</id>
-<title>Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung: „zur Kenntnis genommen“ – 260983 Transparenz und Kontrolle beim Einsatz algorithmischer Systeme</title>
-<updated>2026-07-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260983"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027599"/>
-<summary>Kenntnisnahme am 2026-07-07; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027471#beratung-2026-07-07-Ausschuss%20f%C3%BCr%20Digitalisierung%2C%20Dienstleistung%20und%20Verwaltungsmodernisierung</id>
-<title>Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung: „zur Kenntnis genommen“ – 260941 Mitteilung zum Sachstand im Projekt „Urban Data Management (UDM) und Ersatz der Geodaten-Infrastruktur“</title>
-<updated>2026-07-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260941"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027471"/>
-<summary>Kenntnisnahme am 2026-07-07; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027362#beratung-2026-07-07-Ausschuss%20f%C3%BCr%20Digitalisierung%2C%20Dienstleistung%20und%20Verwaltungsmodernisierung</id>
-<title>Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung: „abgelehnt“ – 260693-03 AA GRÜNER Änderungsantrag: BBB-Antrag Erhöhung des Einsatzes von Open Source Software und „Software Made in Germany/Europa“ in der Bundesstadt Bonn Antrag zur Vorlage 260693</title>
-<updated>2026-07-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#260693-03%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027362"/>
-<summary>Empfehlung am 2026-07-07; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 </feed>

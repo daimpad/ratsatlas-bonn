@@ -18,7 +18,8 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 241344-04	beratung	Bezirksvertretung Bonn (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030467	ungeprüft
 262206	initiierung	Antrag	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030536	ungeprüft
 262206	veroeffentlichung	Datum der Vorlage	belegt	2026-11-18		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030536	ungeprüft
-262206	entscheidung	Bezirksvertretung Hardtberg (Entscheidung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030536	ungeprüft
+262206	entscheidung	Bezirksvertretung Hardtberg (Entscheidung)	belegt	2026-12-08	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030536	ungeprüft
+262206	vollzug	Umsetzung durch die Verwaltung	unklar				Ob und wann der Beschluss umgesetzt ist, steht in der Beschlusskontrolle; dafür gibt es keine öffentliche Schnittstelle.	ungeprüft
 262114	initiierung	Große Anfrage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
 262114	veroeffentlichung	Datum der Vorlage	belegt	2026-11-10		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
 262114	beratung	Rat (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft

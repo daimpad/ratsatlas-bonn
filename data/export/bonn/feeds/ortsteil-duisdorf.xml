@@ -3,11 +3,35 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-duisdorf</id>
 <title>Ratsatlas Bonn – Duisdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Duisdorf</subtitle>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-duisdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030967#vorlage</id>
+<title>Neue Vorlage 261700-10 AA: Änderungsantrag BSF/SBI: Prüfung der Gebürenkalkulation des Friedhofs- und Bestattungswesen für das Jahr 2027</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261700-10%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030967"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030960#vorlage</id>
+<title>Neue Vorlage 261700-09 AA: Änderungsantrag CDU/SPD/FDP: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027 Antrag zur Vorlage 261700</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261700-09%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030960"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030038#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen - mit Protokollnotiz“ – 261975 CDU/SPD-Große Anfrage: Sachstand Neugestaltung B56/Am Burgweiher</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261975"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030038"/>
+<summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030854#vorlage</id>
 <title>Neue Vorlage 262322: Gewährung von Zuwendungen in besonderen Fällen durch den Bezirksbürgermeister im Jahr 2026</title>
@@ -22,7 +46,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261700-08%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030845"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Änderungsantrag von BSW/SBI zur Gebührenkalkulation für Friedhöfe und Bestattungen 2027 Stellung. Sie beantwortet Fragen zu Transparenz, Personalkosten, Maschinenkosten und öffentlichen Grünflächen auf Bonner Friedhöfen. Außerdem geht es um bezahlbare Bestattungen und neue Bestattungsformen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030820#vorlage</id>
@@ -30,7 +54,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#241829-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030820"/>
-<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Stadtverwaltung informiert über Gespräche mit der Universität Bonn zu Ersatzparkplätzen für Anwohnende des Steinwegs. Auf den Parkplätzen An der Immenburg können Externe außerhalb der Universitätszeiten für 2 Euro pro Tag parken, dauerhafte Stellplätze sind jedoch nicht möglich.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030657#vorlage</id>
@@ -38,7 +62,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261369-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030657"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einem Bürgerantrag für einen Zebrastreifen an der Kreuzung Julius-Leber-Straße/Fontainengraben. Sie schlägt vor, zuerst eine Verkehrszählung durchzuführen und danach gemeinsam mit der Polizei die Sichtbeziehungen zu bewerten. Nur wenn sich die Eignung des Standorts bestätigt, soll der Zebrastreifen in eine Priorisierungsliste aufgenommen werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030758#vorlage</id>
@@ -46,7 +70,7 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#220386-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030758"/>
-<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet Fragen der Bezirksvertretung Hardtberg und teilt mit, dass der Ersatzbau für die Kita Ossietzkystraße wegen sinkender Kinderzahlen nicht mehr gebaut wird. Stattdessen startet die Kita Edith-Stein-Anlage ab Januar 2027. Auch der Neubau der Kita am TÜV Medinghoven entfällt, wenn ein Umbau möglich ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030360#vorlage</id>
@@ -54,7 +78,7 @@
 <updated>2026-11-30T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261758-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030360"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zu einer Anfrage zum Spielplatz Europaring Stellung. Das große Klettergerät wurde wegen Sicherheitsmängeln abgebaut, da eine Reparatur nicht mehr wirtschaftlich war. Neue Spielgeräte und Bänke werden erst nach Freigabe des Doppelhaushalts 2027/28 beschafft, weil derzeit wegen Haushaltssperre kein Ersatz möglich ist.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zu einer Anfrage zum Spielplatz Europaring Stellung. Das große Klettergerät wurde wegen Sicherheitsmängeln abgebaut, da eine Reparatur nicht mehr wirtschaftlich war. Neue Spielgeräte und Bänke werden erst nach Freigabe des Doppelhaushalts 2027/28 beschafft, weil derzeit wegen Haushaltssperre kein Ersatz möglich ist.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030466#vorlage</id>
@@ -62,7 +86,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261959-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030466"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass der Spielplatz Auf dem Kirchbüchel derzeit sicher ist. Sie plant, den Belag zu erneuern und das fehlende Netz an der Tischtennisplatte im Doppelhaushalt 2027/2028 zu ersetzen, kann dies aber noch nicht verbindlich garantieren.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass der Spielplatz Auf dem Kirchbüchel derzeit sicher ist. Sie plant, den Belag zu erneuern und das fehlende Netz an der Tischtennisplatte im Doppelhaushalt 2027/2028 zu ersetzen, kann dies aber noch nicht verbindlich garantieren.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030274#vorlage</id>
@@ -70,7 +94,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#222181-04%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030274"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass sie im Rahmen des Fahrradabstellplatzprogramms 2025 an vier Standorten entlang des Wesselheideweges Fahrradbügel errichtet hat (4, 6, 4 und 2 Bügel). Die Kosten betrugen 8.425,80 Euro.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass sie im Rahmen des Fahrradabstellplatzprogramms 2025 an vier Standorten entlang des Wesselheideweges Fahrradbügel errichtet hat (4, 6, 4 und 2 Bügel). Die Kosten betrugen 8.425,80 Euro.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030271#vorlage</id>
@@ -94,7 +118,7 @@
 <updated>2026-11-25T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261700-06%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030716"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BSW/SBI-Gruppe beantragt, dass die Verwaltung die Gebührenkalkulation für Friedhöfe und Bestattungen 2027 grundlegend überprüft und transparent darstellt. Dabei sollen Kosten, Einsparpotenziale und der öffentliche Grünanteil geprüft sowie bezahlbare Bestattungen in Bonn sichergestellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030683#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Kinder%2C%20Jugend%20und%20Familie</id>
@@ -126,7 +150,7 @@
 <updated>2026-11-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261700-05%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030680"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen beantragen, die Gebührenkalkulation für das Friedhofs- und Bestattungswesen 2027 zu überarbeiten. Dabei sollen Gebühren für Bestattungen durch private Unternehmen, gärtnerbetreute Grabfelder und Kinderreihengräber nur inflationsbedingt steigen, fehlende Einnahmen ausgeglichen umverteilt, die Gebühr für Aschefelder an pflegefreie Urnenreihengräber angeglichen und Kolumbarien-Neubauten reduziert werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029547#vorlage</id>
@@ -142,7 +166,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261700-04"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030629"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Eine Große Anfrage an den Oberbürgermeister bittet um Antworten zu fünf Themen der Friedhofsgebühren 2027: interne Kostenprüfung, Aufschlüsselung von Fremdvergabe-Gebühren, Transparenz bei Infrastrukturumlagen, Gesamtkosten über 15 Jahre sowie Korrekturen bei Außenflächen. Die Fragen betreffen die Friedhöfe in Bonn.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030596#vorlage</id>
@@ -150,7 +174,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#260754-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030596"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die Genehmigung für den Containerstandort Auf dem Kirchbüchel entzogen wurde. Deshalb wird die Anlage geschlossen und bonnorange AöR gibt den Standort auf. Beschlüsse der Bezirksvertretung Hardberg werden als Anregung an bonnorange weitergeleitet.</summary>
+<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die Genehmigung für den Containerstandort Auf dem Kirchbüchel entzogen wurde. Deshalb wird die Anlage geschlossen und bonnorange AöR gibt den Standort auf. Beschlüsse der Bezirksvertretung Hardberg werden als Anregung an bonnorange weitergeleitet.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030478#vorlage</id>
@@ -158,7 +182,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#253164-04%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030478"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zum Schulwegplan für die Derletalschule. Der Plan ist in der dritten Projektphase vorgesehen, aber wegen laufender Haushaltsberatungen und ausstehender Entscheidungen kann kein Beginn genannt werden. Geprüft werden sichere Querungen, Tempo-Reduzierungen und Haltemöglichkeiten, Ergebnisse liegen noch nicht vor.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zum Schulwegplan für die Derletalschule. Der Plan ist in der dritten Projektphase vorgesehen, aber wegen laufender Haushaltsberatungen und ausstehender Entscheidungen kann kein Beginn genannt werden. Geprüft werden sichere Querungen, Tempo-Reduzierungen und Haltemöglichkeiten, Ergebnisse liegen noch nicht vor.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029547#beratung-2026-11-19-Sportausschuss</id>
@@ -174,7 +198,7 @@
 <updated>2026-11-18T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261975-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030267"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030537#vorlage</id>
@@ -182,7 +206,7 @@
 <updated>2026-11-17T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#253654-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030537"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion fragt die Verwaltung, welche Verkehrskontrollen und Verstöße es seit dem Beschluss in der Duisdorfer Fußgängerzone gab. Sie will auch wissen, wann gestalterische Maßnahmen gegen zu schnelles Radfahren geplant sind, ob Kraftfahrzeuge die Zone widerrechtlich befahren und warum der Beschluss als erledigt gilt.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion fragt die Verwaltung, welche Verkehrskontrollen und Verstöße es seit dem Beschluss in der Duisdorfer Fußgängerzone gab. Sie will auch wissen, wann gestalterische Maßnahmen gegen zu schnelles Radfahren geplant sind, ob Kraftfahrzeuge die Zone widerrechtlich befahren und warum der Beschluss als erledigt gilt.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029547#beratung-2026-11-17-Ausschuss%20f%C3%BCr%20Planen%2C%20Bauen%20und%20Denkmalschutz</id>
@@ -198,7 +222,7 @@
 <updated>2026-11-16T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261170-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030403"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029228#beratung-2026-11-12-Rat</id>
@@ -222,7 +246,7 @@
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#260681-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030029"/>
-<summary>Aktuelle Informationen der Verwaltung am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Aktuelle Informationen der Verwaltung am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030015#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
@@ -242,19 +266,19 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030012#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 261959 Grüne Große Anfrage: Spielplatz "Auf dem Kirchbüchel"</title>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen“ – 261959 Grüne Große Anfrage: Spielplatz "Auf dem Kirchbüchel"</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261959"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030012"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030010#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt“ – 253164-03 Grüne Große Anfrage: Aktueller Sachstand zur Erstellung eines Schulwegplans für die Derletalschule</title>
+<title>Bezirksvertretung Hardtberg: „zur Kenntnis genommen“ – 253164-03 Grüne Große Anfrage: Aktueller Sachstand zur Erstellung eines Schulwegplans für die Derletalschule</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#253164-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030010"/>
-<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-11-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029793#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
@@ -290,7 +314,7 @@
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029228#beratung-2026-11-10-Bezirksvertretung%20Hardtberg</id>
-<title>Bezirksvertretung Hardtberg: „vertagt - mit Maßgabe“ – 220386-01 Aufhebung des Grundsatzbeschlusses: Schaffung eines Ersatzbaus für die dreigruppige städtische Einrichtung Ossietzkystraße</title>
+<title>Bezirksvertretung Hardtberg: „ungeändert beschlossen“ – 220386-01 Aufhebung des Grundsatzbeschlusses: Schaffung eines Ersatzbaus für die dreigruppige städtische Einrichtung Ossietzkystraße</title>
 <updated>2026-11-10T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#220386-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029228"/>
@@ -398,7 +422,7 @@
 <updated>2026-10-27T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#260681-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030029"/>
-<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: in Beratung</summary>
+<summary>Mitteilungsvorlage · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030050#vorlage</id>
@@ -454,7 +478,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261975"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030038"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktionen stellen eine Große Anfrage zur B56-Umgestaltung am Burgweiher/Bahnhofstraße. Sie fragen nach dem Planungsstand, der Einbeziehung in das ISEK Hardtberg, Änderungen in den letzten 15 Jahren und dem Zeitpunkt der nächsten Schritte.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktionen stellen eine Große Anfrage zur B56-Umgestaltung am Burgweiher/Bahnhofstraße. Sie fragen nach dem Planungsstand, der Einbeziehung in das ISEK Hardtberg, Änderungen in den letzten 15 Jahren und dem Zeitpunkt der nächsten Schritte.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030013#vorlage</id>
@@ -470,7 +494,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261959"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030012"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030010#vorlage</id>
@@ -478,7 +502,7 @@
 <updated>2026-10-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#253164-03"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030010"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen stellen eine Große Anfrage zum Schulwegplan für die Derletalschule. Sie fragen die Verwaltung, ob sie die Schule bereits kontaktiert hat, wie der aktuelle Stand ist und welche Maßnahmen zur Verkehrssicherheit geprüft werden.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen stellen eine Große Anfrage zum Schulwegplan für die Derletalschule. Sie fragen die Verwaltung, ob sie die Schule bereits kontaktiert hat, wie der aktuelle Stand ist und welche Maßnahmen zur Verkehrssicherheit geprüft werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029793#vorlage</id>
@@ -614,7 +638,7 @@
 <updated>2026-09-21T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261758"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029471"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt eine Große Anfrage zum Spielplatz Europaring. Sie fragt die Verwaltung, warum dort früher das große Spielgerät und Sitzbänke entfernt wurden. Außerdem möchte sie wissen, wann neuer Spielgeräteaufbau und neue Sitzbänke erfolgen.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion stellt eine Große Anfrage zum Spielplatz Europaring. Sie fragt die Verwaltung, warum dort früher das große Spielgerät und Sitzbänke entfernt wurden. Außerdem möchte sie wissen, wann neuer Spielgeräteaufbau und neue Sitzbänke erfolgen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029466#vorlage</id>
@@ -783,29 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261449"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028748"/>
 <summary>Beschlussvorlage · federführend: 05 Amt für Integration und Vielfalt · Stand: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028289#vorlage</id>
-<title>Neue Vorlage 261219-01 ST: CDU-Große Anfrage: Verkehrssicherheit Im Burgacker/ Bahnhofstraße</title>
-<updated>2026-08-02T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261219-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028289"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zur Großen Anfrage der CDU zur Verkehrssicherheit in Im Burgacker und Bahnhofstraße Stellung. Es liegen keine Unfallhäufungsstellen vor und eine Verkehrsmessung wurde veranlasst, weitere Maßnahmen sollen erst nach deren Auswertung erfolgen. Eine Einbahnstraße würde zu höheren Geschwindigkeiten führen, das Halteverbot besteht wegen der nahen Fußgängerzone.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028569#vorlage</id>
-<title>Neue Vorlage 261369: Bürgerantrag: Einrichtung eines Zebrastreifens im Bereich der Kreuzung Julius-Leber-Straße/Fontainengraben</title>
-<updated>2026-07-16T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261369"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028569"/>
-<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025572#beratung-2026-07-08-Ausschuss%20f%C3%BCr%20Beteiligung%20der%20B%C3%BCrgerinnen%20und%20B%C3%BCrger</id>
-<title>Ausschuss für Beteiligung der Bürgerinnen und Bürger: „erledigt durch Stellungnahme der Verwaltung“ – 260241 Bürgerantrag: Antrag auf vollständige Freigabe der B56 für den Autoverkehr in beiden Richtungen (Duisdorf Richtung Poppelsdorf und umgekehrt)</title>
-<updated>2026-07-08T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#260241"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025572"/>
-<summary>Entscheidung am 2026-07-08; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

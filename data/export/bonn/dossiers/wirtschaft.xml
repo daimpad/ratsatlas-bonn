@@ -3,18 +3,26 @@
 <id>tag:allris-bonn,2026:feed/thema/wirtschaft</id>
 <title>Ratsatlas Bonn – Wirtschaft und Wissenschaft</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Wirtschaft und Wissenschaft (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/wirtschaft.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/wirtschaft-und-wissenschaft/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030964#vorlage</id>
+<title>Neue Vorlage 262365: Dringlichkeitsantrag von Grüne, Link und Volt: Zwischennutzungsvertrag der Alten VHS in der Engetalstraße</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262365"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030964"/>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030950#vorlage</id>
 <title>Neue Vorlage 261019-02 ST: BSW/SBI – Große Anfrage III: Verantwortung, Verkehrswert und Haushaltsrisiken beim ehemaligen Amerikanischen Club / Open Embassy for Democracy</title>
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261019-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030950"/>
-<summary>Stellungnahme der Verwaltung · federführend: 01-4 Liegenschaften · Stand: offen</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 01-4 Liegenschaften · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die Große Anfrage zum ehemaligen Amerikanischen Club / Open Embassy for Democracy in der nichtöffentlichen Sitzung beantwortet wird. Es geht um Verantwortung, Verkehrswert und Haushaltsrisiken.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030881#vorlage</id>
@@ -30,7 +38,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:hardtberg#262321"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030853"/>
-<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: offen</summary>
+<summary>Mitteilungsvorlage · federführend: Bezirksverwaltungsstelle Hardtberg · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert die Bezirksvertretung Hardtberg über Zuschüsse für die Städtepartnerschaft mit Villemomble. Im Jahr 2026 erhielt das Helmholtz-Gymnasium für zwei Begegnungen in Villemomble und Bonn insgesamt 1.570,20 Euro. Die Bezirksvertretung soll dies zur Kenntnis nehmen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030852#vorlage</id>
@@ -46,7 +54,7 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262327"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030862"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU/SPD-Fraktion beantragt, den Glasfaserausbau in Bonn durch bessere Koordination mit Netzbetreibern zu beschleunigen. Dabei sollen die Auswirkungen der Sperrung der Nordbrücke geprüft und die Bürger besser informiert werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030086#beratung-2026-12-03-Hauptausschuss</id>
@@ -62,7 +70,7 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:bad-godesberg#261904-01%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030816"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktionen beantragen, die Sanierung der Stadthalle Bad Godesberg voranzutreiben und verschiedene Bauvarianten zu prüfen. Dafür sind bis zu 890.000 Euro für die Jahre 2027 und 2028 im Haushalt vorzusehen. Der Veranstaltungsbetrieb soll für drei bis fünf Jahre in Räumen mit den geringsten Kosten gewährleistet werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030816#beratung-2026-12-02-Bezirksvertretung%20Bad%20Godesberg</id>
@@ -126,7 +134,7 @@
 <updated>2026-11-27T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262270"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030694"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BSW/SBI-Fraktion beantragt, dass die Verwaltung eine Strategie entwickelt, um internationale Investitionen und Unternehmensansiedlungen nach Bonn zu holen. Dabei sollen die UN-Stadt-Stellung und die Zusammenarbeit mit Katar genutzt werden. Die Verwaltung soll Gespräche mit NRW.Global Business und der geplanten Wirtschaftsrepräsentanz in Doha führen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030727#vorlage</id>
@@ -190,7 +198,7 @@
 <updated>2026-11-23T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:bad-godesberg#261791-04%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030642"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen beantragen, dass die Verwaltung für die Stadthalle Bad Godesberg ein Sanierungskonzept erstellt, das die ursprünglichen Bauteile erhält und spätere Anbauten zurückbaut. Außerdem soll ein Business-Case mit Zielgruppen und möglichen Mieten erstellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030555#vorlage</id>
@@ -761,6 +769,14 @@
 <summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die FDP-Fraktion beantragt, die Entscheidung über den neuen Slogan für die Bad Godesberger Innenstadt zu verschieben, bis Bürgerinnen und Bürger online Vorschläge einreichen und darüber abstimmen können. Dafür soll die Verwaltung bis Januar 2027 einen digitalen Beteiligungsprozess einrichten, der höchstens drei Monate dauert. Die sieben beliebtesten Bürger-Vorschläge sollen dann zusammen mit drei Vorschlägen der Verwaltung zur endgültigen Abstimmung vorgelegt werden.</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2027661#beratung-2026-10-01-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „erledigt durch Stellungnahme der Verwaltung“ – 261010 Unternehmer/innen mit Migrationshintergrund in Bonn</title>
+<updated>2026-10-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261010"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027661"/>
+<summary>Anregung am 2026-10-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029634#vorlage</id>
 <title>Neue Vorlage 261704-01 ST: Vertagungsstellungnahme zu Grüne Anfrage: Chancengerechtigkeit sichern – Sprachförderung, Bildungszugang und Fachkräftepotenziale Zugewanderter erhalten</title>
 <updated>2026-09-30T00:00:00Z</updated>
@@ -791,21 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261806"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029564"/>
 <summary>Antrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Fraktionen SPD, FDP und Volt beantragen, dass Verwaltung und Oberbürgermeister beim Bund darauf hinwirken, dass die jährlichen internationalen Veranstaltungstage in Bonn – UN-Tag, Europatag und SDG-Tage – auch künftig mit Bundesmitteln finanziert werden. Damit sollen diese Veranstaltungen in der Bonner Innenstadt nicht allein den städtischen Haushalt belasten.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029526#vorlage</id>
-<title>Neue Vorlage 261790: Publikumstag Initiative Industrie am Mittwoch, den 16. September 2026</title>
-<updated>2026-09-23T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261790"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029526"/>
-<summary>Mitteilungsvorlage · federführend: 03 Amt für Wirtschaftsförderung · Stand: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029478#vorlage</id>
-<title>Neue Vorlage 261764: Jahrespartnerschaft 2027</title>
-<updated>2026-09-22T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261764"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029478"/>
-<summary>Beschlussvorlage · federführend: 02 Amt für Internationales und globale Nachhaltigkeit · Stand: entschieden</summary>
 </entry>
 </feed>

@@ -14475,6 +14475,10 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 253997-04	verortet	Hauptteil	volltext_strasse+kreuzung	Friedrich-Ebert-Allee	Gronau	mittel	1
 253997-04	verortet	Hauptteil	volltext_strasse+kreuzung	Nahum-Goldmann-Allee	Gronau	mittel	2
 253997-04	verortet	Hauptteil	volltext_strasse+kreuzung	Olof-Palme-Allee	Gronau	mittel	2
+253999	verortet	Hauptteil	volltext_ortsteil_name	Kessenich	Kessenich	niedrig	1
+253999	verortet	Hauptteil	volltext_ortsteil_name	Pennenfeld	Pennenfeld	niedrig	1
+253999	verortet	Hauptteil	volltext_ortsteil_name	Tannenbusch	Tannenbusch	niedrig	1
+253999	verortet	Hauptteil	volltext_strasse	Engeltalstraße	Bonn-Zentrum	niedrig	1
 253999-01 ST	verortet	Hauptteil	volltext_strasse	Gotenstraße	Plittersdorf	mittel	3
 253999-01 ST	verortet	Hauptteil	volltext_strasse+hausnummer	Engeltalstraße	Bonn-Zentrum	mittel	3
 253999-01 ST	verortet	Hauptteil	volltext_strasse+hausnummer	Kurfürstenallee	Alt-Godesberg	mittel	3
@@ -15450,6 +15454,9 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260684-01 AA	verortet	Hauptteil	volltext_strasse	Rochusstraße	Duisdorf	mittel	1
 260684-01 AA	verortet	Hauptteil	volltext_strasse+kreuzung	Fontainengraben	Duisdorf	mittel	1
 260684-01 AA	verortet	Hauptteil	volltext_strasse+kreuzung	Robelstraße	Duisdorf	mittel	1
+260686	verortet	Hauptteil	volltext_strasse	Konrad-Adenauer-Damm	Brüser Berg	mittel	1
+260686	verortet	Hauptteil	volltext_strasse	Konrad-Adenauer-Damm	Duisdorf	mittel	1
+260686	verortet	Hauptteil	volltext_strasse	Konrad-Adenauer-Damm	Lengsdorf	mittel	1
 260691	kein Ort						
 260691-01 ST	kein Ort						
 260693	kein Ort						
@@ -15702,6 +15709,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260961	nur in Anlagen genannt, nicht verortet						
 260961-01 AA	kein Ort						
 260961-02 AA	kein Ort						
+260961-04 AA	kein Ort						
 260964	nur in Anlagen genannt, nicht verortet						
 260965	verortet	Hauptteil	volltext_strasse	Schulplatz	Friesdorf	niedrig	1
 260969	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16409,6 +16417,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261578-01 ST	Titel ohne gemeinsamen Ort, nicht verortet						
 261578-02 AA	Titel ohne gemeinsamen Ort, nicht verortet						
 261578-03 ST	Titel ohne gemeinsamen Ort, nicht verortet						
+261578-04 AA	Titel ohne gemeinsamen Ort, nicht verortet						
 261581	nur in Anlagen genannt, nicht verortet						
 261582	nur in Anlagen genannt, nicht verortet						
 261583	kein Ort						
@@ -16540,8 +16549,11 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261700-06 AA	kein Ort						
 261700-07 ST	verortet	Hauptteil	volltext_ortsteil_name	Küdinghoven	Küdinghoven	niedrig	1
 261700-08 ST	kein Ort						
+261700-09 AA	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	niedrig	1
+261700-10 AA	kein Ort						
 261701	verortet	Hauptteil	volltext_ortsteil_name	Geislar	Geislar	niedrig	1
 261701-01 AA	kein Ort						
+261701-03 AA	verortet	Hauptteil	volltext_ortsteil_name	Geislar	Geislar	niedrig	1
 261703	kein Ort						
 261703-01 ST	kein Ort						
 261704	kein Ort						
@@ -16818,6 +16830,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262001-01 ST	kein Ort						
 262004	Titel ohne gemeinsamen Ort, nicht verortet						
 262005	kein Ort						
+262005-01 ST	kein Ort						
 262006	verortet	Hauptteil	volltext_strasse	Robert-Koch-Straße	Poppelsdorf	mittel	2
 262006	verortet	Hauptteil	volltext_strasse	Robert-Koch-Straße	Venusberg	mittel	2
 262006	verortet	Hauptteil	volltext_strasse+kreuzung	Auerberger Allee	Auerberg	mittel	1
@@ -17025,6 +17038,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262245	verortet	Hauptteil	volltext_strasse	Kiefernweg	Venusberg	niedrig	1
 262245-01 ST	kein Ort						
 262246	kein Ort						
+262246-01 ST	verortet	Hauptteil	volltext_strasse	Quantiusstraße	Bonn-Zentrum	niedrig	1
+262246-01 ST	verortet	Hauptteil	volltext_strasse	Quantiusstraße	Weststadt	niedrig	1
 262248	kein Ort						
 262249	kein Ort						
 262250	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -17051,9 +17066,15 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262299	kein Ort						
 262305	nur in Anlagen genannt, nicht verortet						
 262309	Titel ohne gemeinsamen Ort, nicht verortet						
+262314	verortet	Hauptteil	volltext_ortsteil_name	Vilich- Müldorf	Vilich- Müldorf	mittel	1
+262314	verortet	Hauptteil	volltext_strasse+ortsteil	Friesdorfer Straße	Godesberg-Nord	mittel	1
 262320	kein Ort						
 262322	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	mittel	1
 262325	kein Ort						
 262327	kein Ort						
 262344	verortet	Hauptteil	volltext_ortsteil_name	Pennenfeld	Pennenfeld	niedrig	1
+262347	verortet	Hauptteil	volltext_strasse	Sandkaule	Bonn-Zentrum	niedrig	1
+262347	verortet	Hauptteil	volltext_strasse+kreuzung	Hermannstraße	Beuel-Mitte	niedrig	1
+262347	verortet	Hauptteil	volltext_strasse+kreuzung	Konrad-Adenauer-Platz	Beuel-Mitte	mittel	2
 262352	kein Ort						
+262365	verortet	Hauptteil	volltext_strasse+hausnummer	Engeltalstraße	Bonn-Zentrum	niedrig	1
