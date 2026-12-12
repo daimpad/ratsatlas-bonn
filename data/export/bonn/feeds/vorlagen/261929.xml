@@ -3,11 +3,35 @@
 <id>tag:allris-bonn,2026:feed/vorlage/261929</id>
 <title>Vorlage 261929: 49. Satzung zur Änderung der Gebührenordnung über die Abfallentsorgung in der Bundesstadt Bonn</title>
 <subtitle>Verlauf der Vorlage 261929: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2026-11-24T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/261929.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261929"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029949#beratung-2026-12-10-Rat</id>
+<title>Rat: „ungeändert beschlossen“ – 261929 49. Satzung zur Änderung der Gebührenordnung über die Abfallentsorgung in der Bundesstadt Bonn</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261929"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029949"/>
+<summary>Entscheidung am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029949#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
+<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „ungeändert beschlossen“ – 261929 49. Satzung zur Änderung der Gebührenordnung über die Abfallentsorgung in der Bundesstadt Bonn</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261929"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029949"/>
+<summary>Empfehlung am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029949#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „ungeändert beschlossen“ – 261929 49. Satzung zur Änderung der Gebührenordnung über die Abfallentsorgung in der Bundesstadt Bonn</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261929"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029949"/>
+<summary>Empfehlung am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029949#folge-261929-01%20AA</id>
 <title>Änderungsantrag 261929-01 AA: Änderungsantrag Linke: 49. Satzung zur Änderung der Gebührenordnung über die Abfallentsorgung in der Bundesstadt Bonn Antrag zur Vorlage 261929</title>
@@ -22,6 +46,6 @@
 <updated>2026-10-24T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261929"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029949"/>
-<summary>Beschlussvorlage · federführend: 21 Kassen- und Steueramt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, die Gebührenordnung für die Abfallentsorgung in Bonn zu ändern. Ab dem 1. Januar 2027 steigen die Gebühren für Restmüll um 2 Prozent. Für einen Vier-Personen-Haushalt mit 120-Liter-Tonne erhöht sich die Jahresgebühr von 274,53 Euro auf 280,02 Euro.</summary>
+<summary>Beschlussvorlage · federführend: 21 Kassen- und Steueramt · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, die Gebührenordnung für die Abfallentsorgung in Bonn zu ändern. Ab dem 1. Januar 2027 steigen die Gebühren für Restmüll um 2 Prozent. Für einen Vier-Personen-Haushalt mit 120-Liter-Tonne erhöht sich die Jahresgebühr von 274,53 Euro auf 280,02 Euro.</summary>
 </entry>
 </feed>

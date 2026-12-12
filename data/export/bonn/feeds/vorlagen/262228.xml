@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/vorlage/262228</id>
 <title>Vorlage 262228: AfD-Anfrage: Den linken Sumpf trockenlegen. Hier: „Ausbilden statt Abschieben e. V.“</title>
 <subtitle>Verlauf der Vorlage 262228: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/262228.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262228"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030595#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 262228 AfD-Anfrage: Den linken Sumpf trockenlegen. Hier: „Ausbilden statt Abschieben e. V.“</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262228"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030595"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030595#folge-262228-01%20ST</id>
 <title>Stellungnahme der Verwaltung 262228-01 ST: AfD-Anfrage: Den linken Sumpf trockenlegen. Hier: „Ausbilden statt Abschieben e. V.“</title>
@@ -22,6 +30,6 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262228"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030595"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die AfD-Fraktion stellt eine Große Anfrage zum Verein „Ausbilden statt Abschieben e. V.“ Sie fragt nach städtischen Finanzmitteln, Mietverhältnissen und Kooperationen sowie nach einer Bewertung von Aussagen in der Jubiläumsbroschüre und einem Grußwort des Oberbürgermeisters.</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die AfD-Fraktion stellt eine Große Anfrage zum Verein „Ausbilden statt Abschieben e. V.“ Sie fragt nach städtischen Finanzmitteln, Mietverhältnissen und Kooperationen sowie nach einer Bewertung von Aussagen in der Jubiläumsbroschüre und einem Grußwort des Oberbürgermeisters.</summary>
 </entry>
 </feed>

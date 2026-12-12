@@ -2,27 +2,27 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 241829-02	datum_vorlage	2026-12-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241829-02	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 262114-01 ST	datum_vorlage	2026-12-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-262114-01 ST	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+262114-01 ST	beratung: Rat (Kenntnisnahme)	2026-12-10	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 262114-01 ST	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 242332-03 AA	datum_vorlage	2026-11-25	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-242332-03 AA	beratung: Rat (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
-242332-03 AA	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)			unklar	Beratung ohne verknüpfte Sitzung
+242332-03 AA	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)	2026-11-25	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+242332-03 AA	beratung: Rat (Entscheidung)	2026-12-10	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 241344-04	datum_vorlage	2026-11-20	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241344-04	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 262206	datum_vorlage	2026-11-18	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 262206	beratung: Bezirksvertretung Hardtberg (Entscheidung)	2026-12-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 262114	datum_vorlage	2026-11-10	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-262114	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
-262114	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+262114	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)	2026-11-25	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 262114	folgevorlage: 262114-01 ST	2026-12-07	oparl-bonn	belegt	Stellungnahme der Verwaltung
+262114	beratung: Rat (Kenntnisnahme)	2026-12-10	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261992	datum_vorlage	2026-11-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261992	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 262093	datum_vorlage	2026-11-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 262093	beratung: Ausschuss für Chancengerechtigkeit und Integration (Anhörung)			unklar	Beratung ohne verknüpfte Sitzung
 262093	beratung: Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren (Entscheidung)	2026-12-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260640-02	datum_vorlage	2026-11-03	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-260640-02	beratung: Kulturausschuss (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
-260640-02	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+260640-02	beratung: Kulturausschuss (Kenntnisnahme)	2026-12-01	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+260640-02	beratung: Rat (Kenntnisnahme)	2026-12-10	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260745-03 ST	datum_vorlage	2026-10-23	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260745-03 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 261798-01	datum_vorlage	2026-10-21	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
@@ -49,9 +49,9 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 261798	beratung: Naturschutzbeirat (Entscheidung)	2026-10-07	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261798	folgevorlage: 261798-01	2026-10-21	oparl-bonn	belegt	Dringlichkeitsentscheidung OB
 242332-02	datum_vorlage	2026-09-16	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-242332-02	beratung: Rat (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
-242332-02	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Empfehlung)			unklar	Beratung ohne verknüpfte Sitzung
-242332-02	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)			unklar	Beratung ohne verknüpfte Sitzung
+242332-02	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Empfehlung)	2026-11-17	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+242332-02	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)	2026-11-25	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+242332-02	beratung: Rat (Entscheidung)	2026-12-10	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260745-02 ST	datum_vorlage	2026-09-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260745-02 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 261263-01 ST	datum_vorlage	2026-09-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert

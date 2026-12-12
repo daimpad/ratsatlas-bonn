@@ -3,11 +3,27 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-mehlem</id>
 <title>Ratsatlas Bonn – Mehlem</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Mehlem</subtitle>
-<updated>2026-11-24T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-mehlem.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:mehlem"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029575#beratung-2026-12-10-Rat</id>
+<title>Rat: „vertagt“ – 261290-01 ST Große Anfrage der BSW/SBI-Gruppe: Klärung des Verhältnisses von Bauplanungsrecht (§ 31 BauGB) und Baumschutzsatzung bei bauplanungsrechtlich festgesetzten Bäumen hier: Vertagungsbitte</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:mehlem#261290-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029575"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028298#beratung-2026-12-10-Rat</id>
+<title>Rat: „vertagt“ – 261290 Große Anfrage der BSW/SBI-Gruppe: Klärung des Verhältnisses von Bauplanungsrecht (§ 31 BauGB) und Baumschutzsatzung bei bauplanungsrechtlich festgesetzten Bäumen</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:mehlem#261290"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028298"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030572#vorlage</id>
 <title>Neue Vorlage 260735-01 ST: Bürgerantrag: Aufwertung des Parks des Mehlem'schen Hauses</title>
@@ -39,14 +55,6 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:mehlem#253201-10%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029417"/>
 <summary>Kenntnisnahme am 2026-11-12; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028298#beratung-2026-11-12-Rat</id>
-<title>Rat: „vertagt“ – 261290 Große Anfrage der BSW/SBI-Gruppe: Klärung des Verhältnisses von Bauplanungsrecht (§ 31 BauGB) und Baumschutzsatzung bei bauplanungsrechtlich festgesetzten Bäumen</title>
-<updated>2026-11-12T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:mehlem#261290"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028298"/>
-<summary>Kenntnisnahme am 2026-11-12; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030239#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:mehlem#261109"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027860"/>
 <summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die GRÜNEN-Fraktion fragt die Verwaltung, wie weit zwei Prüfaufträge zu Engstellen am Rheinufer in Mehlem umgesetzt sind und ob es Abschnitte gibt, die ohne aufwendiges Verfahren und Baumfällungen verbessert werden können. Sie möchte wissen, ob Fuß- und Radweg vertauscht werden könnten.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027784#vorlage</id>
-<title>Neue Vorlage 261066: Vorstellung der Arbeit der Frühen Hilfen Bonn</title>
-<updated>2026-06-02T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:mehlem#261066"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027784"/>
-<summary>Mitteilungsvorlage · federführend: 51 Amt für Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über die Arbeit der Frühen Hilfen Bonn. Seit 2010 bieten Caritas und Familienkreis im Auftrag der Stadt niedrigschwellige Hilfen für Familien mit Kindern von null bis drei Jahren an. Im Jahr 2025 nutzten knapp 500 Familien Angebote wie Hausbesuche, Kliniklotsen und offene Treffs.</summary>
 </entry>
 </feed>

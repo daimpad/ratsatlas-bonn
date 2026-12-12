@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-kuedinghoven</id>
 <title>Ratsatlas Bonn – Küdinghoven</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Küdinghoven</subtitle>
-<updated>2026-12-07T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-kuedinghoven.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030782#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 261700-07 ST Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027 hier: Stellungnahme zur Großen Anfrage BBB DS-Nr. 261700-04</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#261700-07%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030782"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030902#vorlage</id>
 <title>Neue Vorlage 262316-01 AA: FDP-Änderungsantrag: Grüne Antrag: Fahrradabstellmöglichkeiten und Beleuchtung an der Ennerthalle Antrag zur Vorlage 262316</title>
@@ -22,7 +30,7 @@
 <updated>2026-12-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#261700-07%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030782"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einer Großen Anfrage der BBB zur Gebührenkalkulation für das Friedhofs- und Bestattungswesen 2027. Sie erläutert darin die Berechnung von Personal- und Maschinenkosten sowie die Aufteilung der Gebühren auf verschiedene Bestattungsarten. Dabei nennt sie auch die Friedhöfe Küdinghoven und Om Berg mit neuen Urnengemeinschaftsgrabanlagen.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einer Großen Anfrage der BBB zur Gebührenkalkulation für das Friedhofs- und Bestattungswesen 2027. Sie erläutert darin die Berechnung von Personal- und Maschinenkosten sowie die Aufteilung der Gebühren auf verschiedene Bestattungsarten. Dabei nennt sie auch die Friedhöfe Küdinghoven und Om Berg mit neuen Urnengemeinschaftsgrabanlagen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030847#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022445"/>
 <summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Bürgerantrag für zusätzliche Parkplätze an der Ennerthalle Stellung. Sie bittet um Vertagung, weil die Bearbeitung wegen Personalwechseln und Abstimmungen mit anderen Ämtern noch nicht abgeschlossen ist.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2021890#vorlage</id>
-<title>Neue Vorlage 252724: Bürgerantrag: Ausweisung von ausreichend Zusatzparkplätzen an der Ennerthalle</title>
-<updated>2025-04-28T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#252724"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2021890"/>
-<summary>Anregungen und Beschwerden · federführend: 01-1 OB-Büro · Stand: entschieden</summary>
 </entry>
 </feed>

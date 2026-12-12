@@ -8,14 +8,15 @@ drucksache	pruefung	export	oparl_api	ergebnis
 210302-09	sitzung Bezirksvertretung Bonn	2025-03-11	2025-03-11	ok
 210302-09	sitzung Ausschuss für Mobilität und Verkehr	2025-05-06	2025-05-06	ok
 210302-09	sitzung Rat	2025-07-03	2025-07-03	ok
-261100-01	datum_vorlage	2026-10-04	2026-10-04	ok
-261100-01	beratungen	2	2	ok
-261100-01	sitzung Bezirksvertretung Bonn	2026-10-13	2026-10-13	ok
-261100-01	sitzung Ausschuss für Planen, Bauen und Denkmalschutz	2026-11-17	2026-11-17	ok
-190718	datum_vorlage	2019-11-13	2019-11-13	ok
-190718	beratungen	2	2	ok
-190718	sitzung Ausschuss für Umwelt und Verbraucherschutz	2019-11-28	2019-11-28	ok
-190718	sitzung Hauptausschuss	2019-12-05	2019-12-05	ok
+253158-03 AA	datum_vorlage	2026-09-24	2026-09-24	ok
+253158-03 AA	beratungen	1	1	ok
+253158-03 AA	sitzung Rat	2026-09-24	2026-09-24	ok
+190574	datum_vorlage	2019-11-22	2019-11-22	ok
+190574	beratungen	1	1	ok
+190574	sitzung Ausschuss für Planung, Verkehr und Denkmalschutz	2020-03-11	2020-03-11	ok
+201780-01 ST	datum_vorlage	2021-02-01	2021-02-01	ok
+201780-01 ST	beratungen	1	1	ok
+201780-01 ST	sitzung Bezirksvertretung Bonn	2021-06-30	2021-06-30	ok
 220786	datum_vorlage	2022-05-16	2022-05-16	ok
 220786	beratungen	2	2	ok
 220786	sitzung Ausschuss für Umwelt, Klima und Lokale Agenda	2022-05-19	2022-05-19	ok
@@ -23,36 +24,34 @@ drucksache	pruefung	export	oparl_api	ergebnis
 230661-02 ST	datum_vorlage	2023-09-04	2023-09-04	ok
 230661-02 ST	beratungen	1	1	ok
 230661-02 ST	sitzung Bezirksvertretung Bonn	2023-10-17	2023-10-17	ok
-201432	datum_vorlage	2020-07-28	2020-07-28	ok
-201432	beratungen	2	2	ok
-201432	sitzung Ausschuss für Kinder, Jugend und Familie	2020-08-12	2020-08-12	ok
-201432	sitzung Bezirksvertretung Bonn	2020-08-25	2020-08-25	ok
-201780	datum_vorlage	2020-10-08	2020-10-08	ok
-201780	beratungen	1	1	ok
-201780	sitzung Bezirksvertretung Bonn	2021-06-30	2021-06-30	ok
-200091-1 ST	datum_vorlage	2020-02-27	2020-02-27	ok
-200091-1 ST	beratungen	1	1	ok
-200091-1 ST	sitzung Ausschuss für Planung, Verkehr und Denkmalschutz	2020-03-11	2020-03-11	ok
+201305	datum_vorlage	2020-07-15	2020-07-15	ok
+201305	beratungen	2	2	ok
+201305	sitzung Integrationsrat	2020-08-12	2020-08-12	ok
+201305	sitzung Ausschuss für Soziales, Migration, Gesundheit und Wohnen	2020-08-19	2020-08-19	ok
+201715	datum_vorlage	2020-09-18	2020-09-18	ok
+201715	beratungen	1	1	ok
+201715	sitzung Bezirksvertretung Bonn	2020-10-06	2020-10-06	ok
+200196	datum_vorlage	2020-02-05	2020-02-05	ok
+200196	beratungen	2	2	ok
+200196	sitzung Ausschuss für Planung, Verkehr und Denkmalschutz	2020-05-27	2020-05-27	ok
+200196	sitzung Hauptausschuss	2020-06-10	2020-06-10	ok
 242202-01 ST	datum_vorlage	2025-05-15	2025-05-15	ok
 242202-01 ST	beratungen	1	1	ok
 242202-01 ST	sitzung Bezirksvertretung Bonn	2025-06-17	2025-06-17	ok
-200654	datum_vorlage	2020-04-14	2020-04-14	ok
-200654	beratungen	4	4	ok
-200654	sitzung Schulausschuss	2020-04-28	2020-04-28	ok
-200654	sitzung Bezirksvertretung Beuel	2020-05-06	2020-05-06	ok
-200654	sitzung Bezirksvertretung Bonn	2020-05-19	2020-05-19	ok
-200654	sitzung Rat	2020-06-22	2020-06-22	ok
-190310-2 AA	datum_vorlage	2020-01-28	2020-01-28	ok
-190310-2 AA	beratungen	1	1	ok
-190310-2 AA	sitzung Bezirksvertretung Bonn	2020-04-21	2020-04-21	ok
+190310-3 AA	datum_vorlage	2020-03-12	2020-03-12	ok
+190310-3 AA	beratungen	2	2	ok
+190310-3 AA	sitzung Ausschuss für Umwelt und Verbraucherschutz	2020-03-12	2020-03-12	ok
+190310-3 AA	sitzung Bezirksvertretung Bonn	2020-04-21	2020-04-21	ok
+200091	datum_vorlage	2020-01-22	2020-01-22	ok
+200091	beratungen	1	1	ok
+200091	sitzung Ausschuss für Planung, Verkehr und Denkmalschutz	2020-03-11	2020-03-11	ok
 261088	datum_vorlage	2026-06-02	2026-06-02	ok
 261088	beratungen	1	1	ok
 261088	sitzung Bezirksvertretung Bonn	2026-06-23	2026-06-23	ok
-200812-1 ST	datum_vorlage	2020-05-27	2020-05-27	ok
-200812-1 ST	beratungen	3	3	ok
-200812-1 ST	sitzung Ausschuss für Planung, Verkehr und Denkmalschutz	2020-05-27	2020-05-27	ok
-200812-1 ST	sitzung Bezirksvertretung Bonn	2020-06-16	2020-06-16	ok
-200812-1 ST	sitzung Rat	2020-06-22	2020-06-22	ok
+190306	datum_vorlage	2019-11-11	2019-11-11	ok
+190306	beratungen	2	2	ok
+190306	sitzung Baumkommission	2020-01-20	2020-01-20	ok
+190306	sitzung Bezirksvertretung Bonn	2020-01-28	2020-01-28	ok
 253576	datum_vorlage	2025-08-06	2025-08-06	ok
 253576	beratungen	1	1	ok
 253576	sitzung Bezirksvertretung Bonn	2025-10-28	2025-10-28	ok
@@ -64,13 +63,10 @@ drucksache	pruefung	export	oparl_api	ergebnis
 201308-01 AA	sitzung Ausschuss für Wohnen, Planung und Bauen	2021-04-27	2021-04-27	ok
 201308-01 AA	sitzung Bezirksvertretung Bonn	2021-06-15	2021-06-15	ok
 201308-01 AA	sitzung Ausschuss für Wohnen, Planung und Bauen	2021-09-02	2021-09-02	ok
-201281-1 ST	datum_vorlage	2020-10-01	2020-10-01	ok
-201281-1 ST	beratungen	1	1	ok
-201281-1 ST	sitzung Bezirksvertretung Bonn	2020-11-24	2020-11-24	ok
+201632	datum_vorlage	2020-08-18	2020-08-18	ok
+201632	beratungen	1	1	ok
+201632	sitzung Bezirksvertretung Bonn	2020-10-06	2020-10-06	ok
 220157-01 ST	datum_vorlage	2022-03-01	2022-03-01	ok
 220157-01 ST	beratungen	2	2	ok
 220157-01 ST	sitzung Ausschuss für Wohnen, Planung und Bauen	2022-02-23	2022-02-23	ok
 220157-01 ST	sitzung Rat	2022-03-17	2022-03-17	ok
-221006-01 ST	datum_vorlage	2022-05-20	2022-05-20	ok
-221006-01 ST	beratungen	1	1	ok
-221006-01 ST	sitzung Bezirksvertretung Bonn	2022-06-07	2022-06-07	ok

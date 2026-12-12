@@ -13308,7 +13308,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 252781-001 ST	kein Ort						
 252784	kein Ort						
 252784-01 ST	kein Ort						
-252785	Titel ohne gemeinsamen Ort, nicht verortet						
 252786	kein Ort						
 252787	verortet	Hauptteil	volltext_stadtbezirk_adjektiv	Bad Godesberg		niedrig	1
 252787-01 ST	nur in Anlagen genannt, nicht verortet						
@@ -17058,6 +17057,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262273	kein Ort						
 262274	Titel ohne gemeinsamen Ort, nicht verortet						
 262276	Titel ohne gemeinsamen Ort, nicht verortet						
+262276-01	Titel ohne gemeinsamen Ort, nicht verortet						
 262295	kein Ort						
 262296	kein Ort						
 262297	nur in Anlagen genannt, nicht verortet						

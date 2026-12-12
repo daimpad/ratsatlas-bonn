@@ -6,12 +6,12 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 262114-01 ST	initiierung	Stellungnahme der Verwaltung	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030669	ungeprüft
 262114-01 ST	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 262114-01 ST	veroeffentlichung	Datum der Vorlage	belegt	2026-12-07		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030669	ungeprüft
-262114-01 ST	beratung	Rat (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030669	ungeprüft
+262114-01 ST	beratung	Rat (Kenntnisnahme)	belegt	2026-12-10	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030669	ungeprüft
 262114-01 ST	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030669	ungeprüft
 242332-03 AA	initiierung	Änderungsantrag	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030705	ungeprüft
 242332-03 AA	veroeffentlichung	Datum der Vorlage	belegt	2026-11-25		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030705	ungeprüft
-242332-03 AA	entscheidung	Rat (Entscheidung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030705	ungeprüft
-242332-03 AA	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030705	ungeprüft
+242332-03 AA	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)	belegt	2026-11-25	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030705	ungeprüft
+242332-03 AA	entscheidung	Rat (Entscheidung)	belegt	2026-12-10	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030705	ungeprüft
 241344-04	initiierung	Mitteilungsvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030467	ungeprüft
 241344-04	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 241344-04	veroeffentlichung	Datum der Vorlage	belegt	2026-11-20		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030467	ungeprüft
@@ -22,9 +22,9 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 262206	vollzug	Umsetzung durch die Verwaltung	unklar				Ob und wann der Beschluss umgesetzt ist, steht in der Beschlusskontrolle; dafür gibt es keine öffentliche Schnittstelle.	ungeprüft
 262114	initiierung	Große Anfrage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
 262114	veroeffentlichung	Datum der Vorlage	belegt	2026-11-10		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
-262114	beratung	Rat (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
-262114	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
+262114	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)	belegt	2026-11-25	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
 262114	folgevorlage	Stellungnahme der Verwaltung	belegt	2026-12-07		oparl-bonn	262114-01 ST	ungeprüft
+262114	beratung	Rat (Kenntnisnahme)	belegt	2026-12-10	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030316	ungeprüft
 261992	initiierung	Beschlussvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030064	ungeprüft
 261992	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 261992	veroeffentlichung	Datum der Vorlage	belegt	2026-11-09		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030064	ungeprüft
@@ -39,8 +39,8 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 260640-02	initiierung	Mitteilungsvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030144	ungeprüft
 260640-02	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 260640-02	veroeffentlichung	Datum der Vorlage	belegt	2026-11-03		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030144	ungeprüft
-260640-02	beratung	Kulturausschuss (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030144	ungeprüft
-260640-02	beratung	Rat (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030144	ungeprüft
+260640-02	beratung	Kulturausschuss (Kenntnisnahme)	belegt	2026-12-01	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030144	ungeprüft
+260640-02	beratung	Rat (Kenntnisnahme)	belegt	2026-12-10	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030144	ungeprüft
 260745-03 ST	initiierung	Stellungnahme der Verwaltung	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029709	ungeprüft
 260745-03 ST	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 260745-03 ST	veroeffentlichung	Datum der Vorlage	belegt	2026-10-23		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029709	ungeprüft
@@ -88,9 +88,9 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 242332-02	initiierung	Beschlussvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
 242332-02	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 242332-02	veroeffentlichung	Datum der Vorlage	belegt	2026-09-16		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
-242332-02	entscheidung	Rat (Entscheidung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
-242332-02	beratung	Ausschuss für Planen, Bauen und Denkmalschutz (Empfehlung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
-242332-02	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
+242332-02	beratung	Ausschuss für Planen, Bauen und Denkmalschutz (Empfehlung)	belegt	2026-11-17	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
+242332-02	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)	belegt	2026-11-25	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
+242332-02	entscheidung	Rat (Entscheidung)	belegt	2026-12-10	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029185	ungeprüft
 260745-02 ST	initiierung	Stellungnahme der Verwaltung	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029126	ungeprüft
 260745-02 ST	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 260745-02 ST	veroeffentlichung	Datum der Vorlage	belegt	2026-09-07		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029126	ungeprüft

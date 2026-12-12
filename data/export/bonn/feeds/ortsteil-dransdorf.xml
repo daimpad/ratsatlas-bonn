@@ -3,11 +3,35 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-dransdorf</id>
 <title>Ratsatlas Bonn – Dransdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Dransdorf</subtitle>
-<updated>2026-11-12T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-dransdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029899#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 261700-02 ST Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#261700-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029899"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029899#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
+<title>Ausschuss für Finanzen, Beteiligungen und Vergabe: „ohne Votum“ – 261700-02 ST Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#261700-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029899"/>
+<summary>Kenntnisnahme am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029899#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
+<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „zur Kenntnis genommen“ – 261700-02 ST Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#261700-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029899"/>
+<summary>Kenntnisnahme am 2026-11-25; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030320#vorlage</id>
 <title>Neue Vorlage 262084-01 ST: CDU/SPD-Bezirksfraktion-Antrag: Zuschüsse an Vereine und Schulen noch in 2026 vollständig auszahlen</title>
@@ -22,7 +46,7 @@
 <updated>2026-11-04T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#261700-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029899"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zur Gebührenkalkulation für Friedhöfe 2027 und beantwortet Fragen von Bestattungsunternehmen. Sie erklärt, dass die Gebühr für Bestattungen durch private Unternehmen von 94,79 Euro auf 323,61 Euro steigt und gärtnerbetreute Grabfelder teilweise um bis zu 166 Prozent teurer werden. Die Verwaltung weist darauf hin, dass Quersubventionierungen rechtlich nicht zulässig sind.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zur Gebührenkalkulation für Friedhöfe 2027 und beantwortet Fragen von Bestattungsunternehmen. Sie erklärt, dass die Gebühr für Bestattungen durch private Unternehmen von 94,79 Euro auf 323,61 Euro steigt und gärtnerbetreute Grabfelder teilweise um bis zu 166 Prozent teurer werden. Die Verwaltung weist darauf hin, dass Quersubventionierungen rechtlich nicht zulässig sind.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029806#vorlage</id>
@@ -783,29 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#260145"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025351"/>
 <summary>Beschlussvorlage · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung schlägt vor, die Friedhofssatzung und die Gebührenordnung für 2026 zu ändern. Neu eingeführt werden pflegefreie Urnenwahlgräber für 140,87 Euro jährlich und Bestattungsbäume für 196,25 Euro jährlich. Außerdem werden die Gebühren für Kolumbarien korrigiert und der Friedhain auf weitere Friedhöfe ausgeweitet.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025464#vorlage</id>
-<title>Neue Vorlage 253211-02 ST: Grüne-Große Anfrage: Baum-Ersatzpflanzungen am Vorgebirgsbahnweg in Dransdorf</title>
-<updated>2026-02-18T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#253211-02%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025464"/>
-<summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung informiert über Baum-Ersatzpflanzungen am Vorgebirgsbahnweg in Dransdorf. Auf dem Privatgrundstück mit dem Parkplatz von Aldi, Rossmann und Edeka wurden im Dezember Ersatzpflanzungen vorgenommen. Die Stadtwerke Bonn haben einen abgestorbenen Baum gefällt und werden kurzfristig einen Ersatz pflanzen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025166#vorlage</id>
-<title>Neue Vorlage 253847-03 ST: Änderungsantrag - BSW/SBI: 3. Satzung zur Änderung der Satzung über das Friedhofs- und Begräbniswesen der Bundesstadt Bonn</title>
-<updated>2026-02-09T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#253847-03%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025166"/>
-<summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Änderungsantrag der BSW/SBI zur Friedhofssatzung Stellung. Die Festschreibung muslimischer Grabfelder in der Satzung würde laut Verwaltung künftige Entwicklungsplanungen einschränken. Neue muslimische Grabfelder sind auf den Friedhöfen Om Berg und Dransdorf für 2026 geplant.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2024958#beratung-2026-02-05-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 254071 Sachstandsinformation: Errichtung von 21 Parzellen an der Kleingartenanlage Alfterer Straße – Sanierung und Erweiterung Tierheim Bonn</title>
-<updated>2026-02-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:dransdorf#254071"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2024958"/>
-<summary>Aktuelle Informationen der Verwaltung am 2026-02-05; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>
