@@ -3,11 +3,27 @@
 <id>tag:allris-bonn,2026:feed/ohne-2026</id>
 <title>Ratsatlas Bonn – stadtweit / ohne Ortsbezug 2026</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: stadtweit / ohne Ortsbezug 2026</subtitle>
-<updated>2026-12-13T00:00:00Z</updated>
+<updated>2026-12-14T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ohne-2026.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030997#vorlage</id>
+<title>Neue Vorlage 261930-01 AA: Ergänzungsantrag CDU/SPD/FDP: Flächennutzungsplan der Bundesstadt Bonn hier: Absicht zur Neuaufstellung des Flächennutzungsplans inkl. Prozessvorschlag Antrag zur Vorlage 261930</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261930-01%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030997"/>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030990#vorlage</id>
+<title>Neue Vorlage 261982-02 DA: BBB-Dringlichkeitsantrag: Beratungsleistungen an der Oper Bonn Antrag zur Vorlage 261982</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261982-02%20DA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030990"/>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030925#vorlage</id>
 <title>Neue Vorlage 262208-02 ST: Prüfung einer kostenlosen und getrennten Sammelmöglichkeit für 3D-Druck-Abfälle (PLA und PETG) an einem Wertstoffhof der bonnorange AöR; hier: ergänzende Stellungnahme zu Nachfrage</title>
@@ -665,6 +681,14 @@
 <summary>Kenntnisnahme am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028958#beratung-2026-12-08-Bezirksvertretung%20Hardtberg</id>
+<title>Bezirksvertretung Hardtberg: „vertagt - mit Protokollnotiz“ – 211958-07 BBB-Antrag: Regulierung des E-Scooter Verkehrs in Bonn</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#211958-07"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028958"/>
+<summary>Anhörung am 2026-12-08; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030903#vorlage</id>
 <title>Neue Vorlage 261771-01: Stand der Bestandsbewertung öffentlicher Toilettenanlagen in Bonn</title>
 <updated>2026-12-07T00:00:00Z</updated>
@@ -783,29 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262325"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030859"/>
 <summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die CDU-Fraktion stellt der Verwaltung eine große Anfrage zu Luftbelastungen durch Holzöfen und gewerbliche Küchen in Bonn. Sie will wissen, wie viele verbotene Öfen noch laufen, wie mit Beschwerden umgegangen wird und wie Bäckereien in Wohngebieten kontrolliert werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030850#vorlage</id>
-<title>Neue Vorlage 262318: Bürgerantrag: Antrag auf Untersuchung möglicher Schadstoffbelastungen im Boden sowie Regelungen zur Entsorgung schadstoffhaltiger Materialien im Plangebiet</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262318"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030850"/>
-<summary>Anregungen und Beschwerden · federführend: 01-3 Protokoll, Repräsentation und Bürger-Büro · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030831#vorlage</id>
-<title>Neue Vorlage 262226-01 ST: Stellungnahme der Verwaltung zur Große Anfrage der Grünen Ratsfraktion zur Beteiligung der Stadt Bonn am Landesförderprogramm 1000 coole Schulen und 1000 coole Kitas</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262226-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030831"/>
-<summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung der Stadt Bonn nimmt Stellung zur Anfrage der Grünen Ratsfraktion zum Landesförderprogramm „1000 coole Schulen und 1000 coole Kitas“. Sie bereitet Anträge für geplante Baumaßnahmen an Schulgebäuden und Kitas vor, um das Mindestvolumen von 50.000 Euro zu erreichen, und prüft einen Sammelantrag für mehrere Einrichtungen. Konkrete Förderbeträge sind derzeit nicht abschätzbar.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030828#beratung-2026-12-03-Hauptausschuss</id>
-<title>Hauptausschuss: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 261520-01 AA BBB-Änderungsantrag zur Vorlage 261520 "28. Satzung zur Änderung der Hauptsatzung der Bundesstadt Bonn"</title>
-<updated>2026-12-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261520-01%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030828"/>
-<summary>Empfehlung am 2026-12-03; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 </feed>

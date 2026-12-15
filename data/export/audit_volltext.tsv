@@ -12618,6 +12618,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242027-01	verortet	Hauptteil	volltext_ortsteil_name	Heiderhof	Heiderhof	niedrig	1
 242027-01	verortet	Hauptteil	volltext_ortsteil_name	Röttgen	Röttgen	niedrig	1
 242027-01	verortet	Hauptteil	volltext_ortsteil_name	Rüngsdorf	Rüngsdorf	niedrig	1
+242029	verortet	Hauptteil	volltext_strasse+hausnummer	Koblenzer Straße	Alt-Godesberg	mittel	1
 242031	kein Ort						
 242032	kein Ort						
 242034	kein Ort						
@@ -16761,6 +16762,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261929	kein Ort						
 261929-01 AA	kein Ort						
 261930	kein Ort						
+261930-01 AA	kein Ort						
 261931	kein Ort						
 261931-01 ST	verortet	Hauptteil	volltext_strasse	Quantiusstraße	Bonn-Zentrum	niedrig	1
 261931-01 ST	verortet	Hauptteil	volltext_strasse	Quantiusstraße	Weststadt	niedrig	1
@@ -16807,6 +16809,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261978	Titel ohne gemeinsamen Ort, nicht verortet						
 261982	kein Ort						
 261982-01 ST	kein Ort						
+261982-02 DA	kein Ort						
 261984	Titel ohne gemeinsamen Ort, nicht verortet						
 261988	kein Ort						
 261988-03 ST	kein Ort						
@@ -17073,6 +17076,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262325	kein Ort						
 262327	kein Ort						
 262344	verortet	Hauptteil	volltext_ortsteil_name	Pennenfeld	Pennenfeld	niedrig	1
+262345	kein Ort						
 262347	verortet	Hauptteil	volltext_strasse	Sandkaule	Bonn-Zentrum	niedrig	1
 262347	verortet	Hauptteil	volltext_strasse+kreuzung	Hermannstraße	Beuel-Mitte	niedrig	1
 262347	verortet	Hauptteil	volltext_strasse+kreuzung	Konrad-Adenauer-Platz	Beuel-Mitte	mittel	2
