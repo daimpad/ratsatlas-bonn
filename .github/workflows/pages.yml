@@ -496,6 +496,14 @@ jobs:
           if gh release view "daten-$V" --repo "${{ github.repository }}" > /dev/null 2>&1; then
             echo "::notice::Release daten-$V gibt es schon"; exit 0
           fi
+          # Ein neuer Tag auf einen Stand, dessen Workflows von main abweichen, braucht das Recht „workflows“, das
+          # GITHUB_TOKEN nicht hat (16.12.2026: Merge mit Änderung an live.yml während des Laufs → HTTP 403)
+          geaendert=$(gh api "repos/${{ github.repository }}/compare/${GITHUB_SHA}...main" \
+            --jq '[.files[]?.filename | select(startswith(".github/workflows/"))] | join(", ")')
+          if [ -n "$geaendert" ]; then
+            echo "::error::Workflows auf main seit dem Start des Laufs geändert ($geaendert): Ein Tag auf den Stand des Laufs ist mit GITHUB_TOKEN nicht möglich. Datenversion auf Knopfdruck neu anlegen (pages.yml, Eingabe datenversion)."
+            exit 1
+          fi
           gh release create "daten-$V" --repo "${{ github.repository }}" --target "$GITHUB_SHA" --latest=false \
             --title "Datenversion $V" --notes-file notiz.md "ratsatlas-bonn-daten-$V.zip" "dcat-$V.jsonld"
 
