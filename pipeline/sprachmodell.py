@@ -4,6 +4,7 @@ Anbieter: Umgebungsvariable SPRACHMODELL („mistral“, Standard, oder „anthr
 ANTHROPIC_API_KEY (Secrets im Workflow). Ohne Schlüssel liefert `schluessel()` None und es wird nichts angefragt.
 """
 import csv
+import hashlib
 import json
 import os
 import re
@@ -94,16 +95,87 @@ def json_aus(text):
         return None
 
 
+# Preise in USD je Million Tokens (Eingabe, Ausgabe), nur für die Schätzung im Laufprotokoll. Die Angaben zu Mistral
+# Large widersprachen sich am 16.12.2026 (Preisseite 0,50/1,50, Dokumentation 0,70/2,10, Übersicht von Puter 1,36/4,18);
+# eingetragen ist die obere Angabe, damit die Schätzung die Kosten eher über- als unterschätzt. Für Modelle ohne
+# Eintrag bleibt die Spalte leer. Abweichende Preise über SPRACHMODELL_PREISE („modell=ein/aus;…“).
+PREISE = {"mistral-large-latest": (1.36, 4.18)}
+PROTOKOLL_SPALTEN = ["zeitpunkt", "schritt", "modell", "anfragen", "eingabe_tokens", "ausgabe_tokens", "fehler",
+                     "kosten_usd_schaetzung"]
+
+
+def preise():
+    p = dict(PREISE)
+    for teil in filter(None, os.environ.get("SPRACHMODELL_PREISE", "").split(";")):
+        modell, _, werte = teil.partition("=")
+        ein, _, aus = werte.partition("/")
+        try:
+            p[modell.strip()] = (float(ein), float(aus))
+        except ValueError:
+            pass
+    return p
+
+
+def kosten(modell, ein, aus):
+    """Geschätzte Kosten in USD (zwei Nachkommastellen als Text) oder "" ohne Preisangabe für das Modell."""
+    preis = preise().get(modell)
+    if not preis:
+        return ""
+    return f"{(ein * preis[0] + aus * preis[1]) / 1_000_000:.2f}"
+
+
+def kennung(praefix, anweisung, einstellungen):
+    """Kennung einer Anweisung (nach dem Vorbild der Prompt-Fassungen von Tractanda): SHA-256 über Wortlaut und
+    Einstellungen der Anfrage (Modellname, Temperatur, Längengrenze, Denkaufwand …), die ersten 12 Zeichen. Gleicher
+    Wortlaut mit anderen Einstellungen ergibt eine andere Kennung."""
+    roh = json.dumps({"anweisung": anweisung, "einstellungen": einstellungen}, sort_keys=True, ensure_ascii=False)
+    return f"{praefix}-{hashlib.sha256(roh.encode('utf-8')).hexdigest()[:12]}"
+
+
+def anweisung_ablegen(verzeichnis, kennung_, schritt, anweisung, einstellungen):
+    """Wortlaut und Einstellungen einer Kennung einmal unter anweisungen/<kennung>.md ablegen (Branch kurzfassungen,
+    öffentlich). Eine vorhandene Datei wird nie geändert: dieselbe Kennung steht für denselben Wortlaut."""
+    path = os.path.join(verzeichnis, "anweisungen", f"{kennung_}.md")
+    if os.path.exists(path):
+        return False
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tag = datetime.now(timezone.utc).date().isoformat()
+    text = (f"# Anweisung {kennung_}\n\nSchritt: {schritt} · zuerst verwendet am {tag}\n\n"
+            "Die Kennung ist SHA-256 über Wortlaut und Einstellungen (JSON mit sortierten Schlüsseln, "
+            "`pipeline/sprachmodell.kennung`), die ersten 12 Zeichen. Diese Datei wird nicht geändert.\n\n"
+            "## Einstellungen\n\n```json\n" + json.dumps(einstellungen, sort_keys=True, ensure_ascii=False, indent=2)
+            + "\n```\n\n## Wortlaut\n\n```text\n" + anweisung + "\n```\n")
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(tmp, path)
+    return True
+
+
 def protokoll(verzeichnis, schritt, modell, anfragen, tokens, fehler=0):
     """Eine Zeile je Lauf mit Anfragen in laeufe.tsv (Branch kurzfassungen): Zeitpunkt, Schritt, Modell, Anfragen,
-    Tokens, Fehler – zur Abschätzung der Kosten."""
+    Tokens, Fehler und geschätzte Kosten (PREISE). Eine Datei mit dem früheren Kopf ohne Kostenspalte wird einmal
+    ergänzt; frühere Zeilen bleiben ohne Schätzung."""
     if not anfragen:
         return
     path = os.path.join(verzeichnis, "laeufe.tsv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            zeilen = f.read().splitlines()
+        if zeilen and zeilen[0].split("\t") != PROTOKOLL_SPALTEN:
+            alt = zeilen[0].split("\t")
+            if alt == PROTOKOLL_SPALTEN[:len(alt)]:
+                fehlend = len(PROTOKOLL_SPALTEN) - len(alt)
+                zeilen = ["\t".join(PROTOKOLL_SPALTEN)] + [z + "\t" * fehlend for z in zeilen[1:]]
+                tmp = path + ".tmp"
+                with open(tmp, "w", encoding="utf-8") as f:
+                    f.write("\n".join(zeilen) + "\n")
+                os.replace(tmp, path)
     neu = not os.path.exists(path)
+    ein, aus = tokens.get("ein", 0), tokens.get("aus", 0)
     with open(path, "a", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         if neu:
-            w.writerow(["zeitpunkt", "schritt", "modell", "anfragen", "eingabe_tokens", "ausgabe_tokens", "fehler"])
+            w.writerow(PROTOKOLL_SPALTEN)
         w.writerow([datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), schritt, modell, anfragen,
-                    tokens.get("ein", 0), tokens.get("aus", 0), fehler])
+                    ein, aus, fehler, kosten(modell, ein, aus)])

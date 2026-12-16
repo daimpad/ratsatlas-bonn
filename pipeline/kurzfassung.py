@@ -33,6 +33,11 @@ FASSUNG = 7   # 7: Anweisung der Fassung 5 ohne Gegenlesen (Vorprüfung v7 der F
 # 3: ohne Überschrift, Absender im ersten Satz, Kosten nur laut Text (Vorprüfung v2); 4: Fragen von
 #               Anfragen nur wie gestellt, Gremium und Fraktion nur laut Text (Vorprüfung v4: 20/10/0); 5: Rolle im
 #               Verfahren (Kenntnisnahme), keine erschlossenen Fragen oder Ursachen, Ebene einer Zahl (Vorprüfung v5: 23/7/0)
+# Prüfsumme des Wortlauts von ANWEISUNG (sha256, 12 Zeichen). Ein Test vergleicht sie mit dem Text: Ändert sich der
+# Wortlaut, muss FASSUNG erhöht und die Prüfsumme neu eingetragen werden (nach dem Vorbild der unveränderlichen
+# Prompt-Fassungen von Tractanda; 16.12.2026). Jede Kurzfassung trägt außerdem die Kennung der Anfrage (`anweisung`:
+# Wortlaut und Einstellungen, sprachmodell.kennung), deren Wortlaut im Branch unter anweisungen/ liegt.
+WORTLAUT = "15dd06d557d1"
 GEGENLESEN_AKTIV = False   # Fassung 6: kein messbarer Gewinn, daher abgeschaltet; die Funktion bleibt für Versuche
 MAX_JE_LAUF = int(os.environ.get("KURZFASSUNG_MAX", "50"))   # zuerst klein, um Kosten und Güte zu messen
 MAX_ZEICHEN = 12000
@@ -68,6 +73,12 @@ ZEITLIMIT = 300    # Sekunden je Anfrage; eine Anfrage, die so lange braucht, wi
 # Nach Ablauf des Budgets endet der Lauf geordnet mit einem Hinweis; die übrigen Vorlagen folgen im nächsten Lauf.
 # 95 Minuten lassen einer letzten langsamen Anfrage Raum bis zur Grenze des Schritts.
 ZEITBUDGET = 60 * float(os.environ.get("KURZFASSUNG_MINUTEN", "95"))
+# Kostendeckel je Lauf (16.12.2026, Entscheidung des Auftraggebers): höchstens so viele Eingabe- und Ausgabe-Tokens
+# (Denkschritte zählen zur Ausgabe). Geprüft wird vor jeder Anfrage; die letzte Anfrage kann die Grenze um ihre eigene
+# Länge überschreiten (höchstens MAX_TOKENS). Danach endet der Lauf geordnet wie beim Zeitbudget. Zum Vergleich: der
+# größte Lauf im Dezember 2026 brauchte 0,47 Mio. Eingabe- und 0,69 Mio. Ausgabe-Tokens.
+MAX_EINGABE = int(os.environ.get("KURZFASSUNG_MAX_EINGABE", "1000000"))
+MAX_AUSGABE = int(os.environ.get("KURZFASSUNG_MAX_AUSGABE", "1000000"))
 DENKAUFWAND = "low"
 MAX_WOERTER = 90   # ab Modellstand 2: die frühere Grenze von 220 Tokens begrenzte auch die Länge der Kurzfassung
 _ohne_denkaufwand = False
@@ -278,6 +289,22 @@ def pruefe(kurz, text, titel=""):
     return None
 
 
+def einstellungen(claude=False):
+    """Einstellungen der Anfrage, die mit dem Wortlaut die Kennung bilden (wie tatsächlich gesendet)."""
+    if claude:
+        return {"anbieter": "anthropic", "modell": MODELL_CLAUDE, "max_tokens": MAX_TOKENS, "effort": AUFWAND_CLAUDE}
+    e = {"anbieter": "mistral", "modell": MODELL, "temperature": 0.2, "max_tokens": MAX_TOKENS}
+    if not _ohne_denkaufwand:
+        e["reasoning_effort"] = DENKAUFWAND
+    if GEGENLESEN_AKTIV:
+        e["gegenlesen"] = GEGENLESEN
+    return e
+
+
+def kennung(claude=False):
+    return sprachmodell.kennung("kf", ANWEISUNG, einstellungen(claude))
+
+
 def _anfrage(titel, text, schluessel, tries=4, system=ANWEISUNG, zusatz=""):
     global _ohne_denkaufwand
     koerper = {"model": MODELL, "temperature": 0.2, "max_tokens": MAX_TOKENS, "messages": [
@@ -290,7 +317,7 @@ def _anfrage(titel, text, schluessel, tries=4, system=ANWEISUNG, zusatz=""):
         try:
             with urllib.request.urlopen(req, timeout=ZEITLIMIT) as r:
                 d = json.load(r)
-            return sprachmodell.antworttext(d), d.get("usage") or {}
+            return sprachmodell.antworttext(d), {**(d.get("usage") or {}), "anweisung": kennung()}
         except (sprachmodell.AntwortFormat, TimeoutError):   # ohne Text oder zu langsam: Wiederholen hilft nicht
             raise
         except urllib.error.HTTPError as e:
@@ -322,7 +349,8 @@ def _anfrage_claude(titel, text, schluessel, system=ANWEISUNG):
     if r.stop_reason != "end_turn" or not kurz:
         raise sprachmodell.AntwortFormat(f"Antwort ohne verwertbaren Text (Modell laut Antwort: {r.model}; "
                                          f"Ende: {r.stop_reason})")
-    return kurz, {"prompt_tokens": r.usage.input_tokens, "completion_tokens": r.usage.output_tokens}
+    return kurz, {"prompt_tokens": r.usage.input_tokens, "completion_tokens": r.usage.output_tokens,
+                  "anweisung": kennung(claude=True)}
 
 
 def _status(e):
@@ -419,7 +447,8 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
                 print(f"::notice::Kurzfassungen: Stichprobe zum Modellstand {stand} ({modell}) liegt vor ({len(neue())}); "
                       "keine weiteren Anfragen bis zur Prüfung durch den Auftraggeber")
         tokens = [0, 0]
-        lauf = {"gesendet": 0, "beantwortet": 0, "gescheitert": 0, "abbruch": None, "max_aus": 0, "frist": frist}
+        lauf = {"gesendet": 0, "beantwortet": 0, "gescheitert": 0, "abbruch": None, "max_aus": 0, "frist": frist,
+                "verbraucht": verbraucht}
         try:
             _erzeugen_alle(todo, texts, have, base, key, anfrage, gegenlesen, tokens, lauf, stand, modell)
         finally:   # bricht der Lauf ab (Zeitgrenze, Fehler), bleibt das Erzeugte erhalten
@@ -442,8 +471,9 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
         return lauf, probe
 
     frist = time.monotonic() + ZEITBUDGET   # gilt für den ganzen Lauf, auch einen Ausweichweg
+    verbraucht = [0, 0]   # Eingabe- und Ausgabe-Tokens des ganzen Laufs (Kostendeckel), auch eines Ausweichwegs
     lauf, probe = lauf_mit(MODELLSTAND, MODELL, schluessel, anfrage)
-    ohne = bool(lauf["abbruch"]) and not lauf["beantwortet"]
+    ohne = bool(lauf["abbruch"]) and not lauf["beantwortet"] and not lauf.get("deckel")
     if ohne and AUSWEICHSTAND and AUSWEICHSTAND != MODELLSTAND and AUSWEICHSTAND not in MODELLSTAND_FREIGEGEBEN:
         # Ausweichweg: die Stichprobe mit Claude entsteht, sobald ein Lauf mit Mistral ganz ohne Antwort bleibt, auch
         # im Regelbetrieb; der Ausfall selbst wird unten weiter gemeldet
@@ -467,7 +497,11 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
         rat = ("der Anbieter antwortet ohne Text; Längengrenze (MAX_TOKENS) und Modell prüfen" if lauf.get("form")
                else "Konto und Schlüssel beim Anbieter prüfen")
         raise SystemExit(f"Kurzfassungen: Lauf ohne Ergebnis beendet ({lauf['abbruch']}); {rat}.")
-    if lauf.get("zeit"):
+    if lauf.get("deckel"):
+        print(f"::notice::Kurzfassungen: Kostendeckel erreicht ({verbraucht[0]} Eingabe-, {verbraucht[1]} Ausgabe-Tokens; "
+              f"Grenzen {MAX_EINGABE} und {MAX_AUSGABE}) nach {lauf['beantwortet']} beantworteten Anfragen; "
+              "die übrigen folgen im nächsten Lauf")
+    elif lauf.get("zeit"):
         print(f"::notice::Kurzfassungen: Zeitbudget von {ZEITBUDGET / 60:.0f} Minuten erreicht nach "
               f"{lauf['beantwortet']} beantworteten Anfragen; die übrigen folgen im nächsten Lauf")
     elif lauf["abbruch"]:
@@ -484,6 +518,11 @@ def _erzeugen_alle(todo, texts, have, base, schluessel, anfrage, gegenlesen, tok
         if lauf.get("frist") is not None and time.monotonic() >= lauf["frist"]:
             print(f"  Zeitbudget erreicht nach {i - 1} von {len(todo)} geplanten Anfragen", flush=True)
             lauf["abbruch"], lauf["zeit"] = "Zeitbudget erreicht", True
+            return
+        verbraucht = lauf.get("verbraucht") or tokens
+        if verbraucht[0] >= MAX_EINGABE or verbraucht[1] >= MAX_AUSGABE:
+            print(f"  Kostendeckel erreicht nach {i - 1} von {len(todo)} geplanten Anfragen", flush=True)
+            lauf["abbruch"], lauf["deckel"] = "Kostendeckel erreicht", True
             return
         main, _ = volltext.clean(texts[uri]["text"])
         main = re.sub(r"\s+", " ", main).strip()[:MAX_ZEICHEN]
@@ -521,13 +560,25 @@ def _erzeugen_alle(todo, texts, have, base, schluessel, anfrage, gegenlesen, tok
         lauf["beantwortet"] += 1
         tokens[0] += usage.get("prompt_tokens", 0)
         tokens[1] += usage.get("completion_tokens", 0)
+        if lauf.get("verbraucht") is not None:
+            lauf["verbraucht"][0] += usage.get("prompt_tokens", 0)
+            lauf["verbraucht"][1] += usage.get("completion_tokens", 0)
         lauf["max_aus"] = max(lauf.get("max_aus", 0), usage.get("completion_tokens", 0))
+        # Kennung der ersten Anfrage (ein Gegenlesen ist über die Einstellungen in ihr enthalten)
+        anweisung = usage.get("anweisung") or kennung(claude=modell == MODELL_CLAUDE)
+        if anweisung not in lauf.setdefault("anweisungen", set()):
+            lauf["anweisungen"].add(anweisung)
+            sprachmodell.anweisung_ablegen(base, anweisung, "kurzfassungen", ANWEISUNG,
+                                           einstellungen(claude=modell == MODELL_CLAUDE))
         geaendert = False
         if gegenlesen and kurz:
             try:
                 neu, usage = gegenlesen(titel, main, kurz, schluessel)
                 tokens[0] += usage.get("prompt_tokens", 0)
                 tokens[1] += usage.get("completion_tokens", 0)
+                if lauf.get("verbraucht") is not None:
+                    lauf["verbraucht"][0] += usage.get("prompt_tokens", 0)
+                    lauf["verbraucht"][1] += usage.get("completion_tokens", 0)
                 neu = ohne_kostensatz(glaetten(neu), main)
                 if len(_woerter(neu)) >= 8:   # leere oder abgebrochene Antwort: erste Fassung bleibt
                     geaendert, kurz = neu != kurz, neu
@@ -538,6 +589,7 @@ def _erzeugen_alle(todo, texts, have, base, schluessel, anfrage, gegenlesen, tok
             grund = f"zu lang (mehr als {MAX_WOERTER} Wörter)"
         have[sha] = {"sha": sha, "datei": uri, "drucksache": p["reference"],
                      **_ergebnis(kurz, grund), "modell": modell, "modellstand": stand, "fassung": FASSUNG,
+                     "anweisung": anweisung,
                      "gegengelesen": bool(gegenlesen), "beim_gegenlesen_geaendert": geaendert,
                      "erzeugt": datetime.now(timezone.utc).date().isoformat()}
         time.sleep(0.5)
@@ -580,7 +632,8 @@ def fuer_seite(verzeichnis=None):
         return {}
     # Hausnummern auch hier prüfen: die übrigen Prüfungen laufen nur beim Erzeugen (mit Schlüssel). Geprüft wird der
     # geglättete Text, der erscheint („Straße **12**“ wird erst durch das Glätten zu „Straße 12“).
-    return {r["drucksache"]: {"text": glaetten(r["kurzfassung"]), "modell": r["modell"], "erzeugt": r["erzeugt"]}
+    return {r["drucksache"]: {"text": glaetten(r["kurzfassung"]), "modell": r["modell"], "erzeugt": r["erzeugt"],
+                              "fassung": r.get("fassung", 1), "anweisung": r.get("anweisung")}
             for r in laden(verzeichnis).values()
             if r["kurzfassung"] and r.get("fassung", 1) == FASSUNG and not hausnummer(glaetten(r["kurzfassung"]))
             and r.get("modellstand", 1) in MODELLSTAND_FREIGEGEBEN}

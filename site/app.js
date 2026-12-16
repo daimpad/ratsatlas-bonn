@@ -1800,6 +1800,15 @@
     const q = new URLSearchParams({ template: "verortung.yml", title: `Verortung prüfen: ${p.reference}`, drucksache: p.reference, titel: p.name, gebiet: area.name });
     return `${REPO}/issues/new?${q}`;
   }
+  // Kennung der Anweisung an das Sprachmodell (16.12.2026): Wortlaut und Einstellungen im Branch kurzfassungen
+  const kurzHerkunft = (k) => {
+    const am = k.erzeugt ? ` am ${esc(fmtDate(k.erzeugt))}` : "";
+    if (/^kf-[0-9a-f]{12}$/.test(k.anweisung || "")) {
+      return `Erzeugt${am} mit der Anweisung ${link(`${REPO}/blob/kurzfassungen/anweisungen/${k.anweisung}.md`, k.anweisung)}. `
+        + "Die Kennung steht für Wortlaut und Einstellungen der Anfrage; ändert sich ein Wort, entsteht eine neue Kennung.";
+    }
+    return `Erzeugt${am}, vor Einführung der Kennung der Anweisung (16.12.2026); verzeichnet ist dafür nur die Fassung der Anweisung.`;
+  };
   const link = (url, text, cls) => { const u = safeUrl(url); return u ? `<a ${cls ? `class="${cls}" ` : ""}href="${u}" target="_blank" rel="noopener">${text}</a>` : ""; };
   // Bebauungspläne: Geltungsbereiche der Stadt (CC0), erst bei Bedarf geladen
   let plansData = null, planLayer = null;
@@ -2259,7 +2268,8 @@
       <div class="links">${link(p.web, "Original im Ratsinformationssystem", "btn btn-primary")}
         ${link(p.main_file, "Dokument (PDF)", "btn btn-secondary")}</div>
       ${p.kurzfassung ? `<section class="kurz" aria-labelledby="kurz-h"><h4 id="kurz-h">Kurz gesagt</h4><p>${esc(p.kurzfassung.text)}</p>
-        <p class="hint"><span class="derived">KI-Kurzfassung</span> Mit einem Sprachmodell (${esc(p.kurzfassung.modell)}) aus dem Text des Dokuments formuliert, kein Zitat. Einzelheiten können ungenau sein, etwa ob etwas beschlossen oder nur vorgeschlagen ist. Maßgeblich ist das Original.</p></section>` : ""}
+        <p class="hint"><span class="derived">KI-Kurzfassung</span> Mit einem Sprachmodell (${esc(p.kurzfassung.modell)}) aus dem Text des Dokuments formuliert, kein Zitat. Einzelheiten können ungenau sein, etwa ob etwas beschlossen oder nur vorgeschlagen ist. Maßgeblich ist das Original.</p>
+        ${metaAcc("Wie die Kurzfassung entstand", kurzHerkunft(p.kurzfassung))}</section>` : ""}
       <h4>Prozesslinie</h4>
       <ol class="steps">${p.steps.map(stepHtml).join("")}${umsetzungHtml(p)}</ol>
       ${legend()}${glossary(p)}

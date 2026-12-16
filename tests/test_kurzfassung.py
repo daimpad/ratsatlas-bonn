@@ -199,7 +199,10 @@ class KurzfassungTest(unittest.TestCase):
             return io.BytesIO(json.dumps({"choices": [{"message": {"content": "Kurz."}}], "usage": {"completion_tokens": 7}}).encode())
         with mock.patch.object(kurzfassung, "_ohne_denkaufwand", False), \
                 mock.patch.object(kurzfassung.urllib.request, "urlopen", urlopen), mock.patch("builtins.print"):
-            self.assertEqual(kurzfassung._anfrage("Titel", "Text", "k"), ("Kurz.", {"completion_tokens": 7}))
+            # die Kennung nennt die tatsächlich gesendete Anfrage, nach dem Rückfall also ohne Denkaufwand
+            self.assertEqual(kurzfassung._anfrage("Titel", "Text", "k"),
+                             ("Kurz.", {"completion_tokens": 7, "anweisung": kurzfassung.kennung()}))
+            self.assertTrue(kurzfassung._ohne_denkaufwand)
             self.assertEqual(kurzfassung._anfrage("Titel", "Text", "k")[0], "Kurz.")
         self.assertEqual([b.get("reasoning_effort") for b in gesendet], [kurzfassung.DENKAUFWAND, None, None])
         self.assertEqual({b["max_tokens"] for b in gesendet}, {kurzfassung.MAX_TOKENS})
@@ -232,7 +235,7 @@ class KurzfassungTest(unittest.TestCase):
                 self.assertEqual(len(calls), 3)                      # je Lauf eine Anfrage, dann Ende
                 self.assertEqual(kurzfassung.laden(out), {})         # kein Dokument als gescheitert vermerkt
                 zeilen = (out / "laeufe.tsv").read_text().splitlines()
-                self.assertEqual(zeilen[-1].split("\t")[3:], ["1", "0", "0", "1"])   # 1 gesendet, 0 Tokens, 1 Fehler
+                self.assertEqual(zeilen[-1].split("\t")[3:7], ["1", "0", "0", "1"])   # 1 gesendet, 0 Tokens, 1 Fehler
                 fehler[0] = TimeoutError("Netz")                     # Serie gewöhnlicher Fehler
                 calls.clear()
                 with self.assertRaises(SystemExit):
@@ -263,7 +266,7 @@ class KurzfassungTest(unittest.TestCase):
                     mock.patch.object(config, "TEXTE", texte), mock.patch.object(config, "PAPERS", papers):
                 kurzfassung.erzeugen(out, anfrage=anfrage)
             self.assertEqual(sum(1 for r in kurzfassung.laden(out).values() if r["kurzfassung"] == gut), 2)
-            self.assertEqual((out / "laeufe.tsv").read_text().splitlines()[-1].split("\t")[3:], ["3", "20", "10", "1"])
+            self.assertEqual((out / "laeufe.tsv").read_text().splitlines()[-1].split("\t")[3:7], ["3", "20", "10", "1"])
 
     def test_zeitbudget_beendet_den_lauf_geordnet(self):
         # 30.11.2026: 500 Anfragen mit Denkschritten liefen in die Grenze des Schritts; nach dem Budget endet der Lauf
@@ -466,7 +469,8 @@ class ModellstandTest(unittest.TestCase):
                       N(content=teile[:1], stop_reason="end_turn", model="claude-sonnet-5-5", usage=usage)]
         with mock.patch.object(kurzfassung, "_claude", N(messages=Messages())):
             self.assertEqual(kurzfassung._anfrage_claude("Titel", "Text", "k"),
-                             ("Die Kurzfassung.", {"prompt_tokens": 4100, "completion_tokens": 650}))
+                             ("Die Kurzfassung.", {"prompt_tokens": 4100, "completion_tokens": 650,
+                                                   "anweisung": kurzfassung.kennung(claude=True)}))
             for _ in range(3):
                 with self.assertRaises(sprachmodell.AntwortFormat) as f:
                     kurzfassung._anfrage_claude("Titel", "Text", "k")
@@ -514,3 +518,108 @@ class ModellstandTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AnweisungUndKostendeckelTest(unittest.TestCase):
+    """Kennung der Anweisung und Kostendeckel (16.12.2026, nach dem Vorbild von Tractanda)."""
+
+    def setUp(self):
+        p = mock.patch.object(kurzfassung, "MODELLSTAND_FREIGEGEBEN", (1, kurzfassung.MODELLSTAND))
+        p.start()
+        self.addCleanup(p.stop)
+
+    def _quellen(self, d, n):
+        texte, papers = Path(d) / "texte.jsonl", Path(d) / "papers.jsonl"
+        texte.write_text("\n".join(json.dumps({"uri": f"f{i}", "sha": f"s{i}", "text": TEXT}) for i in range(n)))
+        papers.write_text("\n".join(json.dumps({"reference": f"26{i:04d}", "name": f"Spielplatz Nr{i}",
+                                                "paperType": "Antrag", "mainFile": {"id": f"f{i}"}}) for i in range(n)))
+        return texte, papers
+
+    GUT = "Der Spielplatz in Endenich soll neue Geräte und bessere Wege bekommen, bezahlt von der Stadt."
+
+    def test_wortlaut_der_anweisung_ist_festgehalten(self):
+        import hashlib
+        self.assertEqual(hashlib.sha256(kurzfassung.ANWEISUNG.encode("utf-8")).hexdigest()[:12], kurzfassung.WORTLAUT,
+                         "Die Anweisung wurde geändert: FASSUNG erhöhen und WORTLAUT neu eintragen")
+
+    def test_kennung_haengt_an_wortlaut_und_einstellungen(self):
+        k = kurzfassung.kennung()
+        self.assertRegex(k, r"^kf-[0-9a-f]{12}$")
+        self.assertEqual(k, kurzfassung.kennung())   # gleich bei gleichen Angaben
+        with mock.patch.object(kurzfassung, "MAX_TOKENS", 3000):
+            self.assertNotEqual(kurzfassung.kennung(), k)
+        with mock.patch.object(kurzfassung, "_ohne_denkaufwand", True):   # Rückfall ohne Denkaufwand: andere Anfrage
+            self.assertNotEqual(kurzfassung.kennung(), k)
+        with mock.patch.object(kurzfassung, "ANWEISUNG", kurzfassung.ANWEISUNG + " "):
+            self.assertNotEqual(kurzfassung.kennung(), k)
+        self.assertNotEqual(kurzfassung.kennung(claude=True), k)
+
+    def test_kurzfassung_traegt_kennung_und_wortlaut_liegt_ab(self):
+        with tempfile.TemporaryDirectory() as d:
+            texte, papers = self._quellen(d, 3)
+            out = Path(d) / "kurz"
+            with mock.patch.dict(os.environ, {"MISTRAL_API_KEY": "test"}), \
+                    mock.patch.object(config, "TEXTE", texte), mock.patch.object(config, "PAPERS", papers), \
+                    mock.patch.object(kurzfassung.time, "sleep", lambda s: None):
+                kurzfassung.erzeugen(out, anfrage=lambda t, x, k: (self.GUT, {"prompt_tokens": 10, "completion_tokens": 5}))
+            k = kurzfassung.kennung()
+            self.assertEqual({r["anweisung"] for r in kurzfassung.laden(out).values()}, {k})
+            datei = out / "anweisungen" / f"{k}.md"
+            text = datei.read_text(encoding="utf-8")
+            self.assertIn(kurzfassung.ANWEISUNG, text)
+            self.assertIn('"max_tokens": 16000', text)
+            self.assertEqual({v["anweisung"] for v in kurzfassung.fuer_seite(out).values()}, {k})
+            # eine vorhandene Datei wird nie geändert
+            from pipeline import sprachmodell
+            self.assertFalse(sprachmodell.anweisung_ablegen(out, k, "kurzfassungen", "anders", {}))
+            self.assertEqual(datei.read_text(encoding="utf-8"), text)
+
+    def test_kostendeckel_beendet_den_lauf_geordnet(self):
+        with tempfile.TemporaryDirectory() as d:
+            texte, papers = self._quellen(d, 6)
+            out = Path(d) / "kurz"
+            import contextlib, io
+            puffer = io.StringIO()
+            with mock.patch.dict(os.environ, {"MISTRAL_API_KEY": "test"}), \
+                    mock.patch.object(config, "TEXTE", texte), mock.patch.object(config, "PAPERS", papers), \
+                    mock.patch.object(kurzfassung, "MAX_AUSGABE", 1200), \
+                    mock.patch.object(kurzfassung.time, "sleep", lambda s: None), contextlib.redirect_stdout(puffer):
+                kurzfassung.erzeugen(out, anfrage=lambda t, x, k: (self.GUT, {"prompt_tokens": 1000,
+                                                                               "completion_tokens": 500}))
+            # vor jeder Anfrage geprüft: nach 500 und 1000 Tokens weiter, nach 1500 Schluss
+            self.assertEqual(sum(1 for r in kurzfassung.laden(out).values() if r["kurzfassung"]), 3)
+            self.assertIn("::notice::Kurzfassungen: Kostendeckel erreicht", puffer.getvalue())
+            zeile = (out / "laeufe.tsv").read_text().splitlines()
+            self.assertEqual(zeile[0].split("\t")[-1], "kosten_usd_schaetzung")
+            self.assertEqual(zeile[-1].split("\t")[3:], ["3", "3000", "1500", "0", "0.01"])
+
+    def test_deckel_mit_null_ist_kein_ausfall(self):
+        with tempfile.TemporaryDirectory() as d:
+            texte, papers = self._quellen(d, 2)
+            out = Path(d) / "kurz"
+            calls = []
+            with mock.patch.dict(os.environ, {"MISTRAL_API_KEY": "test"}), \
+                    mock.patch.object(config, "TEXTE", texte), mock.patch.object(config, "PAPERS", papers), \
+                    mock.patch.object(kurzfassung, "MAX_EINGABE", 0):
+                kurzfassung.erzeugen(out, anfrage=lambda t, x, k: calls.append(1))   # kein SystemExit
+            self.assertEqual(calls, [])
+
+
+class ProtokollTest(unittest.TestCase):
+    def test_frueherer_kopf_wird_ergaenzt(self):
+        from pipeline import sprachmodell
+        with tempfile.TemporaryDirectory() as d:
+            alt = "\t".join(sprachmodell.PROTOKOLL_SPALTEN[:7])
+            (Path(d) / "laeufe.tsv").write_text(alt + "\n2026-12-01T06:31Z\tkurzfassungen\tm\t1\t2\t3\t0\n")
+            sprachmodell.protokoll(d, "stufe-c", "unbekannt", 1, {"ein": 5, "aus": 6})
+            zeilen = (Path(d) / "laeufe.tsv").read_text().splitlines()
+            self.assertEqual(zeilen[0].split("\t"), sprachmodell.PROTOKOLL_SPALTEN)
+            self.assertEqual(zeilen[1].split("\t")[-1], "")   # frühere Zeilen ohne Schätzung
+            self.assertEqual(zeilen[2].split("\t")[3:], ["1", "5", "6", "0", ""])   # Modell ohne Preis: leer
+
+    def test_kostenschaetzung(self):
+        from pipeline import sprachmodell
+        self.assertEqual(sprachmodell.kosten("mistral-large-latest", 470_000, 690_000), "3.52")
+        with mock.patch.dict(os.environ, {"SPRACHMODELL_PREISE": "mistral-large-latest=0.5/1.5"}):
+            self.assertEqual(sprachmodell.kosten("mistral-large-latest", 470_000, 690_000), "1.27")
+
