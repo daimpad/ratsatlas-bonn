@@ -1,4 +1,12 @@
 drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruefvermerk
+210686	initiierung	Beschlussvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
+210686	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
+210686	beratung	Kulturausschuss (Empfehlung)	belegt	2021-06-08	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
+210686	beratung	Ausschuss für Finanzen, Beteiligungen und Vergabe (Empfehlung)	belegt	2021-06-09	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
+210686	beratung	Betriebsausschuss SGB (Empfehlung)	belegt	2021-06-23	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
+210686	entscheidung	Rat (Entscheidung)	belegt	2021-06-28	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
+210686	veroeffentlichung	Datum der Vorlage	belegt	2026-12-15		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
+210686	vollzug	Umsetzung durch die Verwaltung	unklar				Ob und wann der Beschluss umgesetzt ist, steht in der Beschlusskontrolle; dafür gibt es keine öffentliche Schnittstelle.	ungeprüft
 241829-02	initiierung	Mitteilungsvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030820	ungeprüft
 241829-02	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 241829-02	veroeffentlichung	Datum der Vorlage	belegt	2026-12-07		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2030820	ungeprüft
@@ -2596,14 +2604,6 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 210769	entscheidung	Bezirksvertretung Bonn (Entscheidung)	belegt	2021-06-15	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000706	ungeprüft
 210769	beratung	Ausschuss für Mobilität und Verkehr (Kenntnisnahme)	belegt	2021-08-18	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000706	ungeprüft
 210769	vollzug	Umsetzung durch die Verwaltung	unklar				Ob und wann der Beschluss umgesetzt ist, steht in der Beschlusskontrolle; dafür gibt es keine öffentliche Schnittstelle.	ungeprüft
-210686	initiierung	Beschlussvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
-210686	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
-210686	veroeffentlichung	Datum der Vorlage	belegt	2021-06-07		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
-210686	beratung	Kulturausschuss (Empfehlung)	belegt	2021-06-08	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
-210686	beratung	Ausschuss für Finanzen, Beteiligungen und Vergabe (Empfehlung)	belegt	2021-06-09	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
-210686	beratung	Betriebsausschuss SGB (Empfehlung)	belegt	2021-06-23	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
-210686	entscheidung	Rat (Entscheidung)	belegt	2021-06-28	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2000558	ungeprüft
-210686	vollzug	Umsetzung durch die Verwaltung	unklar				Ob und wann der Beschluss umgesetzt ist, steht in der Beschlusskontrolle; dafür gibt es keine öffentliche Schnittstelle.	ungeprüft
 211040	initiierung	Dringlichkeitsantrag	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2001322	ungeprüft
 211040	beratung	Ausschuss für Mobilität und Verkehr (Empfehlung)	belegt	2021-06-02	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2001322	ungeprüft
 211040	veroeffentlichung	Datum der Vorlage	belegt	2021-06-07		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2001322	ungeprüft

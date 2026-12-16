@@ -1,4 +1,9 @@
 drucksache	zeitdimension	wert	quelle	status	bemerkung
+210686	datum_vorlage	2026-12-15	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
+210686	beratung: Kulturausschuss (Empfehlung)	2021-06-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+210686	beratung: Ausschuss für Finanzen, Beteiligungen und Vergabe (Empfehlung)	2021-06-09	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+210686	beratung: Betriebsausschuss SGB (Empfehlung)	2021-06-23	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+210686	beratung: Rat (Entscheidung)	2021-06-28	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 241829-02	datum_vorlage	2026-12-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241829-02	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 262114-01 ST	datum_vorlage	2026-12-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
@@ -1593,11 +1598,6 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 210769	beratung: Baumkommission (Anhörung)	2021-06-14	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 210769	beratung: Bezirksvertretung Bonn (Entscheidung)	2021-06-15	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 210769	beratung: Ausschuss für Mobilität und Verkehr (Kenntnisnahme)	2021-08-18	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-210686	datum_vorlage	2021-06-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-210686	beratung: Kulturausschuss (Empfehlung)	2021-06-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-210686	beratung: Ausschuss für Finanzen, Beteiligungen und Vergabe (Empfehlung)	2021-06-09	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-210686	beratung: Betriebsausschuss SGB (Empfehlung)	2021-06-23	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-210686	beratung: Rat (Entscheidung)	2021-06-28	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 211040	datum_vorlage	2021-06-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 211040	beratung: Ausschuss für Mobilität und Verkehr (Empfehlung)	2021-06-02	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 211040	beratung: Bezirksvertretung Bonn (Anregung)	2021-06-15	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt

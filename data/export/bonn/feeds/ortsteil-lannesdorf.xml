@@ -3,18 +3,26 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-lannesdorf</id>
 <title>Ratsatlas Bonn – Lannesdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Lannesdorf</subtitle>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-14T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-lannesdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030933#beratung-2026-12-14-Rat</id>
+<title>Rat: „abgelehnt“ – 262238-01 Volt-Dringlichkeitsantrag: Mittelfreigabe Mitmachbudget</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262238-01"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030933"/>
+<summary>Entscheidung am 2026-12-14; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030933#vorlage</id>
 <title>Neue Vorlage 262238-01: Volt-Dringlichkeitsantrag: Mittelfreigabe Mitmachbudget</title>
 <updated>2026-12-09T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#262238-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030933"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt als Dringlichkeitsantrag, dass die Verwaltung die Mittel für acht beschlossene Mitmachbudget-Projekte freigibt. Dazu gehören unter anderem Spielplätze in Pützchen, Beuel, am Ledenhof und im Kurpark sowie ein Projekt für kostenlose Periodenprodukte. Die Entscheidung soll noch in diesem Jahr erfolgen, damit die Projekte 2026 umgesetzt werden können.</summary>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt als Dringlichkeitsantrag, dass die Verwaltung die Mittel für acht beschlossene Mitmachbudget-Projekte freigibt. Dazu gehören unter anderem Spielplätze in Pützchen, Beuel, am Ledenhof und im Kurpark sowie ein Projekt für kostenlose Periodenprodukte. Die Entscheidung soll noch in diesem Jahr erfolgen, damit die Projekte 2026 umgesetzt werden können.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030618#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungen%20und%20Vergabe</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#241869-03%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2022232"/>
 <summary>Stellungnahme der Verwaltung · federführend: 67 Amt für Umwelt und Stadtgrün · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einem Bürgerantrag zum Stadtbaumkonzept für den Floßweg, Im Gries und die Antoniterstraße. Sie erklärt, dass Pflanzungen nach dem Merkblatt DWA-M 162 zwischen Tiefbauamt und Grünamt abgestimmt werden. Bei Leitungen im Wurzelbereich sind Schutzmaßnahmen oder eine Verlegung in eine andere Trasse möglich.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2020921#beratung-2025-06-04-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
-<title>Ausschuss für Umwelt, Klima und Lokale Agenda: „zur Kenntnis genommen“ – 252359 202. Änderung des Flächennutzungsplanes der Bundesstadt Bonn, Stadtbezirk Bad Godesberg, Ortsteil Lannesdorf „Deutschherrenstraße“ Hier: Veröffentlichung aufgrund eines Formfehlers</title>
-<updated>2025-06-04T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:lannesdorf#252359"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2020921"/>
-<summary>Kenntnisnahme am 2025-06-04; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 </feed>

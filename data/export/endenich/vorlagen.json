@@ -43,6 +43,243 @@
  },
  "papers": [
   {
+   "reference": "210686",
+   "name": "Bau und Umzug von Gedenkstätte und NS-Dokumentationszentrum Bonn auf das Gelände des ehemaligen Klosters in Bonn-Endenich",
+   "paper_type": "Beschlussvorlage",
+   "date": "2026-12-15",
+   "amt": "41 Kulturamt",
+   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2000558",
+   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=2025190&OTYP=41",
+   "responsibility": [
+    {
+     "kind": "federfuehrend",
+     "method": "underDirectionOf",
+     "evidence": null,
+     "derived": 0,
+     "label": "41 Kulturamt",
+     "name": "41-0 Verwaltungsabteilung"
+    }
+   ],
+   "originators": [
+    {
+     "actor": "Verwaltung",
+     "actor_type": "Verwaltung",
+     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/242",
+     "method": "paper_type",
+     "evidence": "Beschlussvorlage",
+     "derived": 1
+    }
+   ],
+   "process": [
+    {
+     "position": 0,
+     "role": "Empfehlung",
+     "authoritative": 0,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/503",
+     "gremium": "Ausschuss für Finanzen, Beteiligungen und Vergabe",
+     "meeting": "Sitzung des Ausschusses für Finanzen, Beteiligungen und Vergabe",
+     "start_date": "2021-06-09T16:00:00.000Z",
+     "cancelled": 0,
+     "number": "6.8",
+     "result": "ungeändert beschlossen",
+     "public": 1,
+     "status": "beraten"
+    },
+    {
+     "position": 1,
+     "role": "Entscheidung",
+     "authoritative": 1,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/2000272",
+     "gremium": "Rat",
+     "meeting": "Sitzung des Rates",
+     "start_date": "2021-06-28T16:00:00.000Z",
+     "cancelled": 0,
+     "number": "5.4",
+     "result": "ungeändert beschlossen",
+     "public": 1,
+     "status": "beraten"
+    },
+    {
+     "position": 2,
+     "role": "Empfehlung",
+     "authoritative": 0,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/580",
+     "gremium": "Kulturausschuss",
+     "meeting": "Sitzung des Kulturausschusses",
+     "start_date": "2021-06-08T16:04:00.000Z",
+     "cancelled": 0,
+     "number": "5.3",
+     "result": "ungeändert beschlossen",
+     "public": 1,
+     "status": "beraten"
+    },
+    {
+     "position": 3,
+     "role": "Empfehlung",
+     "authoritative": 0,
+     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/683",
+     "gremium": "Betriebsausschuss SGB",
+     "meeting": "Sitzung des Betriebsausschusses SGB",
+     "start_date": "2021-06-23T16:00:00.000Z",
+     "cancelled": 0,
+     "number": "6.15",
+     "result": "ungeändert beschlossen",
+     "public": 1,
+     "status": "beraten"
+    }
+   ],
+   "superordinated": [],
+   "subordinated": [],
+   "locations": [
+    {
+     "level": "ortsteil",
+     "name": "Endenich",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.070351,
+     "lat": 50.725238,
+     "stage": "B",
+     "method": "ortsteil_name",
+     "confidence": "mittel",
+     "evidence": "Endenich",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
+     "source": "geo-bonn"
+    }
+   ],
+   "plans": [],
+   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
+   "stand": "entschieden",
+   "themes": [
+    {
+     "theme": "bauen",
+     "method": "gremium",
+     "evidence": "Betriebsausschuss SGB",
+     "confidence": "mittel"
+    },
+    {
+     "theme": "kultur",
+     "method": "amt",
+     "evidence": "41 Kulturamt",
+     "confidence": "mittel"
+    },
+    {
+     "theme": "wirtschaft",
+     "method": "gremium",
+     "evidence": "Ausschuss für Finanzen, Beteiligungen und Vergabe",
+     "confidence": "mittel"
+    }
+   ],
+   "parties": [
+    "Verwaltung"
+   ],
+   "steps": [
+    {
+     "typ": "initiierung",
+     "label": "Beschlussvorlage",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
+     "actors": [
+      "Verwaltung"
+     ],
+     "actors_status": "abgeleitet"
+    },
+    {
+     "typ": "vorbereitung",
+     "label": "Verwaltungsinterne Vorbereitung",
+     "status": "nicht_öffentlich",
+     "note": "vorbereitung"
+    },
+    {
+     "typ": "beratung",
+     "label": "Kulturausschuss",
+     "role": "Empfehlung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date": "2021-06-08",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "5.3",
+     "result": "ungeändert beschlossen",
+     "stand": "beraten",
+     "result_source": "oparl-lite",
+     "note": "datum_vor_vorlage"
+    },
+    {
+     "typ": "beratung",
+     "label": "Ausschuss für Finanzen, Beteiligungen und Vergabe",
+     "role": "Empfehlung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date": "2021-06-09",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "6.8",
+     "result": "ungeändert beschlossen",
+     "stand": "beraten",
+     "result_source": "oparl-lite",
+     "note": "datum_vor_vorlage"
+    },
+    {
+     "typ": "beratung",
+     "label": "Betriebsausschuss SGB",
+     "role": "Empfehlung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date": "2021-06-23",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "6.15",
+     "result": "ungeändert beschlossen",
+     "stand": "beraten",
+     "result_source": "oparl-lite",
+     "note": "datum_vor_vorlage"
+    },
+    {
+     "typ": "entscheidung",
+     "label": "Rat",
+     "role": "Entscheidung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date": "2021-06-28",
+     "date_status": "abgeleitet",
+     "date_source": "oparl-lite",
+     "number": "5.4",
+     "result": "ungeändert beschlossen",
+     "stand": "beraten",
+     "result_source": "oparl-lite",
+     "note": "datum_vor_vorlage",
+     "aufzeichnung": "https://www.youtube.com/watch?v=mFJlgJHSNlw"
+    },
+    {
+     "typ": "veroeffentlichung",
+     "label": "Datum der Vorlage",
+     "status": "belegt",
+     "date": "2026-12-15",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
+     "note": "datum"
+    },
+    {
+     "typ": "vollzug",
+     "label": "Umsetzung durch die Verwaltung",
+     "status": "unklar",
+     "note": "vollzug"
+    }
+   ],
+   "soll": {
+    "verfahren": "beschlussvorlage",
+    "sicherheit": "hoch",
+    "grund": "verbindlich entscheidet der Rat",
+    "passung": "passt",
+    "ist": [
+     "aus",
+     "rat"
+    ],
+    "abweichung": []
+   }
+  },
+  {
    "reference": "241829-02",
    "name": "Steinweg Ersatzparkplatz Immenburg",
    "paper_type": "Mitteilungsvorlage",
@@ -1500,9 +1737,9 @@
      "start_date": "2026-12-10T16:00:00.000Z",
      "cancelled": 0,
      "number": "7.3",
-     "result": "",
+     "result": "zur Kenntnis genommen",
      "public": 1,
-     "status": "terminiert"
+     "status": "beraten"
     }
    ],
    "superordinated": [
@@ -1532,7 +1769,7 @@
    ],
    "plans": [],
    "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2030144",
-   "stand": "in Beratung",
+   "stand": "beraten, ohne Entscheidung",
    "themes": [
     {
      "theme": "kultur",
@@ -1595,8 +1832,8 @@
      "date_status": "abgeleitet",
      "date_source": "oparl-lite",
      "number": "7.3",
-     "result": "",
-     "stand": "terminiert",
+     "result": "zur Kenntnis genommen",
+     "stand": "beraten",
      "result_source": "oparl-lite"
     }
    ],
@@ -94434,239 +94671,6 @@
     "text": "Die Verwaltung schlägt vor, den Ausbau der Straßen, Wege und Grünflächen im Baugebiet „Am Vogelsang“ in Endenich zu genehmigen. Zudem soll die Fällung von 117 Bäumen erlaubt werden, für die 122 neue gepflanzt werden.",
     "modell": "mistral-large-latest",
     "erzeugt": "2026-10-25"
-   }
-  },
-  {
-   "reference": "210686",
-   "name": "Bau und Umzug von Gedenkstätte und NS-Dokumentationszentrum Bonn auf das Gelände des ehemaligen Klosters in Bonn-Endenich",
-   "paper_type": "Beschlussvorlage",
-   "date": "2021-06-07",
-   "amt": "41 Kulturamt",
-   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2000558",
-   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=2025190&OTYP=41",
-   "responsibility": [
-    {
-     "kind": "federfuehrend",
-     "method": "underDirectionOf",
-     "evidence": null,
-     "derived": 0,
-     "label": "41 Kulturamt",
-     "name": "41-0 Verwaltungsabteilung"
-    }
-   ],
-   "originators": [
-    {
-     "actor": "Verwaltung",
-     "actor_type": "Verwaltung",
-     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/242",
-     "method": "paper_type",
-     "evidence": "Beschlussvorlage",
-     "derived": 1
-    }
-   ],
-   "process": [
-    {
-     "position": 0,
-     "role": "Empfehlung",
-     "authoritative": 0,
-     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/503",
-     "gremium": "Ausschuss für Finanzen, Beteiligungen und Vergabe",
-     "meeting": "Sitzung des Ausschusses für Finanzen, Beteiligungen und Vergabe",
-     "start_date": "2021-06-09T16:00:00.000Z",
-     "cancelled": 0,
-     "number": "6.8",
-     "result": "ungeändert beschlossen",
-     "public": 1,
-     "status": "beraten"
-    },
-    {
-     "position": 1,
-     "role": "Entscheidung",
-     "authoritative": 1,
-     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/2000272",
-     "gremium": "Rat",
-     "meeting": "Sitzung des Rates",
-     "start_date": "2021-06-28T16:00:00.000Z",
-     "cancelled": 0,
-     "number": "5.4",
-     "result": "ungeändert beschlossen",
-     "public": 1,
-     "status": "beraten"
-    },
-    {
-     "position": 2,
-     "role": "Empfehlung",
-     "authoritative": 0,
-     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/580",
-     "gremium": "Kulturausschuss",
-     "meeting": "Sitzung des Kulturausschusses",
-     "start_date": "2021-06-08T16:04:00.000Z",
-     "cancelled": 0,
-     "number": "5.3",
-     "result": "ungeändert beschlossen",
-     "public": 1,
-     "status": "beraten"
-    },
-    {
-     "position": 3,
-     "role": "Empfehlung",
-     "authoritative": 0,
-     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/683",
-     "gremium": "Betriebsausschuss SGB",
-     "meeting": "Sitzung des Betriebsausschusses SGB",
-     "start_date": "2021-06-23T16:00:00.000Z",
-     "cancelled": 0,
-     "number": "6.15",
-     "result": "ungeändert beschlossen",
-     "public": 1,
-     "status": "beraten"
-    }
-   ],
-   "superordinated": [],
-   "subordinated": [],
-   "locations": [
-    {
-     "level": "ortsteil",
-     "name": "Endenich",
-     "ortsteil": "Endenich",
-     "stadtbezirk": "Bonn",
-     "lon": 7.070351,
-     "lat": 50.725238,
-     "stage": "B",
-     "method": "ortsteil_name",
-     "confidence": "mittel",
-     "evidence": "Endenich",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
-     "source": "geo-bonn"
-    }
-   ],
-   "plans": [],
-   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
-   "stand": "entschieden",
-   "themes": [
-    {
-     "theme": "bauen",
-     "method": "gremium",
-     "evidence": "Betriebsausschuss SGB",
-     "confidence": "mittel"
-    },
-    {
-     "theme": "kultur",
-     "method": "amt",
-     "evidence": "41 Kulturamt",
-     "confidence": "mittel"
-    },
-    {
-     "theme": "wirtschaft",
-     "method": "gremium",
-     "evidence": "Ausschuss für Finanzen, Beteiligungen und Vergabe",
-     "confidence": "mittel"
-    }
-   ],
-   "parties": [
-    "Verwaltung"
-   ],
-   "steps": [
-    {
-     "typ": "initiierung",
-     "label": "Beschlussvorlage",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
-     "actors": [
-      "Verwaltung"
-     ],
-     "actors_status": "abgeleitet"
-    },
-    {
-     "typ": "vorbereitung",
-     "label": "Verwaltungsinterne Vorbereitung",
-     "status": "nicht_öffentlich",
-     "note": "vorbereitung"
-    },
-    {
-     "typ": "veroeffentlichung",
-     "label": "Datum der Vorlage",
-     "status": "belegt",
-     "date": "2021-06-07",
-     "source": "oparl-bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2000558",
-     "note": "datum"
-    },
-    {
-     "typ": "beratung",
-     "label": "Kulturausschuss",
-     "role": "Empfehlung",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date": "2021-06-08",
-     "date_status": "abgeleitet",
-     "date_source": "oparl-lite",
-     "number": "5.3",
-     "result": "ungeändert beschlossen",
-     "stand": "beraten",
-     "result_source": "oparl-lite"
-    },
-    {
-     "typ": "beratung",
-     "label": "Ausschuss für Finanzen, Beteiligungen und Vergabe",
-     "role": "Empfehlung",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date": "2021-06-09",
-     "date_status": "abgeleitet",
-     "date_source": "oparl-lite",
-     "number": "6.8",
-     "result": "ungeändert beschlossen",
-     "stand": "beraten",
-     "result_source": "oparl-lite"
-    },
-    {
-     "typ": "beratung",
-     "label": "Betriebsausschuss SGB",
-     "role": "Empfehlung",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date": "2021-06-23",
-     "date_status": "abgeleitet",
-     "date_source": "oparl-lite",
-     "number": "6.15",
-     "result": "ungeändert beschlossen",
-     "stand": "beraten",
-     "result_source": "oparl-lite"
-    },
-    {
-     "typ": "entscheidung",
-     "label": "Rat",
-     "role": "Entscheidung",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date": "2021-06-28",
-     "date_status": "abgeleitet",
-     "date_source": "oparl-lite",
-     "number": "5.4",
-     "result": "ungeändert beschlossen",
-     "stand": "beraten",
-     "result_source": "oparl-lite",
-     "aufzeichnung": "https://www.youtube.com/watch?v=mFJlgJHSNlw"
-    },
-    {
-     "typ": "vollzug",
-     "label": "Umsetzung durch die Verwaltung",
-     "status": "unklar",
-     "note": "vollzug"
-    }
-   ],
-   "soll": {
-    "verfahren": "beschlussvorlage",
-    "sicherheit": "hoch",
-    "grund": "verbindlich entscheidet der Rat",
-    "passung": "passt",
-    "ist": [
-     "aus",
-     "rat"
-    ],
-    "abweichung": []
    }
   },
   {

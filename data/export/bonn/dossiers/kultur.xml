@@ -3,11 +3,75 @@
 <id>tag:allris-bonn,2026:feed/thema/kultur</id>
 <title>Ratsatlas Bonn – Kunst und Kultur</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Kunst und Kultur (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-15T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/kultur.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/kunst-und-kultur/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031009#vorlage</id>
+<title>Neue Vorlage 262381: CDU Große Anfrage: Externe Beratungsleistungen am Theater Bonn – Kosten, Wirtschaftlichkeit und Transparenz</title>
+<updated>2026-12-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262381"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031009"/>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2000558#vorlage</id>
+<title>Neue Vorlage 210686: Bau und Umzug von Gedenkstätte und NS-Dokumentationszentrum Bonn auf das Gelände des ehemaligen Klosters in Bonn-Endenich</title>
+<updated>2026-12-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#210686"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2000558"/>
+<summary>Beschlussvorlage · federführend: 41 Kulturamt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030990#vorlage</id>
+<title>Neue Vorlage 261982-02 DA: BBB-Dringlichkeitsantrag: Beratungsleistungen an der Oper Bonn Antrag zur Vorlage 261982</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261982-02%20DA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030990"/>
+<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030990#beratung-2026-12-14-Rat</id>
+<title>Rat: „verwiesen - mit Maßgabe“ – 261982-02 DA BBB-Dringlichkeitsantrag: Beratungsleistungen an der Oper Bonn Antrag zur Vorlage 261982</title>
+<updated>2026-12-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261982-02%20DA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030990"/>
+<summary>Entscheidung am 2026-12-14; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030780#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 262244-01 ST Antrag - Grüne: Effizienzprüfung und Kostentransparenz der Ratsausschüsse während der aktuellen Haushaltssperre</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262244-01%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030780"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030719#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 261813-05 ST Mitteilungsvorlage zum Antrag: Änderung der Haushaltssperre</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261813-05%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030719"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030628#beratung-2026-12-10-Rat</id>
+<title>Rat: „erledigt durch Stellungnahme der Verwaltung“ – 262244 Antrag - Grüne: Effizienzprüfung und Kostentransparenz der Ratsausschüsse während der aktuellen Haushaltssperre</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262244"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030628"/>
+<summary>Entscheidung am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030578#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 261813-04 Mitteilungsvorlage zum Antrag: Änderung der Haushaltssperre</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261813-04"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030578"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030311#beratung-2026-12-10-Rat</id>
 <title>Rat: „zur Kenntnis genommen“ – 261982-01 ST BBB-Anfrage: Einsparmöglichkeiten im Betrieb der Oper und des Theaters; hier Beratung durch Dritte</title>
@@ -23,6 +87,14 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262088"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030270"/>
 <summary>Entscheidung am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030144#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 260640-02 Einrichtung eines wissenschaftlichen Beirates für Gedenkstätte und NS-Dokumentationszentrum</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#260640-02"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030144"/>
+<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030047#beratung-2026-12-10-Rat</id>
@@ -46,7 +118,7 @@
 <updated>2026-12-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262244-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030780"/>
-<summary>Stellungnahme der Verwaltung · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag der Grünen Stellung: Sie kann Ausschusssitzungen nicht selbst absagen, sondern nur empfehlen. Pro Sitzung entstehen Kosten von mindestens 3.700 Euro; eine genauere Aufstellung erfolgt nur, wenn der Antrag angenommen wird.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag der Grünen Stellung: Sie kann Ausschusssitzungen nicht selbst absagen, sondern nur empfehlen. Pro Sitzung entstehen Kosten von mindestens 3.700 Euro; eine genauere Aufstellung erfolgt nur, wenn der Antrag angenommen wird.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030746#vorlage</id>
@@ -150,7 +222,7 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#260640-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030144"/>
-<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Kenntnisnahme am 2026-12-01; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030086#beratung-2026-12-01-Ausschuss%20f%C3%BCr%20Wirtschaft%2C%20Liegenschaften%20und%20Arbeit</id>
@@ -198,7 +270,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261813-05%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030719"/>
-<summary>Stellungnahme der Verwaltung · federführend: 20 Stadtkämmerei · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt eine Stellungnahme zum Antrag auf Änderung der Haushaltssperre ab. Als Anlage fügt sie eine tabellarische Übersicht einer verwaltungsweiten Ämterabfrage bei.</summary>
+<summary>Stellungnahme der Verwaltung · federführend: 20 Stadtkämmerei · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt eine Stellungnahme zum Antrag auf Änderung der Haushaltssperre ab. Als Anlage fügt sie eine tabellarische Übersicht einer verwaltungsweiten Ämterabfrage bei.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030665#vorlage</id>
@@ -230,7 +302,7 @@
 <updated>2026-11-26T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261813-04"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030578"/>
-<summary>Aktuelle Informationen der Verwaltung am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+<summary>Aktuelle Informationen der Verwaltung am 2026-11-26; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030309#beratung-2026-11-26-Ausschuss%20f%C3%BCr%20Mobilit%C3%A4t%20und%20Verkehr</id>
@@ -310,7 +382,7 @@
 <updated>2026-11-20T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262244"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030628"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen beantragen, dass die Verwaltung bis zur nächsten Hauptausschusssitzung einen Bericht über Effektivität und Kosten der Ratsausschüsse während der Haushaltssperre vorlegt. Darin sollen Kriterien für Sitzungen, detaillierte Kosten pro Sitzung und Einsparpotenziale dargestellt werden.</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen beantragen, dass die Verwaltung bis zur nächsten Hauptausschusssitzung einen Bericht über Effektivität und Kosten der Ratsausschüsse während der Haushaltssperre vorlegt. Darin sollen Kriterien für Sitzungen, detaillierte Kosten pro Sitzung und Einsparpotenziale dargestellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030603#vorlage</id>
@@ -326,7 +398,7 @@
 <updated>2026-11-19T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261813-04"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030578"/>
-<summary>Mitteilungsvorlage · federführend: 20 Stadtkämmerei · Stand: in Beratung</summary>
+<summary>Mitteilungsvorlage · federführend: 20 Stadtkämmerei · Stand: beraten, ohne Entscheidung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030544#vorlage</id>
@@ -534,7 +606,7 @@
 <updated>2026-11-03T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#260640-02"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030144"/>
-<summary>Mitteilungsvorlage · federführend: 41 Kulturamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit: Der wissenschaftliche Beirat für Gedenkstätte und NS-Dokumentationszentrum hat am 5. Oktober 2026 seine Verfahrensordnung beraten. Diese wurde unverändert beschlossen.</summary>
+<summary>Mitteilungsvorlage · federführend: 41 Kulturamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit: Der wissenschaftliche Beirat für Gedenkstätte und NS-Dokumentationszentrum hat am 5. Oktober 2026 seine Verfahrensordnung beraten. Diese wurde unverändert beschlossen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030132#vorlage</id>
@@ -735,77 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#260640-01"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028992"/>
 <summary>Kenntnisnahme am 2026-10-06; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028986#beratung-2026-10-06-Kulturausschuss</id>
-<title>Kulturausschuss: „geändert beschlossen“ – 261572 N-Vorlage zu DS 1912103 Bürgerantrag: Umbenennung der NS-belasteten Straßennamen</title>
-<updated>2026-10-06T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261572"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028986"/>
-<summary>Empfehlung am 2026-10-06; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025312#beratung-2026-10-06-Kulturausschuss</id>
-<title>Kulturausschuss: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260127 Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften</title>
-<updated>2026-10-06T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025312"/>
-<summary>Empfehlung am 2026-10-06; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029741#vorlage</id>
-<title>Neue Vorlage 261861: Grünen-Antrag: Zukunft des Schauspiels</title>
-<updated>2026-10-05T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261861"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029741"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion beantragt im Kulturausschuss, eine Schließung des Schauspiels am Theater Bonn abzulehnen und am Theater mit Oper und Schauspiel festzuhalten. Sie fordert, den begonnenen Strukturprozess fortzuführen. Die Verwaltung soll in der nächsten Sitzung über den Stand berichten.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029606#vorlage</id>
-<title>Neue Vorlage 261301-01 ST: Stellungnahme der Verwaltung zur GA der Grünen: Zukunft Bonner Bühnen</title>
-<updated>2026-10-01T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261301-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029606"/>
-<summary>Stellungnahme der Verwaltung · federführend: Dezernat IV · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der Grünen zu den Bonner Bühnen. Sie informiert über laufende Prüfungen zu Rechtsformen, einem möglichen Kombihaus für Oper und Schauspiel am Rhein mit Kosten von rund 256 bis 280 Millionen Euro netto sowie einem Interimsbau in Beuel. Es wurden noch keine endgültigen Entscheidungen zu Standorten getroffen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029290#vorlage</id>
-<title>Neue Vorlage 260127-28 ST: Ergänzende Stellungnahme zur BBB-Anfrage: Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften; hier Fragen zum Denkmalschutz der Gebäude der ehemaligen Jute-Spinnerei 260127-12</title>
-<updated>2026-10-01T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127-28%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029290"/>
-<summary>Stellungnahme der Verwaltung · federführend: Dezernat IV · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Stellungnahme der Verwaltung beantwortet Nachfragen der BBB zum Denkmalschutz der ehemaligen Jute-Spinnerei. Sie bestätigt den seit 1999 bestehenden Schutz der Gesamtanlage und erklärt, dass das Innere des Spinn- und Webraums aus den 1940er Jahren nicht explizit geschützt ist. Kostenschätzungen für einen Neubau ohne Denkmalschutz wurden nicht erstellt, da eine Aufhebung nicht in Betracht gezogen wird.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2025312#beratung-2026-09-29-Ausschuss%20f%C3%BCr%20Planen%2C%20Bauen%20und%20Denkmalschutz</id>
-<title>Ausschuss für Planen, Bauen und Denkmalschutz: „geändert beschlossen“ – 260127 Zukunft Bonner Bühnen - Grundsatzbeschluss: Bauliche Zukunft der Theaterliegenschaften</title>
-<updated>2026-09-29T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-ost#260127"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2025312"/>
-<summary>Empfehlung am 2026-09-29; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029514#beratung-2026-09-28-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 261677-01 ST Erlass einer haushaltswirtschaftlichen Sperre zum Doppelhaushalt 2025/2026 hier: Bewirtschaftungsjahr 2026/Fragenkatalog der SPD-Fraktion und FDP-Gruppe</title>
-<updated>2026-09-28T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261677-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029514"/>
-<summary>Kenntnisnahme am 2026-09-28; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029391#beratung-2026-09-28-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 200645-09 ST BBB-Antrag: Haushaltskonsolidierung, hier: Einstellung der Finanzierung des anonymen Krankenversicherungsschutzes; Drucksachengruppe 200645</title>
-<updated>2026-09-28T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#200645-09%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029391"/>
-<summary>Kenntnisnahme am 2026-09-28; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029374#beratung-2026-09-28-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 261632-01 ST Antrag der AfD-Fraktion: Gedenken für die Bonner Opfer des Bombenterrors</title>
-<updated>2026-09-28T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#261632-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029374"/>
-<summary>Kenntnisnahme am 2026-09-28; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

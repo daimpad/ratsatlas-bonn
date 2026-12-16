@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-ramersdorf</id>
 <title>Ratsatlas Bonn – Ramersdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Ramersdorf</subtitle>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-ramersdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030228#beratung-2026-12-10-Rat</id>
+<title>Rat: „zur Kenntnis genommen“ – 262066 Einreichung von vier Förderanträgen zum Förderaufruf "Digitale Mobilitätslösungen zur Minderung der Verkehrs- und Umweltbelastung nach der Vollsperrung der Rheinbrücke Bonn-Nord" des Bundesverkehrsministeriums</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#262066"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030228"/>
+<summary>Aktuelle Informationen der Verwaltung am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025886#beratung-2026-12-02-Bezirksvertretung%20Beuel</id>
 <title>Bezirksvertretung Beuel: „bei Anerkennung der Tagesordnung nicht aufgenommen oder vertagt“ – 260358 Aufforstung eines urbanen Kleinstwaldes</title>
@@ -22,7 +30,7 @@
 <updated>2026-11-28T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#262066"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030228"/>
-<summary>Mitteilungsvorlage · federführend: Dezernat III · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die Bundesstadt Bonn vier Förderanträge beim Bundesverkehrsministerium eingereicht hat. Die Anträge betreffen digitale Verkehrsprojekte nach der Sperrung der Rheinbrücke Bonn-Nord.</summary>
+<summary>Mitteilungsvorlage · federführend: Dezernat III · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass die Bundesstadt Bonn vier Förderanträge beim Bundesverkehrsministerium eingereicht hat. Die Anträge betreffen digitale Verkehrsprojekte nach der Sperrung der Rheinbrücke Bonn-Nord.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2025886#beratung-2026-11-25-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Klima%20und%20Lokale%20Agenda</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#222504-05%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026064"/>
 <summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Linke beantragt in einem Änderungsantrag, das Pilotprojekt Eigenreinigung an Grundschulen und Kitas fortzuführen und auf vier weitere Einrichtungen auszuweiten. Die Arbeitsverträge sollen entfristet und mit höheren Stundenzahlen bis zur Vollzeit angeboten werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2026064#beratung-2026-03-17-Betriebsausschuss%20SGB</id>
-<title>Betriebsausschuss SGB: „ohne Votum“ – 222504-05 AA Änderungsantrag Linke: Pilotprojekt Eigenreinigung Antrag zur Vorlage 222504</title>
-<updated>2026-03-17T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#222504-05%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026064"/>
-<summary>Empfehlung am 2026-03-17; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>
