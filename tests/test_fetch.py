@@ -94,3 +94,32 @@ class Ortsangaben(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SitzungAusOParlLite(unittest.TestCase):
+    """Sitzung einer Beratung: die des Tagesordnungspunkts, sonst die der Beratung (Phase 0 „Ratsgeschehen in
+    Zahlen“, 16.12.2026: 1.060 Beratungen nannten ihre Sitzung nur am Tagesordnungspunkt)."""
+    RAT_10 = {"uri": "m/10", "name": "Sitzung des Rates", "startDate": "2026-12-10T17:00:00.000Z"}
+    RAT_14 = {"uri": "m/14", "name": "Sitzung des Rates", "startDate": "2026-12-14T17:00:00.000Z"}
+
+    def test_sitzung_nur_am_tagesordnungspunkt(self):
+        from pipeline.build import sitzung_lite
+        lc = {"meeting": None, "agendaItem": {"uri": "a/1", "result": "ungeändert beschlossen", "meeting": self.RAT_14}}
+        self.assertEqual(sitzung_lite(lc), self.RAT_14)
+
+    def test_tagesordnungspunkt_geht_vor(self):
+        # abgebrochene Sitzung am 10., Fortsetzung am 14.: das Ergebnis fiel am 14.
+        from pipeline.build import sitzung_lite
+        lc = {"meeting": self.RAT_10, "agendaItem": {"uri": "a/1", "result": "zur Kenntnis genommen", "meeting": self.RAT_14}}
+        self.assertEqual(sitzung_lite(lc)["uri"], "m/14")
+
+    def test_ohne_tagesordnungspunkt_die_geplante_sitzung(self):
+        from pipeline.build import sitzung_lite
+        self.assertEqual(sitzung_lite({"meeting": self.RAT_10, "agendaItem": None}), self.RAT_10)
+        # älterer Zwischenspeicher ohne Sitzung am Tagesordnungspunkt
+        self.assertEqual(sitzung_lite({"meeting": self.RAT_10, "agendaItem": {"uri": "a/1"}}), self.RAT_10)
+        self.assertIsNone(sitzung_lite({}))
+
+    def test_abfrage_holt_die_sitzung_des_tagesordnungspunkts(self):
+        top = fetch.CONSULTATION_QUERY.split("agendaItem", 1)[1]
+        self.assertIn("meeting { uri name startDate cancelled }", top)

@@ -85,3 +85,7 @@ Jede Datei nennt im Kopf Quelle, Lizenz, Datenstand und Datenversion.
 2. Sollen im oberen Teil die Themenseiten stehen statt der allgemeinen Zuordnung?
 3. Soll die Fraktionstabelle zusätzlich die Sitze im Rat nennen (aus der Besetzung), ohne daraus ein Verhältnis zu bilden?
 4. Zeiträume: Für den oberen Teil 12 Monate wie die Karte; Themenseiten und Fraktionen seit Beginn der Wahlperiode; die Zeitreihe seit 2019.
+
+## Nachtrag 16.12.2026
+
+Der Sitzungstag ist korrigiert (Entscheidung des Auftraggebers: vor Phase 1). Eine Beratung erhält die Sitzung ihres Tagesordnungspunkts, ohne Tagesordnungspunkt die der Beratung. Über alle 38.966 Beratungen nennen 1.060 ihre Sitzung nur am Tagesordnungspunkt; bei 617 nennen Beratung und Tagesordnungspunkt verschiedene Sitzungen desselben Gremiums, meist eine spätere (Fortsetzung oder nächste Sitzung), selten eine frühere mit dem Ergebnis „vertagt“. Dort fiel das Ergebnis am Tag des Tagesordnungspunkts.

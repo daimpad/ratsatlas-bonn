@@ -24,7 +24,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 |---|---|
 | `fetch` (`fetch-papers`, `fetch-organizations`, `fetch-meetings`, `fetch-plans`, `fetch-housenumbers`, `fetch-lite`, `fetch-streets`) | Rohdaten in `data/raw/`, Geltungsbereiche in `data/geo/bebauungsplaene_bonn.geojson`, Hausnummernverzeichnis in `data/geo/hausnummern_bonn.json`, Änderungsprotokoll der Pläne; Abrufzeitpunkte in `STAND.json` |
 | `gazetteer` | `data/geo/strassen_bonn.json`: Straßenverzeichnis aus OSM mit Ortsteilen je Straße |
-| `build` | `data/build/allris.sqlite`: Vorlage, Beratung, Sitzung, Tagesordnungspunkt, Organisation, Vorlagenbeziehung, Ort, Ortsbezug, Einreichende, Zuständigkeit, Plannummer |
+| `build` | `data/build/allris.sqlite`: Vorlage, Beratung, Sitzung, Tagesordnungspunkt, Organisation, Vorlagenbeziehung, Ort, Ortsbezug, Einreichende, Zuständigkeit, Plannummer; Sitzung einer Beratung aus OParl-Lite: die des Tagesordnungspunkts, sonst die der Beratung (`build.sitzung_lite`, seit 16.12.2026) |
 | `export` | `data/export/endenich/` (Pilot, im Repository) und `data/export/bonn/` (je Ortsteil, Bezirk und Jahr, `zeit.json`, `prozesse.json`, `suche.json`, `plaene.json`, Feeds, Kalender, GeoJSON, DCAT, Daten des Assistenten); Audits als TSV |
 | `check`, `verify` | Kennzahlen, Abgleich Stufe B gegen A, Datenschutzprüfung (bricht bei Hausnummern ab); Stichprobe gegen die OParl-API |
 | `package` | `data/export/allris-bonn-export.zip` mit `LIESMICH.txt` |

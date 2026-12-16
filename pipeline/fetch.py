@@ -105,7 +105,7 @@ query($limit: Int!, $offset: Int!) {
     items {
       uri
       meeting { uri name startDate cancelled }
-      agendaItem { uri number name result public }
+      agendaItem { uri number name result public meeting { uri name startDate cancelled } }
     }
   }
 }"""
