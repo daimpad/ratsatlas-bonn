@@ -32,7 +32,9 @@ def _status(row):
 
 
 _KURZ = None
-KURZ_COLUMNS = ["drucksache", "kurzfassung", "modell", "erzeugt", "kennzeichnung"]
+# fassung und anweisung (16.12.2026): Fassung der Anweisung und Kennung der Anfrage (Wortlaut im Branch kurzfassungen,
+# anweisungen/<kennung>.md); bei Kurzfassungen vor dem 16.12.2026 ohne Kennung
+KURZ_COLUMNS = ["drucksache", "kurzfassung", "modell", "erzeugt", "kennzeichnung", "fassung", "anweisung"]
 KURZ_HINWEIS = ("KI-Kurzfassung (abgeleitet): mit einem Sprachmodell aus dem Text des Dokuments formuliert, kein Zitat; "
                 "Einzelheiten können ungenau sein, maßgeblich ist das Original")
 
@@ -107,7 +109,9 @@ def _paper_detail(db, pid):
         # bei geschützten Drucksachen zusätzlich dieselbe Auslassung wie im Titel (kurzfassung.hausnummer hat
         # Kurzfassungen mit Hausnummer schon verworfen; die Maske kennt darüber hinaus alle Straßennamen)
         k = _kurzfassungen()[p["reference"]]
-        d["kurzfassung"] = {**k, "text": m(k["text"], p["reference"])}
+        # auf der Seite ohne die Fassung (immer die aktuelle) und die Kennung nur, wenn vorhanden (Gebietsdateien klein)
+        d["kurzfassung"] = {**{f: v for f, v in k.items() if f != "fassung" and v is not None},
+                            "text": m(k["text"], p["reference"])}
     # Fundstellen sind Ausschnitte des Titels: dieselbe Auslassung wie im Titel (Prüfung November 2026, Nr. 6:
     # „Bebauungsplan …allee 41“ und „…str. 1 AZ: …“ standen neben dem ausgeblendeten Titel). Erst hier, damit
     # Themen, Parteien und Schritte mit denselben Angaben arbeiten wie bisher.
@@ -308,7 +312,8 @@ def export_all():
     kurz = _kurzfassungen()
     if kurz:
         _write_tsv(out / "kurzfassungen.tsv", KURZ_COLUMNS,
-                   [(ref, _maske(db)(k["text"], ref), k["modell"], k["erzeugt"], KURZ_HINWEIS)
+                   [(ref, _maske(db)(k["text"], ref), k["modell"], k["erzeugt"], KURZ_HINWEIS, k.get("fassung", ""),
+                     k.get("anweisung") or "")
                     for ref, k in sorted(kurz.items())])
     publish.write_dcat(out / "dcat.jsonld", min(p["date"] for p in cache.values() if p["date"]),
                        stand[:10] or datetime.now(timezone.utc).date().isoformat(), kurzfassungen=bool(kurz))
