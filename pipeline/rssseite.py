@@ -8,6 +8,7 @@ Thema stehen in einer Liste, leere Feeds nicht.
 """
 from html import escape
 
+from . import datenversion
 from .publish import GANZ_BONN
 from .themenseiten import ALLE as THEMEN
 
@@ -85,6 +86,51 @@ for eintrag in feed.findall("a:entry", ATOM):
 '''
 
 
+def _de(n):
+    try:
+        return f"{int(n):,}".replace(",", ".")
+    except (TypeError, ValueError):
+        return ""
+
+
+def _datum(iso):
+    try:
+        j, m, t = iso.split("-")
+        return f"{t}.{m}.{j}"
+    except (AttributeError, ValueError):
+        return ""
+
+
+def versionen():
+    """Abschnitt „Datenversionen“ (16.12.2026): Liste aus dem Verzeichnis im Branch archiv und Zitierhinweis."""
+    zeilen = datenversion.liste()
+    eintraege = []
+    for z in zeilen:
+        zahlen = (f" · {_de(z['vorlagen'])} Vorlagen, davon {_de(z['mit_ortsbezug'])} mit Ortsbezug"
+                  if z.get("vorlagen") else "")
+        eintraege.append(f'<li><a href="{escape(datenversion.release_url(z["version"]))}">Datenversion '
+                         f'{escape(z["version"])}</a> · {_datum(z.get("datum"))}{zahlen}</li>')
+    if eintraege:
+        liste = f'<ul class="rss-versionen">{"".join(eintraege)}</ul>'
+    elif datenversion.geladen():
+        liste = "<p>Noch keine Datenversion. Die erste entsteht mit dem nächsten Lauf am 1. eines Monats.</p>"
+    else:
+        liste = ("<p>Das Verzeichnis der Versionen war in diesem Lauf nicht erreichbar; es steht im Branch archiv "
+                 "(Link unten).</p>")
+    neueste = zeilen[0]["version"] if zeilen else "JJJJ.MM.TT"
+    return f"""    <section class="rss-zugang" id="versionen" aria-labelledby="versionen-t">
+      <p class="rss-fuer">Für Forschung, Redaktionen und alle, die Daten zitieren</p>
+      <h2 id="versionen-t">Datenversionen</h2>
+      <p>Die Karte zeigt täglich den neuesten Stand. Eine Datenversion hält einen Stand dauerhaft fest: Datenpaket (Zip) und DCAT-Beschreibung eines Laufs als Release auf GitHub. Sie entsteht am 1. jedes Monats und heißt nach dem Tag, an dem sie entsteht.</p>
+      {liste}
+      <h3>Zitierhinweis</h3>
+      <p class="rss-zitat">{escape(datenversion.zitierhinweis(neueste))}</p>
+      <p>Für den tagesaktuellen Stand nennen Sie statt der Version das Datum Ihres Abrufs: „Datenstand TT.MM.JJJJ“.</p>
+      <details class="hh-mehr meta-acc"><summary>Verzeichnis und Prüfsummen</summary><p>Jede Version steht mit Zahl der Vorlagen, Commit des Codes und SHA-256 des Datenpakets im <a href="https://github.com/daimpad/ratsatlas-bonn/blob/archiv/versionen/versionen.tsv">Verzeichnis der Versionen</a>; Zeilen werden nur angehängt, nie geändert. Vorbild sind die Datenversionen von Tractanda (ETH Zürich).</p></details>
+    </section>
+"""
+
+
 def body(site, site_url, root):
     url, link = feed_url(site_url), feed_url(root)   # angezeigt und kopiert absolut, verlinkt relativ
     themen, gebiete, ohne = _feeds(site, root)
@@ -106,7 +152,7 @@ def body(site, site_url, root):
       <p class="meta">Neue Vorlagen und Beratungsergebnisse aus allen Gebieten, die letzten 100 Einträge, aktualisiert {AKTUALISIERUNG}. Ohne Kopierknopf: Adresse im Feld markieren und kopieren (Strg+C, am Mac ⌘+C).</p>
     </section>
 
-    <nav class="thema-sprung" aria-labelledby="sprung-h"><h2 id="sprung-h">Auf dieser Seite</h2><p><a href="#abonnieren">Einfach abonnieren</a> · <a href="#einbinden">In eine Website einbinden</a> · <a href="#technik">Automatisiert weiterverarbeiten</a></p></nav>
+    <nav class="thema-sprung" aria-labelledby="sprung-h"><h2 id="sprung-h">Auf dieser Seite</h2><p><a href="#abonnieren">Einfach abonnieren</a> · <a href="#einbinden">In eine Website einbinden</a> · <a href="#technik">Automatisiert weiterverarbeiten</a> · <a href="#versionen">Datenversionen</a></p></nav>
 
     <section class="rss-zugang" id="abonnieren" aria-labelledby="abonnieren-t">
       <p class="rss-fuer">Für alle, ohne Vorkenntnisse</p>
@@ -153,7 +199,8 @@ def body(site, site_url, root):
       <pre class="rss-code" id="rss-python" tabindex="0"><code>{escape(beispiel(url))}</code></pre>
       <p class="rss-weiter"><button type="button" class="rss-knopf rss-zweit" data-kopieren="#rss-python" hidden>Beispiel kopieren</button> <a href="{escape(link)}" type="application/atom+xml">Feed direkt ansehen</a> · <a href="https://github.com/daimpad/ratsatlas-bonn/blob/main/pipeline/publish.py">Erzeugung der Feeds (Quelltext)</a></p>
     </section>
-    <p><a href="{root}">Zur Karte</a> · <a href="{root}thema/">Themenseiten</a> · <a href="{root}gebiete/">Alle Gebiete</a></p>
+
+{versionen()}    <p><a href="{root}">Zur Karte</a> · <a href="{root}thema/">Themenseiten</a> · <a href="{root}gebiete/">Alle Gebiete</a></p>
     <script src="{root}rss.js" defer></script>"""
 
 

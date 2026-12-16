@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote
 from xml.sax.saxutils import escape, quoteattr
 
-from . import config
+from . import config, datenversion
 
 FEED_LIMIT = 100
 GANZ_BONN = "ganz-bonn"   # Feed über alle Gebiete (Seite rss/, Entscheidung des Auftraggebers 28.10.2026)
@@ -280,10 +280,12 @@ def write_dcat(path, data_start, modified, kurzfassungen=False):
         "dct:spatial": {"@type": "dct:Location", "rdfs:label": "Bonn",
                         "dcat:bbox": {"@type": "http://www.opengis.net/ont/geosparql#wktLiteral",
                                       "@value": "POLYGON((7.02 50.63, 7.22 50.63, 7.22 50.78, 7.02 50.78, 7.02 50.63))"}},
-        "dct:publisher": {"@type": "foaf:Agent", "foaf:name": "allris-bonn (Hackathon „Hack den Stadtrat“)",
+        "dct:publisher": {"@type": "foaf:Agent", "foaf:name": "Ratsatlas Bonn (Hackathon „Hack den Stadtrat“)",
                           "foaf:homepage": {"@id": "https://github.com/daimpad/ratsatlas-bonn"}},
         "dct:source": [{"@id": config.OPARL_BODY}, {"@id": config.LITE_GRAPHQL}],
         "dcat:landingPage": {"@id": site},
+        # Datenversion nur im Lauf, der sie anlegt (DCAT-AP.de 3.0: dcat:version statt owl:versionInfo; 16.12.2026)
+        **({"dcat:version": datenversion.aktuell()} if datenversion.aktuell() else {}),
         "dcat:distribution": [
             dist("Verortete Vorlagen (GeoJSON)", "bonn/vorlagen.geojson", "application/geo+json", "odbl",
                  "Ein Punkt je Vorlage und Straße mit Stufe, Methode, Konfidenz und Fundstelle der Verortung."),

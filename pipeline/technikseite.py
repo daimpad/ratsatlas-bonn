@@ -78,6 +78,9 @@ SCHRITTE = {
     "anliegen-seite": ("Mängelmelder", "Zählt die Meldungen der letzten 90 Tage je Ortsteil aus dem eigenen Archiv."),
     "verify": ("Abgleich", "Vergleicht eine Stichprobe der aufbereiteten Daten mit der OParl-API der Stadt."),
     "package": ("Datenpaket", "Packt Daten, Prüfprotokolle und Lizenzen in ein Zip-Paket zum Herunterladen."),
+    "datenversion": ("Datenversion", "Bereitet am 1. des Monats und auf Knopfdruck eine Datenversion vor: Datenpaket "
+                                     "und DCAT-Beschreibung dieses Laufs als Release auf GitHub, dazu eine Zeile im "
+                                     "Verzeichnis der Versionen, die nur angehängt wird."),
     "seo": ("Statische Seiten", "Schreibt Themen-, Gebiets- und Erklärseiten wie diese, eine Seite je Vorgang "
                                 "(seit dem Vorjahr oder noch offen), dazu robots.txt und die Sitemaps."),
     "indexnow": ("Meldung an Suchmaschinen", "Meldet neue, geänderte und entfernte Seiten über IndexNow an Bing (und "
@@ -92,7 +95,7 @@ SCHRITTE = {
 WORKFLOW_TEXT = {
     "pages.yml": ("Hauptlauf", "Holt die Daten, bereitet sie auf, prüft sie und veröffentlicht die Seite: auf GitHub "
                                "Pages und im Branch deploy, aus dem der Server der Hauptadresse liest. Danach schreibt "
-                               "er neue Kurzfassungen."),
+                               "er neue Kurzfassungen; am 1. des Monats legt er eine Datenversion an."),
     "baustellen.yml": ("Archiv", "Speichert jeden Morgen den Stand der Baustellen und die Zahl der Meldungen im "
                                  "Mängelmelder im Branch archiv. So entsteht eine Zeitreihe, die die Stadt selbst nicht "
                                  "anbietet."),

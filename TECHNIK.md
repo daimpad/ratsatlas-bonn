@@ -313,6 +313,7 @@ Elf Werkzeuge in `site/chat/tools.js` über die statischen Exporte (`suche_vorla
 - `data/export/bonn/dcat.jsonld` – DCAT-AP mit Distributionen und Lizenzen
 - `data/export/bonn/termine.ics`, `data/export/bonn/feeds/`
 - Datenpaket mit allen Exporten, Audits, Protokollen und Berichten (Inhalt in `LIESMICH.txt`)
+- Datenversionen (16.12.2026, nach dem Vorbild von Tractanda; `pipeline/datenversion.py`): am 1. jedes Monats im täglichen Lauf und auf Knopfdruck (`pages.yml`, Eingabe `datenversion`) ein GitHub-Release `daten-<JJJJ.MM.TT>` mit Datenpaket und DCAT-Beschreibung des Laufs (nicht als neueste Version markiert). Der Name entsteht vor dem Export (Schritt „Datenversion bestimmen“, Umgebungsvariable `DATENVERSION`), damit DCAT (`dcat:version`, DCAT-AP.de 3.0), die strukturierten Daten der Startseite (Knoten `Dataset`, `version`) und die Seite `rss/` dieselbe Version nennen; in den übrigen Läufen fehlt die Angabe. Der Job `version` legt das Release an und hängt eine Zeile an `versionen/versionen.tsv` im Branch `archiv` an (Version, Datum, Vorlagen, mit Ortsbezug, Kurzfassungen, Kennungen der Anweisung, Commit, SHA-256 des Zip; nur anhängen, Kopf geprüft). `live.yml` meldet einen Fehler, wenn eine der drei jüngsten oder die in DCAT genannte Version kein Release hat. Abschnitt „Datenversionen“ mit Zitierhinweis auf `rss/`.
 
 ## Betrieb
 
