@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/vorlage/261616</id>
 <title>Vorlage 261616: Grüner Antrag: Photovoltaik-Informationspunkt an Schulen</title>
 <subtitle>Verlauf der Vorlage 261616: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2026-09-16T00:00:00Z</updated>
+<updated>2026-09-28T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/261616.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261616"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029095#beratung-2026-09-28-Rat</id>
+<title>Rat: „erledigt durch Stellungnahme der Verwaltung“ – 261616 Grüner Antrag: Photovoltaik-Informationspunkt an Schulen</title>
+<updated>2026-09-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261616"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029095"/>
+<summary>Entscheidung am 2026-09-28; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029095#folge-261616-02%20AA</id>
 <title>Änderungsantrag 261616-02 AA: Volt-Änderungsantrag zu Grüner Antrag: Photovoltaik-Informationspunkt an Schulen Antrag zur Vorlage 261616</title>
@@ -15,6 +23,14 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261616"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029095"/>
 <summary>Folgevorlage zu 261616</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029095#beratung-2026-09-16-Schulausschuss</id>
+<title>Schulausschuss: „erledigt durch Stellungnahme der Verwaltung“ – 261616 Grüner Antrag: Photovoltaik-Informationspunkt an Schulen</title>
+<updated>2026-09-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261616"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029095"/>
+<summary>Empfehlung am 2026-09-16; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029095#folge-261616-01%20ST</id>

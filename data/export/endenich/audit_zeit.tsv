@@ -27,20 +27,20 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 262093	beratung: Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren (Entscheidung)	2026-12-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260640-02	datum_vorlage	2026-11-03	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260640-02	beratung: Kulturausschuss (Kenntnisnahme)	2026-12-01	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-260640-02	beratung: Rat (Kenntnisnahme)	2026-12-10	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+260640-02	beratung: Rat (Kenntnisnahme)	2026-12-14	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260745-03 ST	datum_vorlage	2026-10-23	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-260745-03 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+260745-03 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261798-01	datum_vorlage	2026-10-21	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261798-01	beratung: Rat (Genehmigung)			unklar	Beratung ohne verknüpfte Sitzung
+261798-01	beratung: Rat (Genehmigung)	2026-11-12	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261553-01 ST	datum_vorlage	2026-10-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261553-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-10-13	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-261553-01 ST	beratung: Ausschuss für Mobilität und Verkehr (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+261553-01 ST	beratung: Ausschuss für Mobilität und Verkehr (Kenntnisnahme)	2026-11-26	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261529-06	datum_vorlage	2026-10-06	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261529-06	beratung: Bezirksvertretung Bonn (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
+261529-06	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261529-07	datum_vorlage	2026-10-06	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261529-07	beratung: Bezirksvertretung Bonn (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
+261529-07	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261856	datum_vorlage	2026-10-05	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261856	beratung: Bezirksvertretung Bonn (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
+261856	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261100-01	datum_vorlage	2026-10-04	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261100-01	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-10-13	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261100-01	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Kenntnisnahme)	2026-11-17	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
@@ -58,32 +58,32 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 242332-02	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Empfehlung)	2026-11-25	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 242332-02	beratung: Rat (Entscheidung)	2026-12-10	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260745-02 ST	datum_vorlage	2026-09-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-260745-02 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+260745-02 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-10-13	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261263-01 ST	datum_vorlage	2026-09-07	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261263-01 ST	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Kenntnisnahme)	2026-09-29	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261263-01 ST	beratung: Hauptausschuss (Kenntnisnahme)	2026-11-05	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261263-01 ST	beratung: Rat (Kenntnisnahme)	2026-11-16	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260545-01 ST	datum_vorlage	2026-08-31	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-260545-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+260545-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-09-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261088-01 ST	datum_vorlage	2026-08-31	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261088-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 260640-01	datum_vorlage	2026-08-27	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260640-01	beratung: Kulturausschuss (Kenntnisnahme)	2026-10-06	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260640-01	beratung: Rat (Kenntnisnahme)	2026-11-16	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261573	datum_vorlage	2026-08-24	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261573	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Anhörung)			unklar	Beratung ohne verknüpfte Sitzung
+261573	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Anhörung)	2026-09-29	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261505	datum_vorlage	2026-08-20	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261505	folgevorlage: 261505-01 ST	2026-10-01	oparl-bonn	belegt	Stellungnahme der Verwaltung
 261505	beratung: Bezirksvertretung Bonn (Anregung)	2026-10-13	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261553	datum_vorlage	2026-08-18	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261553	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
-261553	beratung: Ausschuss für Mobilität und Verkehr (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 261553	folgevorlage: 261553-01 ST	2026-10-09	oparl-bonn	belegt	Stellungnahme der Verwaltung
+261553	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-10-13	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+261553	beratung: Ausschuss für Mobilität und Verkehr (Kenntnisnahme)	2026-11-26	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253926-02	datum_vorlage	2026-08-02	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-253926-02	beratung: Bezirksvertretung Hardtberg (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+253926-02	beratung: Bezirksvertretung Hardtberg (Kenntnisnahme)	2026-09-22	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253158-02 ST	datum_vorlage	2026-07-29	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-253158-02 ST	beratung: Hauptausschuss (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
-253158-02 ST	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
+253158-02 ST	beratung: Hauptausschuss (Kenntnisnahme)	2026-09-17	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+253158-02 ST	beratung: Rat (Kenntnisnahme)	2026-09-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260496-03 ST	datum_vorlage	2026-07-29	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260496-03 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-09-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261096-01 ST	datum_vorlage	2026-07-06	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
@@ -92,10 +92,10 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 261146-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 261146-01 ST	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 261263	datum_vorlage	2026-06-22	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261263	beratung: Rat (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
-261263	beratung: Hauptausschuss (Empfehlung)			unklar	Beratung ohne verknüpfte Sitzung
 261263	folgevorlage: 261263-01 ST	2026-09-07	oparl-bonn	belegt	Stellungnahme der Verwaltung
 261263	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Empfehlung)	2026-09-29	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+261263	beratung: Hauptausschuss (Empfehlung)	2026-11-05	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+261263	beratung: Rat (Entscheidung)	2026-11-16	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261146	datum_vorlage	2026-06-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261146	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 261146	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
@@ -103,12 +103,12 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 221976-01	datum_vorlage	2026-06-08	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 221976-01	beratung: Bezirksvertretung Bonn (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
 261100	datum_vorlage	2026-06-08	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261100	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-06-23	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-261100	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Kenntnisnahme)	2026-07-14	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261100	folgevorlage: 261100-01	2026-10-04	oparl-bonn	belegt	Stellungnahme der Verwaltung
+261100	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-10-13	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+261100	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Kenntnisnahme)	2026-11-17	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253158-01 AA	datum_vorlage	2026-06-03	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-253158-01 AA	beratung: Rat (Entscheidung)	2026-07-09	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253158-01 AA	beratung: Hauptausschuss (Empfehlung)	2026-09-17	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+253158-01 AA	beratung: Rat (Entscheidung)	2026-09-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261096	datum_vorlage	2026-06-03	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 261096	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-06-23	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261096	folgevorlage: 261096-01 ST	2026-07-06	oparl-bonn	belegt	Stellungnahme der Verwaltung
@@ -138,9 +138,9 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 241447-02 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-05-19	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260745	datum_vorlage	2026-04-22	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260745	folgevorlage: 260745-01 ST	2026-05-13	oparl-bonn	belegt	Stellungnahme der Verwaltung
-260745	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-06-23	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260745	folgevorlage: 260745-02 ST	2026-09-07	oparl-bonn	belegt	Stellungnahme der Verwaltung
 260745	folgevorlage: 260745-03 ST	2026-10-23	oparl-bonn	belegt	Stellungnahme der Verwaltung
+260745	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-11-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253599-02 AA	datum_vorlage	2026-04-17	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 253599-02 AA	beratung: Ausschuss für Beteiligung der Bürgerinnen und Bürger (Entscheidung)	2026-04-29	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253599-03	datum_vorlage	2026-04-17	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
@@ -155,8 +155,8 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 260579	datum_vorlage	2026-04-01	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260579	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-06-23	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260545	datum_vorlage	2026-03-31	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-260545	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-06-23	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260545	folgevorlage: 260545-01 ST	2026-08-31	oparl-bonn	belegt	Stellungnahme der Verwaltung
+260545	beratung: Bezirksvertretung Bonn (Entscheidung)	2026-09-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 260546	datum_vorlage	2026-03-31	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 260546	folgevorlage: 260546-01 ST	2026-05-18	oparl-bonn	belegt	Stellungnahme der Verwaltung
 260546	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2026-05-19	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
@@ -237,9 +237,9 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 253158	datum_vorlage	2025-08-12	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 253158	beratung: Bezirksvertretung Bonn (Anhörung)	2025-09-02	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253158	folgevorlage: 253158-01 AA	2026-06-03	oparl-bonn	belegt	Änderungsantrag
-253158	beratung: Hauptausschuss (Empfehlung)	2026-06-30	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-253158	beratung: Rat (Entscheidung)	2026-07-09	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253158	folgevorlage: 253158-02 ST	2026-07-29	oparl-bonn	belegt	Stellungnahme der Verwaltung
+253158	beratung: Hauptausschuss (Empfehlung)	2026-09-17	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+253158	beratung: Rat (Entscheidung)	2026-09-24	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253158	folgevorlage: 253158-03 AA	2026-09-24	oparl-bonn	belegt	Änderungsantrag
 253646	datum_vorlage	2025-08-12	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 253646	folgevorlage: 253646-01 ST	2025-08-25	oparl-bonn	belegt	Stellungnahme der Verwaltung
@@ -329,7 +329,7 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 252820	beratung: Bezirksvertretung Beuel (Empfehlung)	2025-06-25	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 252820	beratung: Bezirksvertretung Hardtberg (Empfehlung)	2025-07-01	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 252820	beratung: Ausschuss für Mobilität und Verkehr (Empfehlung)	2025-07-09	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-252820	beratung: Rat (Entscheidung)	2025-09-04	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+252820	beratung: Rat (Entscheidung)	2025-09-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 252820	beratung: Bezirksvertretung Bad Godesberg (Empfehlung)	2026-03-11	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 253059	datum_vorlage	2025-05-05	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 253059	folgevorlage: 253059-01 ST	2025-05-12	oparl-bonn	belegt	Stellungnahme der Verwaltung
@@ -506,7 +506,7 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 230577-06	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2025-02-04	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 241993	datum_vorlage	2024-11-12	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241993	folgevorlage: 241993-01 ST	2024-11-16	oparl-bonn	belegt	Stellungnahme der Verwaltung
-241993	beratung: Bezirksvertretung Bonn (Anregung)	2025-02-04	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+241993	beratung: Bezirksvertretung Bonn (Anregung)	2024-11-26	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 242003	datum_vorlage	2024-11-12	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 242003	folgevorlage: 242003-01 ST	2024-11-16	oparl-bonn	belegt	Stellungnahme der Verwaltung
 242003	beratung: Bezirksvertretung Hardtberg (Anregung)	2024-11-26	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
@@ -565,8 +565,8 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 241355-01 ST	datum_vorlage	2024-10-16	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241355-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2024-09-17	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 241355-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2024-11-26	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
+241355-01 ST	beratung: Ausschuss für Wohnen, Planung und Bauen (Kenntnisnahme)	2025-07-08	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 241355-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2025-09-02	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-241355-01 ST	beratung: Ausschuss für Wohnen, Planung und Bauen (Kenntnisnahme)	2025-09-02	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 241355-01 ST	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Kenntnisnahme)	2026-05-20	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 241343-01 ST	datum_vorlage	2024-10-15	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 241343-01 ST	beratung: Bezirksvertretung Bonn (Kenntnisnahme)	2024-11-05	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt

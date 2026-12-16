@@ -3,19 +3,11 @@
 <id>tag:allris-bonn,2026:feed/vorlage/200452-1-st</id>
 <title>Vorlage 200452-1 ST: Seilbahn, hier: Fördermittel aus dem Gemeindeverkehrsfinanzierungsgesetz (GVFG)</title>
 <subtitle>Verlauf der Vorlage 200452-1 ST: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2020-06-18T00:00:00Z</updated>
+<updated>2020-05-27T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/200452-1-st.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#200452-1%20ST"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/5631#beratung-2020-06-18-Rat</id>
-<title>Rat: „vertagt“ – 200452-1 ST Seilbahn, hier: Fördermittel aus dem Gemeindeverkehrsfinanzierungsgesetz (GVFG)</title>
-<updated>2020-06-18T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#200452-1%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=5631"/>
-<summary>Entscheidung am 2020-06-18; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
-</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/5631#beratung-2020-05-27-Ausschuss%20f%C3%BCr%20Planung%2C%20Verkehr%20und%20Denkmalschutz</id>
 <title>Ausschuss für Planung, Verkehr und Denkmalschutz: „zur Kenntnis genommen“ – 200452-1 ST Seilbahn, hier: Fördermittel aus dem Gemeindeverkehrsfinanzierungsgesetz (GVFG)</title>
@@ -23,6 +15,14 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#200452-1%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=5631"/>
 <summary>Empfehlung am 2020-05-27; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/5631#beratung-2020-05-07-Rat</id>
+<title>Rat: „vertagt“ – 200452-1 ST Seilbahn, hier: Fördermittel aus dem Gemeindeverkehrsfinanzierungsgesetz (GVFG)</title>
+<updated>2020-05-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:venusberg#200452-1%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=5631"/>
+<summary>Entscheidung am 2020-05-07; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/5631#vorlage</id>

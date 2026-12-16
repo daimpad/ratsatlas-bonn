@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/vorlage/261607</id>
 <title>Vorlage 261607: Grüne-Antrag - Nordbrückensperrung: Kostenloser ÖPNV an den Adventswochenenden – Finanzierung durch den Bund</title>
 <subtitle>Verlauf der Vorlage 261607: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2026-09-15T00:00:00Z</updated>
+<updated>2026-09-28T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/261607.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261607"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029076#beratung-2026-09-28-Rat</id>
+<title>Rat: „abgelehnt“ – 261607 Grüne-Antrag - Nordbrückensperrung: Kostenloser ÖPNV an den Adventswochenenden – Finanzierung durch den Bund</title>
+<updated>2026-09-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261607"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029076"/>
+<summary>Entscheidung am 2026-09-28; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029076#folge-261607-01%20ST</id>
 <title>Stellungnahme der Verwaltung 261607-01 ST: Vertagungsbitte zum Antrag: Grüne-Antrag - Nordbrückensperrung: Kostenloser ÖPNV an den Adventswochenenden – Finanzierung durch den Bund</title>
@@ -15,6 +23,14 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261607"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029076"/>
 <summary>Folgevorlage zu 261607</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029076#beratung-2026-09-15-Ausschuss%20f%C3%BCr%20Mobilit%C3%A4t%20und%20Verkehr</id>
+<title>Ausschuss für Mobilität und Verkehr: „abgelehnt“ – 261607 Grüne-Antrag - Nordbrückensperrung: Kostenloser ÖPNV an den Adventswochenenden – Finanzierung durch den Bund</title>
+<updated>2026-09-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261607"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029076"/>
+<summary>Empfehlung am 2026-09-15; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029076#vorlage</id>

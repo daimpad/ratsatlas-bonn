@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/vorlage/261315</id>
 <title>Vorlage 261315: Volt-Dringlichkeitsantrag: Maßnahmen gegen Hitzeinseln - intakten Brunnen umgehend einschalten</title>
 <subtitle>Verlauf der Vorlage 261315: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
-<updated>2026-06-30T00:00:00Z</updated>
+<updated>2026-09-17T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/vorlagen/261315.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#261315"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028389#beratung-2026-09-17-Hauptausschuss</id>
+<title>Hauptausschuss: „zurückgezogen“ – 261315 Volt-Dringlichkeitsantrag: Maßnahmen gegen Hitzeinseln - intakten Brunnen umgehend einschalten</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#261315"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028389"/>
+<summary>Entscheidung am 2026-09-17; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2028389#vorlage</id>
 <title>Neue Vorlage 261315: Volt-Dringlichkeitsantrag: Maßnahmen gegen Hitzeinseln - intakten Brunnen umgehend einschalten</title>
@@ -15,13 +23,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#261315"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028389"/>
 <summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, dass die Verwaltung den Brunnen am Frankenbad unverzüglich wieder einschaltet. Außerdem soll die Verwaltung Fragen zur Genehmigung der Außengastronomie dort und zu weiteren während der Fußball-WM abgeschalteten Brunnen beantworten. Der Betreiber der Außengastronomie am Frankenbad soll gegebenenfalls aufgefordert werden, den Betrieb so einzuschränken, dass der Brunnen laufen kann.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2028389#beratung-2026-06-30-Hauptausschuss</id>
-<title>Hauptausschuss: „zurückgezogen“ – 261315 Volt-Dringlichkeitsantrag: Maßnahmen gegen Hitzeinseln - intakten Brunnen umgehend einschalten</title>
-<updated>2026-06-30T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:nordstadt#261315"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028389"/>
-<summary>Entscheidung am 2026-06-30; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>
