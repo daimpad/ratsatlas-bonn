@@ -1,4 +1,4 @@
-"""Auffindbarkeit der Seite: robots.txt, Sitemaps und absolute Adressen (canonical, Open Graph,
+"""Auffindbarkeit der Seite: robots.txt, llms.txt, Sitemaps und absolute Adressen (canonical, Open Graph,
 strukturierte Daten, Fehlerseite) für die öffentliche Adresse SITE_URL.
 
 sitemap.xml ist ein Index über sitemap-seiten.xml (Karte und statische Seiten) und sitemap-vorgaenge.xml (Seiten je
@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from . import (aktuellseiten, begriffsseite, teilenseite, config, datenversion, dossier, dreidseite, einfachseite, gebietsseiten, haushaltsseite, ratimvideo, rssseite,
+from . import (aktuellseiten, begriffsseite, teilenseite, config, datenversion, dossier, dreidseite, einfachseite, gebietsseiten, haushaltsseite, llmstxt, ratimvideo, rssseite,
                technikseite, vorgangsseiten, wanderung)
 from .themenseiten import ALLE as THEMENSEITEN
 
@@ -79,6 +79,16 @@ def _mit_datensatz(html, site_url):
     return html[:m.start(2)] + neu + html[m.end(2):]
 
 
+def _mit_zitat(html, site_url):
+    """Zitierhinweis im Dialog „Über“ mit der neuesten Datenversion (16.12.2026); ohne Version bleibt der Platzhalter."""
+    neueste = llmstxt._neueste()
+    if not neueste:
+        return html
+    zitat = escape(datenversion.zitierhinweis(neueste).replace(config.SITE_URL, site_url))
+    return re.sub(r'(<p class="about-zitat" id="about-zitat">)[^<]*(</p>)', lambda m: m.group(1) + zitat + m.group(2),
+                  html, count=1)
+
+
 def write(site=Path("_site"), site_url=None):
     site_url = site_url or config.SITE_URL
     if not site_url.endswith("/"):
@@ -88,9 +98,10 @@ def write(site=Path("_site"), site_url=None):
         if page.exists():
             html = gebietsseiten.neuer_tab(page.read_text(encoding="utf-8").replace(DEFAULT_URL, site_url))
             if name == "index.html":
-                html = _mit_datensatz(html, site_url)
+                html = _mit_zitat(_mit_datensatz(html, site_url), site_url)
             page.write_text(html, encoding="utf-8")
     (site / "robots.txt").write_text(robots(site_url), encoding="utf-8")
+    llmstxt.write(site, site_url)
     areas = gebietsseiten.write(site, site_url)
     themen = [pfad for t in THEMENSEITEN for pfad in dossier.write(t, site, site_url, gebietsseiten._page)]
     themen = dossier.uebersicht(THEMENSEITEN, site, site_url, gebietsseiten._page) + themen
@@ -111,4 +122,4 @@ def write(site=Path("_site"), site_url=None):
         (site / SITEMAP_VORGAENGE).write_text(sitemap_vorgaenge(site_url, vorgaenge), encoding="utf-8")
         dateien.append(SITEMAP_VORGAENGE)
     (site / "sitemap.xml").write_text(sitemap_index(site_url, dateien), encoding="utf-8")
-    print(f"robots.txt, Sitemaps und Adressen für {site_url}")
+    print(f"robots.txt, llms.txt, Sitemaps und Adressen für {site_url}")

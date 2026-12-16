@@ -28,7 +28,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | `export` | `data/export/endenich/` (Pilot, im Repository) und `data/export/bonn/` (je Ortsteil, Bezirk und Jahr, `zeit.json`, `prozesse.json`, `suche.json`, `plaene.json`, Feeds, Kalender, GeoJSON, DCAT, Daten des Assistenten); Audits als TSV |
 | `check`, `verify` | Kennzahlen, Abgleich Stufe B gegen A, Datenschutzprüfung (bricht bei Hausnummern ab); Stichprobe gegen die OParl-API |
 | `package` | `data/export/allris-bonn-export.zip` mit `LIESMICH.txt` |
-| `seo` | `robots.txt`, `sitemap.xml`, statische Seiten je Gebiet, absolute Adressen aus `SITE_URL` |
+| `seo` | `robots.txt`, `llms.txt`, `sitemap.xml`, statische Seiten je Gebiet, absolute Adressen aus `SITE_URL` |
 | `indexnow` | meldet geänderte Seiten an IndexNow (eigener Job nach dem Schreiben von `deploy`, siehe Betrieb) |
 | `baustellen` | tägliches Archiv der Baustellen (Branch `archiv`) |
 | `kandidaten`, `baustellen-seite` | Audit Beschluss ↔ Baustelle mit Stichprobe; `data/export/bonn/baustellen.json` für die Seite |
@@ -314,6 +314,7 @@ Elf Werkzeuge in `site/chat/tools.js` über die statischen Exporte (`suche_vorla
 - `data/export/bonn/termine.ics`, `data/export/bonn/feeds/`
 - Datenpaket mit allen Exporten, Audits, Protokollen und Berichten (Inhalt in `LIESMICH.txt`)
 - Datenversionen (16.12.2026, nach dem Vorbild von Tractanda; `pipeline/datenversion.py`): am 1. jedes Monats im täglichen Lauf und auf Knopfdruck (`pages.yml`, Eingabe `datenversion`) ein GitHub-Release `daten-<JJJJ.MM.TT>` mit Datenpaket und DCAT-Beschreibung des Laufs (nicht als neueste Version markiert). Der Name entsteht vor dem Export (Schritt „Datenversion bestimmen“, Umgebungsvariable `DATENVERSION`), damit DCAT (`dcat:version`, DCAT-AP.de 3.0), die strukturierten Daten der Startseite (Knoten `Dataset`, `version`) und die Seite `rss/` dieselbe Version nennen; in den übrigen Läufen fehlt die Angabe. Der Job `version` legt das Release an und hängt eine Zeile an `versionen/versionen.tsv` im Branch `archiv` an (Version, Datum, Vorlagen, mit Ortsbezug, Kurzfassungen, Kennungen der Anweisung, Commit, SHA-256 des Zip; nur anhängen, Kopf geprüft). `live.yml` meldet einen Fehler, wenn eine der drei jüngsten oder die in DCAT genannte Version kein Release hat. Abschnitt „Datenversionen“ mit Zitierhinweis auf `rss/`.
+- `llms.txt` (16.12.2026; `pipeline/llmstxt.py` im Schritt `seo`): Beschreibung der Seite für Sprachmodelle nach dem Vorschlag llmstxt.org (kein Standard, bisher wenig abgerufen) mit Daten, Seiten, Zitierhinweis der neuesten Datenversion, Grenzen (abgeleitete Angaben, keine Texte der Dokumente, keine Hausnummern) und unter „Optional“ OParl-API, MCP-Zugang von OParl-Lite (eigener Dienst, CC BY 4.0) und Quellcode; ohne Erzeugungszeitpunkt. Derselbe Zitierhinweis steht im Dialog „Über“ (`#about-zitat`, von `seo` gefüllt; ohne Verzeichnis bleibt `JJJJ.MM.TT`). `deploy/htaccess` liefert `.txt` als UTF-8; `live.yml` prüft beides auf Hauptadresse und Spiegel.
 
 ## Betrieb
 

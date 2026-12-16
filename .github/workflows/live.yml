@@ -104,6 +104,9 @@ jobs:
             check "${base}zu-und-wegzuege/" "<h1>Zu- und Wegzüge"
             check "${base}3d/" "<h1>Bonn in 3D"
             check "${base}3d/orte.json" '"ortsteile"'
+            # llms.txt und Zitierhinweis im Dialog „Über“ (16.12.2026)
+            check "${base}llms.txt" "# Ratsatlas Bonn"
+            check "$base" 'id="about-zitat"'
             feed="${base}data/export/bonn/feeds/ganz-bonn.xml"
             n=$(curl -fsSL --retry 3 --retry-delay 10 "$feed" | python3 -c 'import sys, xml.etree.ElementTree as ET
           r = ET.parse(sys.stdin).getroot(); a = "{http://www.w3.org/2005/Atom}"

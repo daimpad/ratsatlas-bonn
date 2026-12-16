@@ -8,7 +8,7 @@ AddType text/tab-separated-values .tsv
 AddType application/manifest+json .webmanifest
 AddType image/svg+xml .svg
 AddType application/xml .xml
-AddCharset utf-8 .json .geojson .tsv .md .js .css .xml .ics
+AddCharset utf-8 .json .geojson .tsv .md .js .css .xml .ics .txt
 
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json application/geo+json text/tab-separated-values text/markdown application/xml text/calendar

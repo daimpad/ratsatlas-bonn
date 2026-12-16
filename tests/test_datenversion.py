@@ -140,3 +140,59 @@ class AngabenAufDerSeite(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LlmsTxtUndZitat(unittest.TestCase):
+    """llms.txt und Zitierhinweis im Dialog „Über“ (16.12.2026)."""
+
+    def _verzeichnis(self, d):
+        f = Path(d) / "versionen.tsv"
+        f.write_text("\t".join(dv.SPALTEN) + "\n2027.01.01\t2027-01-01\t25000\t12000\t16000\t\tabc\t00\n"
+                     "2027.02.01\t2027-02-01\t25100\t12100\t16100\t\tdef\t11\n", encoding="utf-8")
+        return f
+
+    def test_llms_txt_aufbau(self):
+        from pipeline import llmstxt
+        with tempfile.TemporaryDirectory() as d:
+            f = self._verzeichnis(d)
+            with mock.patch.dict(os.environ, {"DATENVERSIONEN": str(f), "DATENVERSION": ""}):
+                site = Path(d) / "_site"
+                site.mkdir()
+                self.assertEqual(llmstxt.write(site, "https://bonn.ratsatlas.de/"), "llms.txt")
+                t = (site / "llms.txt").read_text(encoding="utf-8")
+        zeilen = t.splitlines()
+        self.assertEqual(zeilen[0], "# Ratsatlas Bonn")
+        self.assertTrue(zeilen[2].startswith("> "))
+        self.assertEqual([z for z in zeilen if z.startswith("## ")],
+                         ["## Daten", "## Seiten", "## Zitieren", "## Optional"])
+        self.assertIn("Ratsatlas Bonn, Datenversion 2027.02.01. Daten: Stadt Bonn (CC0)", t)   # neueste
+        self.assertIn(dv.release_url("2027.02.01"), t)
+        self.assertIn(config.PAKET_URL, t)
+        self.assertIn("https://bonn.ratsatlas.de/data/export/bonn/dcat.jsonld", t)
+        self.assertIn(llmstxt.OPARL_LITE_MCP, t)
+        self.assertNotRegex(t, r"\d{4}-\d{2}-\d{2}T")   # kein Erzeugungszeitpunkt
+        # jede Linkzeile im Format „- [Name](Adresse)“ mit absoluter Adresse
+        for z in zeilen:
+            if z.startswith("- ["):
+                self.assertRegex(z, r"^- \[[^\]]+\]\(https://[^)\s]+\)(: .+)?$", z)
+
+    def test_llms_txt_ohne_verzeichnis(self):
+        from pipeline import llmstxt
+        with tempfile.TemporaryDirectory() as d:
+            with mock.patch.dict(os.environ, {"DATENVERSIONEN": str(Path(d) / "fehlt.tsv"), "DATENVERSION": ""}):
+                t = llmstxt.text("https://bonn.ratsatlas.de/", llmstxt._neueste())
+        self.assertIn("Datenversion JJJJ.MM.TT", t)
+        self.assertNotIn("/releases/tag/", t)
+
+    def test_zitat_im_dialog(self):
+        html = Path("site/index.html").read_text(encoding="utf-8").replace(seo.DEFAULT_URL, "https://bonn.ratsatlas.de/")
+        self.assertIn('id="about-zitat">Ratsatlas Bonn, Datenversion JJJJ.MM.TT.', html)
+        with tempfile.TemporaryDirectory() as d:
+            f = self._verzeichnis(d)
+            with mock.patch.dict(os.environ, {"DATENVERSIONEN": str(f), "DATENVERSION": ""}):
+                neu = seo._mit_zitat(html, "https://bonn.ratsatlas.de/")
+            with mock.patch.dict(os.environ, {"DATENVERSIONEN": str(Path(d) / "fehlt.tsv"), "DATENVERSION": ""}):
+                unveraendert = seo._mit_zitat(html, "https://bonn.ratsatlas.de/")
+        self.assertIn('id="about-zitat">Ratsatlas Bonn, Datenversion 2027.02.01. Daten: Stadt Bonn (CC0), '
+                      'OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/</p>', neu)
+        self.assertEqual(unveraendert, html)

@@ -530,6 +530,7 @@ body.chat-open .leaflet-left { left: calc(var(--chat-w) + 32px); }
 .about-body p, .about-body ol { margin: 0 0 8px; }
 .about-body dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; }
 .about-body dt { font-weight: 600; } .about-body dd { margin: 0; }
+.about-body .about-zitat { padding: 8px 12px; border-left: 3px solid var(--accent-fill); border-radius: 0 10px 10px 0; background: rgba(124, 58, 237, .06); overflow-wrap: anywhere; }
 
 /* Zustände der Liste */
 .panel.loading .papers { opacity: .45; pointer-events: none; }
