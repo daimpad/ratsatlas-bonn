@@ -7,10 +7,12 @@ Vorgang, mit lastmod aus dem jüngsten Datum der Quelle); so genügt eine einger
 Die Quelldateien in site/ enthalten die Adresse von GitHub Pages; dieser Schritt ersetzt sie in der
 zusammengestellten Seite (_site), damit ein Wechsel auf die eigene Domain nur SITE_URL braucht.
 Ohne Erzeugungszeitpunkte, damit sich der Branch deploy nur bei Inhaltsänderungen ändert."""
+import json
+import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from . import (aktuellseiten, begriffsseite, teilenseite, config, dossier, dreidseite, einfachseite, gebietsseiten, haushaltsseite, ratimvideo, rssseite,
+from . import (aktuellseiten, begriffsseite, teilenseite, config, datenversion, dossier, dreidseite, einfachseite, gebietsseiten, haushaltsseite, ratimvideo, rssseite,
                technikseite, vorgangsseiten, wanderung)
 from .themenseiten import ALLE as THEMENSEITEN
 
@@ -46,6 +48,37 @@ def sitemap_index(site_url, dateien):
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="{NS}">\n{eintraege}</sitemapindex>\n'
 
 
+def datensatz(site_url):
+    """Knoten „Dataset“ (schema.org) für die strukturierten Daten der Startseite (16.12.2026); die Version nur im Lauf,
+    der eine Datenversion anlegt. Das Datenpaket liegt auf GitHub Pages (config.PAKET_URL), nicht auf der Hauptadresse."""
+    knoten = {"@type": "Dataset", "@id": f"{site_url}#daten", "url": site_url,
+              "name": "Ratsatlas Bonn – Ratsvorlagen räumlich, zeitlich und nach Akteuren",
+              "description": ("Vorlagen aus dem Ratsinformationssystem der Stadt Bonn seit Oktober 2019 mit Ortsbezug, "
+                              "Beratungsfolge und Ergebnissen, federführendem Amt und abgeleiteten Angaben "
+                              "(gekennzeichnet); täglich aktualisiert, monatlich als Datenversion festgehalten."),
+              "inLanguage": "de", "isAccessibleForFree": True, "spatialCoverage": {"@type": "City", "name": "Bonn"},
+              "license": f"{site_url}data/LICENSE-DATA.md", "creator": {"@type": "Person", "name": "Damian Paderta"},
+              "isBasedOn": config.OPARL_BODY,
+              "distribution": [
+                  {"@type": "DataDownload", "encodingFormat": "application/zip", "contentUrl": config.PAKET_URL},
+                  {"@type": "DataDownload", "encodingFormat": "application/geo+json",
+                   "contentUrl": f"{site_url}data/export/bonn/vorlagen.geojson"}]}
+    if datenversion.aktuell():
+        knoten["version"] = datenversion.aktuell()
+    return knoten
+
+
+def _mit_datensatz(html, site_url):
+    """Fügt den Knoten „Dataset“ in den Graphen der strukturierten Daten ein (nur wenn es einen gibt)."""
+    m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', html, re.S)
+    if not m:
+        return html
+    graph = json.loads(m.group(2))
+    graph["@graph"] = [k for k in graph.get("@graph", []) if k.get("@type") != "Dataset"] + [datensatz(site_url)]
+    neu = "\n  " + json.dumps(graph, ensure_ascii=False) + "\n  "
+    return html[:m.start(2)] + neu + html[m.end(2):]
+
+
 def write(site=Path("_site"), site_url=None):
     site_url = site_url or config.SITE_URL
     if not site_url.endswith("/"):
@@ -53,7 +86,10 @@ def write(site=Path("_site"), site_url=None):
     for name in PAGES:
         page = site / name
         if page.exists():
-            page.write_text(gebietsseiten.neuer_tab(page.read_text(encoding="utf-8").replace(DEFAULT_URL, site_url)), encoding="utf-8")
+            html = gebietsseiten.neuer_tab(page.read_text(encoding="utf-8").replace(DEFAULT_URL, site_url))
+            if name == "index.html":
+                html = _mit_datensatz(html, site_url)
+            page.write_text(html, encoding="utf-8")
     (site / "robots.txt").write_text(robots(site_url), encoding="utf-8")
     areas = gebietsseiten.write(site, site_url)
     themen = [pfad for t in THEMENSEITEN for pfad in dossier.write(t, site, site_url, gebietsseiten._page)]

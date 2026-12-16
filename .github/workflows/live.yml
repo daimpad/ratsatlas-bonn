@@ -164,6 +164,16 @@ jobs:
           else
             echo "ok  Abruf von oparl-bonn und oparl-lite höchstens zwei Tage alt"
           fi
+          # Datenversionen (seit 16.12.2026): Die drei jüngsten verzeichneten Versionen und eine in DCAT genannte haben ein Release
+          versionen=$(curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/archiv/versionen/versionen.tsv?pruefung=$(date +%s)" 2>/dev/null | tail -n +2 | tail -n 3 | cut -f1) || versionen=""
+          dcat=$(curl -fsSL https://bonn.ratsatlas.de/data/export/bonn/dcat.jsonld | python3 -c 'import json,sys;print(json.load(sys.stdin).get("dcat:version",""))') || dcat=""
+          for v in $(printf '%s\n%s\n' "$versionen" "$dcat" | grep -E '^[0-9]{4}\.[0-9]{2}\.[0-9]{2}(\.[0-9]+)?$' | sort -u); do
+            if curl -fsS -o /dev/null --retry 3 --retry-delay 5 "https://api.github.com/repos/${{ github.repository }}/releases/tags/daten-$v"; then
+              echo "ok  Datenversion $v mit Release"
+            else
+              echo "::error::Datenversion $v ohne Release daten-$v (Job version in pages.yml)"; fail=1
+            fi
+          done
           # Holt der eigene Server den Branch deploy ab? Gleicher Stand wie im Branch (21.10.2026: Server blieb
           # elf Stunden auf einem älteren Stand, die Prüfung auf zwei Tage bemerkte es nicht)
           gen() { curl -fsSL "$1?pruefung=$(date +%s)" | python3 -c 'import json,sys;print(json.load(sys.stdin)["meta"]["generated_at"])'; }

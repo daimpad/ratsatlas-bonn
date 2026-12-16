@@ -15,6 +15,10 @@ on:
         description: "IndexNow: alle Adressen der Sitemaps melden (einmalig), nicht nur die geänderten"
         type: boolean
         default: false
+      datenversion:
+        description: "Datenversion anlegen (GitHub-Release mit Datenpaket und DCAT, Zeile im Verzeichnis im Branch archiv)"
+        type: boolean
+        default: false
 
 # Rechte je Job (Härtung 01.11.2026): Lesen als Vorgabe, Schreiben nur, wo ein Job es braucht
 permissions:
@@ -30,6 +34,7 @@ jobs:
     timeout-minutes: 90   # üblich sind 25 Minuten; ohne Grenze blockierte ein hängender Lauf die Gruppe pages bis zu 6 Stunden
     outputs:
       deploy_sha: ${{ steps.deploy.outputs.sha }}
+      datenversion: ${{ steps.datenversion.outputs.version }}
     permissions:
       contents: write   # Branches deploy und kurzfassungen
       pages: read       # configure-pages liest die Einstellungen von GitHub Pages
@@ -45,6 +50,28 @@ jobs:
 
       - name: Abhängigkeiten
         run: pip install --require-hashes -r requirements.txt
+
+      # Datenversion (16.12.2026, nach dem Vorbild von Tractanda): am 1. des Monats im täglichen Lauf und auf Knopfdruck
+      # (Eingabe datenversion); Name nach dem Tag, bei einem zweiten Release am selben Tag mit Zähler (Tags daten-*).
+      # Vor dem Export, damit DCAT, strukturierte Daten und die Seite rss/ dieselbe Version nennen wie das Release.
+      - name: Datenversion bestimmen
+        id: datenversion
+        env:
+          ANLASS: ${{ github.event_name }}
+          KNOPF: ${{ inputs.datenversion }}
+        run: |
+          v=""
+          if [ "$ANLASS" = "schedule" ] || { [ "$ANLASS" = "workflow_dispatch" ] && [ "$KNOPF" = "true" ]; }; then
+            v=$(python -c "import sys; from pipeline import datenversion as d; print(d.bestimmen(sys.argv[1], []))" "$ANLASS")
+            if [ -n "$v" ]; then
+              tags=$(git ls-remote --tags "https://github.com/${{ github.repository }}.git" "refs/tags/daten-*") \
+                || { echo "Tags nicht abrufbar – keine Datenversion bestimmbar"; exit 1; }
+              v=$(python -c "import sys; from pipeline import datenversion as d; print(d.bestimmen(sys.argv[1], sys.argv[2]))" "$ANLASS" "$tags")
+            fi
+          fi
+          echo "DATENVERSION=$v" >> "$GITHUB_ENV"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "Datenversion dieses Laufs: ${v:-keine}"
 
       # Der letzte erfolgreiche Abruf dient als Rückfall, falls eine Quelle nicht antwortet.
       - name: Rohdaten des letzten Laufs
@@ -250,6 +277,18 @@ jobs:
         env:
           BAUSTELLEN_ARCHIV: _archiv
 
+      # Zeile des Verzeichnisses, Text des Release, Datenpaket und DCAT dieses Laufs für den Job version
+      - name: Datenversion vorbereiten
+        if: env.DATENVERSION != ''
+        run: python -m pipeline datenversion
+
+      - name: Dateien der Datenversion für den Job version
+        if: env.DATENVERSION != ''
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: _datenversion
+          key: datenversion-${{ github.run_id }}
+
       - name: Seite zusammenstellen (Frontend, Exporte, Flächen)
         run: |
           mkdir -p _site/data/geo
@@ -427,6 +466,66 @@ jobs:
         env:
           DEPLOY_DIR: _deploy
           INDEXNOW_ALLE: ${{ inputs.indexnow_alle }}
+
+  # Datenversion (16.12.2026): GitHub-Release daten-<version> mit Datenpaket und DCAT dieses Laufs (nicht als neueste
+  # Version markiert, die bleibt dem Code vorbehalten) und eine Zeile im Verzeichnis versionen/versionen.tsv im Branch
+  # archiv, die nur angehängt wird. Nach dem Veröffentlichen; ein Ausfall von GitHub Pages hält sie nicht auf, denn das
+  # Release trägt sein eigenes Datenpaket.
+  version:
+    needs: [build, deploy]
+    if: ${{ !cancelled() && needs.build.result == 'success' && needs.build.outputs.datenversion != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write   # Release und Branch archiv
+    steps:
+      - name: Dateien der Datenversion
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: _datenversion
+          key: datenversion-${{ github.run_id }}
+          fail-on-cache-miss: true
+
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          V: ${{ needs.build.outputs.datenversion }}
+        run: |
+          cd _datenversion
+          # bei einem wiederholten Job: Release schon da, dann nur noch das Verzeichnis nachtragen
+          if gh release view "daten-$V" --repo "${{ github.repository }}" > /dev/null 2>&1; then
+            echo "::notice::Release daten-$V gibt es schon"; exit 0
+          fi
+          gh release create "daten-$V" --repo "${{ github.repository }}" --target "$GITHUB_SHA" --latest=false \
+            --title "Datenversion $V" --notes-file notiz.md "ratsatlas-bonn-daten-$V.zip" "dcat-$V.jsonld"
+
+      - name: Verzeichnis der Versionen (Branch archiv)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          V: ${{ needs.build.outputs.datenversion }}
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          # bis zu drei Versuche: baustellen.yml schreibt in denselben Branch
+          for versuch in 1 2 3; do
+            rm -rf _archiv
+            rc=0; git ls-remote --exit-code --heads "$url" archiv > /dev/null || rc=$?
+            if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then echo "Abfrage des Branches archiv gescheitert ($rc)"; exit 1; fi
+            if [ "$rc" -eq 0 ]; then git clone -q --depth 1 --branch archiv "$url" _archiv; else git init -q -b archiv _archiv; fi
+            mkdir -p _archiv/versionen
+            f=_archiv/versionen/versionen.tsv
+            [ -f "$f" ] || cp _datenversion/kopf.tsv "$f"
+            # Zeilen werden nur angehängt: Kopf unverändert, Version noch nicht verzeichnet
+            head -n 1 "$f" | cmp -s - _datenversion/kopf.tsv || { echo "::error::Kopf von $f weicht ab"; exit 1; }
+            if cut -f1 "$f" | grep -qx "$V"; then echo "Version $V steht schon im Verzeichnis"; exit 0; fi
+            cat _datenversion/zeile.tsv >> "$f"
+            git -C _archiv config user.name "github-actions[bot]"
+            git -C _archiv config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git -C _archiv add versionen/versionen.tsv
+            git -C _archiv commit -q -m "Datenversion $V"
+            if git -C _archiv push -q "$url" HEAD:archiv; then echo "Version $V verzeichnet"; exit 0; fi
+            sleep $(( versuch * 10 ))
+          done
+          echo "::error::Zeile für $V nicht in den Branch archiv geschrieben"; exit 1
 
   # Neue Kurzfassungen (Mistral; täglich höchstens 500, nach einem Merge 50) nach dem Veröffentlichen, damit die Seite
   # nicht auf das Sprachmodell wartet; sie erscheinen mit dem nächsten Lauf. Rohdaten und Volltexte aus dem Zwischen-

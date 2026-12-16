@@ -16,3 +16,7 @@ Dieser Branch wird täglich vom Workflow `baustellen.yml` im Repository [daimpad
 | `STAND.json` | letzter Abruf je Feed: Zeitpunkt, Versuche, Anzahl, Prüfsumme |
 
 Eine Baustelle gilt nur als entfallen, wenn alle drei Feeds vollständig abgerufen wurden (der Dienst antwortet zeitweise mit HTTP 400). `adresse` enthält teils Hausnummern als Bezugspunkt der Baumaßnahme; der Ratsatlas zeigt Baustellen höchstens auf Straßenebene.
+
+## Verzeichnis der Datenversionen
+
+`versionen/versionen.tsv` (seit 16.12.2026, Job `version` in `pages.yml`): eine Zeile je Datenversion des Ratsatlas Bonn mit Version, Datum, Zahl der Vorlagen, der Vorlagen mit Ortsbezug und der Kurzfassungen, Kennungen der Anweisung, Commit des Codes und SHA-256 des Datenpakets. Zeilen werden nur angehängt, nie geändert. Datenpaket und DCAT-Beschreibung jeder Version liegen im Release `daten-<version>`.

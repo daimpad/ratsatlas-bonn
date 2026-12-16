@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 
-from pipeline import gebietsseiten, seo
+from pipeline import config, gebietsseiten, seo
 
 SITE = Path(__file__).resolve().parent.parent / "site"
 
@@ -71,7 +71,8 @@ class Auffindbarkeit(unittest.TestCase):
             seo.write(site, "https://ris-bonn.example/")
             for name in seo.PAGES:
                 text = (site / name).read_text(encoding="utf-8")
-                self.assertNotIn(seo.DEFAULT_URL, text, name)
+                # das Datenpaket liegt nur auf GitHub Pages (config.PAKET_URL; Knoten „Dataset“ seit 16.12.2026)
+                self.assertNotIn(seo.DEFAULT_URL, text.replace(config.PAKET_URL, ""), name)
                 self.assertIn("https://ris-bonn.example/", text)
             h = head((site / "index.html").read_text(encoding="utf-8"))
             self.assertEqual(next(x["href"] for x in h.links if x["rel"] == "canonical"), "https://ris-bonn.example/")
