@@ -57,7 +57,7 @@
  },
  "dct:publisher": {
   "@type": "foaf:Agent",
-  "foaf:name": "allris-bonn (Hackathon „Hack den Stadtrat“)",
+  "foaf:name": "Ratsatlas Bonn (Hackathon „Hack den Stadtrat“)",
   "foaf:homepage": {
    "@id": "https://github.com/daimpad/ratsatlas-bonn"
   }
@@ -73,6 +73,7 @@
  "dcat:landingPage": {
   "@id": "https://bonn.ratsatlas.de/"
  },
+ "dcat:version": "2026.12.16",
  "dcat:distribution": [
   {
    "@id": "https://bonn.ratsatlas.de/data/export/bonn/vorlagen.geojson",

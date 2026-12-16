@@ -33,7 +33,7 @@
       <p class="meta">Neue Vorlagen und Beratungsergebnisse aus allen Gebieten, die letzten 100 Einträge, aktualisiert einmal am Tag, frühmorgens. Ohne Kopierknopf: Adresse im Feld markieren und kopieren (Strg+C, am Mac ⌘+C).</p>
     </section>
 
-    <nav class="thema-sprung" aria-labelledby="sprung-h"><h2 id="sprung-h">Auf dieser Seite</h2><p><a href="#abonnieren">Einfach abonnieren</a> · <a href="#einbinden">In eine Website einbinden</a> · <a href="#technik">Automatisiert weiterverarbeiten</a></p></nav>
+    <nav class="thema-sprung" aria-labelledby="sprung-h"><h2 id="sprung-h">Auf dieser Seite</h2><p><a href="#abonnieren">Einfach abonnieren</a> · <a href="#einbinden">In eine Website einbinden</a> · <a href="#technik">Automatisiert weiterverarbeiten</a> · <a href="#versionen">Datenversionen</a></p></nav>
 
     <section class="rss-zugang" id="abonnieren" aria-labelledby="abonnieren-t">
       <p class="rss-fuer">Für alle, ohne Vorkenntnisse</p>
@@ -96,6 +96,17 @@ for eintrag in feed.findall(&quot;a:entry&quot;, ATOM):
     print(datum[:10], titel, karte)
 </code></pre>
       <p class="rss-weiter"><button type="button" class="rss-knopf rss-zweit" data-kopieren="#rss-python" hidden>Beispiel kopieren</button> <a href="../data/export/bonn/feeds/ganz-bonn.xml" type="application/atom+xml">Feed direkt ansehen</a> · <a href="https://github.com/daimpad/ratsatlas-bonn/blob/main/pipeline/publish.py" target="_blank" rel="noopener">Erzeugung der Feeds (Quelltext)</a></p>
+    </section>
+
+    <section class="rss-zugang" id="versionen" aria-labelledby="versionen-t">
+      <p class="rss-fuer">Für Forschung, Redaktionen und alle, die Daten zitieren</p>
+      <h2 id="versionen-t">Datenversionen</h2>
+      <p>Die Karte zeigt täglich den neuesten Stand. Eine Datenversion hält einen Stand dauerhaft fest: Datenpaket (Zip) und DCAT-Beschreibung eines Laufs als Release auf GitHub. Sie entsteht am 1. jedes Monats und heißt nach dem Tag, an dem sie entsteht.</p>
+      <ul class="rss-versionen"><li><a href="https://github.com/daimpad/ratsatlas-bonn/releases/tag/daten-2026.12.16" target="_blank" rel="noopener">Datenversion 2026.12.16</a> · 16.12.2026</li></ul>
+      <h3>Zitierhinweis</h3>
+      <p class="rss-zitat">Ratsatlas Bonn, Datenversion 2026.12.16. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/</p>
+      <p>Für den tagesaktuellen Stand nennen Sie statt der Version das Datum Ihres Abrufs: „Datenstand TT.MM.JJJJ“.</p>
+      <details class="hh-mehr meta-acc"><summary>Verzeichnis und Prüfsummen</summary><p>Jede Version steht mit Zahl der Vorlagen, Commit des Codes und SHA-256 des Datenpakets im <a href="https://github.com/daimpad/ratsatlas-bonn/blob/archiv/versionen/versionen.tsv" target="_blank" rel="noopener">Verzeichnis der Versionen</a>; Zeilen werden nur angehängt, nie geändert. Vorbild sind die Datenversionen von Tractanda (ETH Zürich).</p></details>
     </section>
     <p><a href="../">Zur Karte</a> · <a href="../thema/">Themenseiten</a> · <a href="../gebiete/">Alle Gebiete</a></p>
     <script src="../rss.js" defer></script>
