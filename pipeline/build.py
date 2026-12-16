@@ -81,6 +81,17 @@ def ohne_hausnummer(text):
     return out or None
 
 
+def sitzung_lite(lc):
+    """Sitzung einer Beratung aus OParl-Lite: die des Tagesordnungspunkts, wenn es einen gibt, sonst die der
+    Beratung (geplante Sitzung ohne Tagesordnungspunkt).
+
+    Nummer und Ergebnis gehören zum Tagesordnungspunkt und damit zu dessen Sitzung. Die Beratung nennt oft keine
+    Sitzung (bei 289 von 1.000 jüngeren Beratungen nur der Tagesordnungspunkt) oder eine andere desselben Gremiums,
+    etwa die abgebrochene statt der Fortsetzung oder die nächste nach einer Vertagung (Phase 0 „Ratsgeschehen in
+    Zahlen“, 16.12.2026: 1.060 Beratungen ohne Sitzungstag)."""
+    return (lc.get("agendaItem") or {}).get("meeting") or lc.get("meeting")
+
+
 def build():
     for path in (config.PAPERS, config.ORGANIZATIONS):
         if not path.exists():
@@ -145,7 +156,7 @@ def build():
             if name.startswith("Bezirksvertretung "):
                 bezirke.add(name.removeprefix("Bezirksvertretung "))
             lc = lite.get(c["id"]) or {}
-            m, a = lc.get("meeting"), lc.get("agendaItem")
+            m, a = sitzung_lite(lc), lc.get("agendaItem")
             if m:
                 meetings[m["uri"]] = (m["uri"], m.get("name"), m.get("startDate"),
                                       int(bool(m.get("cancelled"))))
