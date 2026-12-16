@@ -104,6 +104,9 @@ jobs:
             check "${base}zu-und-wegzuege/" "<h1>Zu- und Wegzüge"
             check "${base}3d/" "<h1>Bonn in 3D"
             check "${base}3d/orte.json" '"ortsteile"'
+            # Ratsgeschehen in Zahlen (16.12.2026): Seite und CSV mit Kopf
+            check "${base}in-zahlen/" "<h1>Ratsgeschehen in Zahlen"
+            check "${base}in-zahlen/daten/alle.csv" "kennzahl,kategorie,merkmal,wert,von,bis"
             # llms.txt und Zitierhinweis im Dialog „Über“ (16.12.2026)
             check "${base}llms.txt" "# Ratsatlas Bonn"
             check "$base" 'id="about-zitat"'

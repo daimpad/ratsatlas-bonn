@@ -12,8 +12,8 @@ import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from . import (aktuellseiten, begriffsseite, teilenseite, config, datenversion, dossier, dreidseite, einfachseite, gebietsseiten, haushaltsseite, llmstxt, ratimvideo, rssseite,
-               technikseite, vorgangsseiten, wanderung)
+from . import (aktuellseiten, begriffsseite, teilenseite, config, datenversion, dossier, dreidseite, einfachseite, gebietsseiten, haushaltsseite,
+               inzahlen, llmstxt, ratimvideo, rssseite, technikseite, vorgangsseiten, wanderung)
 from .themenseiten import ALLE as THEMENSEITEN
 
 DEFAULT_URL = "https://daimpad.github.io/ratsatlas-bonn/"  # Platzhalter in site/, wird durch SITE_URL ersetzt
@@ -105,6 +105,7 @@ def write(site=Path("_site"), site_url=None):
     areas = gebietsseiten.write(site, site_url)
     themen = [pfad for t in THEMENSEITEN for pfad in dossier.write(t, site, site_url, gebietsseiten._page)]
     themen = dossier.uebersicht(THEMENSEITEN, site, site_url, gebietsseiten._page) + themen
+    themen += inzahlen.write(site, site_url, gebietsseiten._page, THEMENSEITEN)
     themen += haushaltsseite.write(site, site_url, gebietsseiten._page)
     themen += rssseite.write(site, site_url, gebietsseiten._page)
     themen += begriffsseite.write(site, site_url, gebietsseiten._page)

@@ -53,6 +53,7 @@ Hinweise zur Verwendung:
 
 - [Karte]({site_url}): Vorlagen nach Ortsteil und Stadtbezirk, Vorgang mit Prozesslinie
 - [Themenseiten]({site_url}thema/): zehn Themen mit Strängen, Sitzungen und Haushalt
+- [Ratsgeschehen in Zahlen]({site_url}in-zahlen/): Sitzungen, Vorlagen, Entscheidungen, Themen, Orte, Ämter, Gremien und Fraktionen, mit CSV-Dateien
 - [Haushalt auf einen Blick]({site_url}haushalt/)
 - [Begriffe]({site_url}begriffe/): Vorlagenarten, Gremien, Ergebnisse und Kürzel mit Fundstelle
 - [Der Ratsatlas in Einfacher Sprache]({site_url}einfach/)
