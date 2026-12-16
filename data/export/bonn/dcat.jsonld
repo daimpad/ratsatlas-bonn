@@ -73,7 +73,6 @@
  "dcat:landingPage": {
   "@id": "https://bonn.ratsatlas.de/"
  },
- "dcat:version": "2026.12.16",
  "dcat:distribution": [
   {
    "@id": "https://bonn.ratsatlas.de/data/export/bonn/vorlagen.geojson",

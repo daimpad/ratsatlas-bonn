@@ -1,0 +1,42 @@
+# Ratsatlas Bonn
+
+> Der Ratsatlas Bonn zeigt, womit sich Rat, Bezirksvertretungen und Ausschüsse der Stadt Bonn beschäftigen: Vorlagen seit Oktober 2019 auf einer Karte (wo?), mit ihrer Beratungsfolge (wann, mit welchem Ergebnis?) und mit federführendem Amt, Gremien und einreichenden Fraktionen (wer?). Grundlage ist die OParl-API der Stadt Bonn; die Seite wird täglich neu erzeugt.
+
+Hinweise zur Verwendung:
+
+- Maßgeblich ist immer das Original im Ratsinformationssystem der Stadt Bonn; jede Vorlage verlinkt dorthin.
+- Abgeleitete Angaben (Ort aus Titel oder Text, Thema, Kurzfassungen eines Sprachmodells) sind als solche gekennzeichnet und können ungenau sein. Eine Kurzfassung belegt keinen Beschluss.
+- Texte der Dokumente werden weder veröffentlicht noch zitiert. Hausnummern und Flurstücke von Privatpersonen sind ausgeblendet.
+
+## Daten
+
+- [Datenpaket (Zip)](https://daimpad.github.io/ratsatlas-bonn/data/export/allris-bonn-export.zip): Vorlagen, Beratungen, Ortsbezüge, Prüfprotokolle und Lizenzen des letzten Laufs
+- [Vorlagen mit Ortsbezug (GeoJSON)](https://bonn.ratsatlas.de/data/export/bonn/vorlagen.geojson)
+- [Beschreibung des Datensatzes (DCAT-AP)](https://bonn.ratsatlas.de/data/export/bonn/dcat.jsonld)
+- [Neue Vorlagen in ganz Bonn (Atom-Feed)](https://bonn.ratsatlas.de/data/export/bonn/feeds/ganz-bonn.xml)
+- [Sitzungskalender (iCalendar)](https://bonn.ratsatlas.de/data/export/bonn/termine.ics)
+- [Datenversionen](https://bonn.ratsatlas.de/rss/#versionen): monatlich festgehaltene Stände als Release auf GitHub
+- [Lizenzen der Daten](https://bonn.ratsatlas.de/data/LICENSE-DATA.md): Stadt Bonn CC0, OParl-Lite Bonn CC BY 4.0, OpenStreetMap ODbL
+
+## Seiten
+
+- [Karte](https://bonn.ratsatlas.de/): Vorlagen nach Ortsteil und Stadtbezirk, Vorgang mit Prozesslinie
+- [Themenseiten](https://bonn.ratsatlas.de/thema/): zehn Themen mit Strängen, Sitzungen und Haushalt
+- [Haushalt auf einen Blick](https://bonn.ratsatlas.de/haushalt/)
+- [Begriffe](https://bonn.ratsatlas.de/begriffe/): Vorlagenarten, Gremien, Ergebnisse und Kürzel mit Fundstelle
+- [Der Ratsatlas in Einfacher Sprache](https://bonn.ratsatlas.de/einfach/)
+- [So funktioniert der Ratsatlas](https://bonn.ratsatlas.de/technik/): Quellen, Datenfluss, Zeitplan
+- [Inhalte abonnieren und weiterverwenden](https://bonn.ratsatlas.de/rss/)
+- [Seiten je Vorgang (Sitemap)](https://bonn.ratsatlas.de/sitemap-vorgaenge.xml)
+
+## Zitieren
+
+Ratsatlas Bonn, Datenversion JJJJ.MM.TT. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+
+Die Versionen stehen unter „Datenversionen“ (Link oben). Für den tagesaktuellen Stand statt der Version das Datum des Abrufs nennen: „Datenstand TT.MM.JJJJ“.
+
+## Optional
+
+- [OParl-API der Stadt Bonn](https://www.bonn.sitzung-online.de/oparl/bodies/1): Primärquelle, CC0
+- [OParl-Lite Bonn, MCP-Zugang](https://oparl.bonn.machdenstaat.de/mcp): eigener Dienst von machdenstaat (nicht Teil des Ratsatlas), Vorlagen, Sitzungen und Suche für Sprachmodelle; Inhalte CC BY 4.0
+- [Quellcode](https://github.com/daimpad/ratsatlas-bonn): MIT
