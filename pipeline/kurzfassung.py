@@ -19,6 +19,7 @@ import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from pathlib import Path
 
 from . import config, maske, sprachmodell, volltext
@@ -42,6 +43,10 @@ GEGENLESEN_AKTIV = False   # Fassung 6: kein messbarer Gewinn, daher abgeschalte
 MAX_JE_LAUF = int(os.environ.get("KURZFASSUNG_MAX", "50"))   # zuerst klein, um Kosten und Güte zu messen
 MAX_ZEICHEN = 12000
 UEBERNAHME_WOERTER = 6
+# Stand der Prüfungen (17.12.2026): Mit Stand 2 gelten Zahlen in anderer Schreibweise und Gremien der Beratungsfolge als
+# belegt. Verworfene Kurzfassungen, deren gespeicherter Grund damit entfällt, werden einmal neu angefragt
+# (Entscheidung des Auftraggebers 17.12.2026: Prüfung berichtigen und die betroffenen nachholen); gültige nicht.
+PRUEFSTAND = 2
 MAX_VERSUCHE = 3   # gescheiterte Anfragen werden in späteren Läufen wiederholt, dann übersprungen
 # Fehler, die das Konto betreffen (Schlüssel, Zahlung, Rechte, Kontingent), und eine Serie gescheiterter Anfragen
 # beenden den Lauf, ohne die Dokumente als gescheitert zu zählen (Code-Prüfung 24.10.2026: ein Ausfall von drei Tagen
@@ -250,28 +255,112 @@ def ohne_kostensatz(kurz, text):
     return " ".join(s for s in saetze if not KOSTEN_SATZ.search(s)).strip()
 
 
+# Zahlen in anderer Schreibweise (Prüfung der verworfenen Kurzfassungen, 17.12.2026: 121 von 168 Verwerfungen wegen
+# einer Zahl waren Fehlalarme, etwa „75.000“ für „75.000,00 €“ oder „1,25 Mio.“ für 1.250.000)
+EINHEIT = re.compile(r"\s*(Mrd\.?|Milliarden?|Mio\.?|Millionen|Million|Tsd\.?|Tausend)(?!\w)")
+FAKTOREN = (10 ** 3, 10 ** 6, 10 ** 9)
+
+
+def _wert(z):
+    """Zahl in deutscher Schreibweise (Tausenderpunkte, Dezimalkomma) als Decimal, sonst None (etwa Datumsteile oder
+    lange Ziffernfolgen wie Aktenzeichen, die kein Betrag sind)."""
+    if len(re.sub(r"\D", "", z)) <= 15 and re.fullmatch(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?", z):
+        return Decimal(z.replace(".", "").replace(",", "."))
+    return None
+
+
+def _faktor(einheit):
+    e = einheit.lower()
+    return 10 ** 9 if e.startswith(("mrd", "milliard")) else 10 ** 6 if e.startswith(("mio", "million")) else 10 ** 3
+
+
+def _gerundet(w, stellen, werte, faktoren):
+    """Ist w ein Wert des Textes, geteilt durch einen der Faktoren und richtig gerundet auf `stellen` Nachkommastellen?"""
+    q = Decimal(1).scaleb(-stellen)
+    try:
+        return any((v / f).quantize(q, rounding=ROUND_HALF_UP) == w for v in werte for f in faktoren)
+    except InvalidOperation:   # mehr Stellen, als Decimal genau darstellt: nicht belegt
+        return False
+
+
+def _werte(text):
+    return {w for w in map(_wert, ZAHL.findall(text or "")) if w is not None}
+
+
+def anders_geschrieben(z, danach, werte):
+    """Gibt die Zahl z der Kurzfassung einen Wert des Textes in anderer Schreibweise wieder? Gleicher Wert („75.000“ für
+    „75.000,00“) oder, nur mit „Tsd.“, „Mio.“ oder „Mrd.“ dahinter, eine Umrechnung, genau oder richtig gerundet auf die
+    genannten Stellen („1,6 Mio.“ für 1.596.000). Lose Rundungen („127.000“ für 126.950) gelten nicht."""
+    w = _wert(z)
+    if w is None:
+        return False
+    if w in werte:
+        return True
+    e = EINHEIT.match(danach or "")
+    return bool(e) and _gerundet(w, len(z.split(",")[1]) if "," in z else 0, werte, (_faktor(e.group(1)),))
+
+
 def fremde_zahl(kurz, text):
     """Erste Zahl (ab zwei Ziffern) der Kurzfassung, die so nicht im Text steht, sonst None."""
     tausender = lambda t: re.sub(r"(?<=\d)\.(?=\d{3}\b)", "", t)
     quelle = set()
     for z in ZAHL.findall(text or ""):   # auch Teile von Datumsangaben („31.12.2024“ → „2024“)
         quelle |= {tausender(z), *re.split(r"[.,]", z)}
-    for z in ZAHL.findall(kurz or ""):
-        if len(re.sub(r"\D", "", z)) >= 2 and tausender(z) not in quelle:
+    werte = None
+    for m in ZAHL.finditer(kurz or ""):
+        z = m.group()
+        if len(re.sub(r"\D", "", z)) < 2 or tausender(z) in quelle:
+            continue
+        werte = _werte(text) if werte is None else werte
+        if not anders_geschrieben(z, kurz[m.end():], werte):
             return z
     return None
 
 
-def fremder_akteur(kurz, quelle):
-    """Fraktion oder Gremium, das die Kurzfassung nennt, Titel und Text aber nicht (sonst None)."""
+def fremder_akteur(kurz, quelle, gremien=""):
+    """Fraktion oder Gremium, das die Kurzfassung nennt, Titel und Text aber nicht (sonst None). Ein Gremium ist auch
+    belegt, wenn die Beratungsfolge es nennt (`gremien`: Namen aus der OParl-API, öffentlich; 17.12.2026), eine
+    Fraktion nur durch Titel oder Text."""
     for name, rx in {**PARTEIEN, **GREMIEN}.items():
-        if re.search(rx, kurz or "") and not re.search(rx, quelle or ""):
+        beleg = quelle if name in PARTEIEN else f"{quelle or ''} {gremien or ''}"
+        if re.search(rx, kurz or "") and not re.search(rx, beleg or ""):
             return name
     return None
 
 
-def pruefe(kurz, text, titel=""):
-    """Grund, aus dem eine Kurzfassung verworfen wird, oder None."""
+_ORGS = {}
+
+
+def gremien_von(p):
+    """Namen der Gremien der Beratungsfolge einer Vorlage (OParl `consultation[].organization`, organizations.json)."""
+    path = config.ORGANIZATIONS
+    if path not in _ORGS:
+        _ORGS[path] = ({o["id"]: o.get("name") or "" for o in json.loads(path.read_text(encoding="utf-8"))}
+                       if path.exists() else {})
+    return "; ".join(_ORGS[path].get(u, "") for c in p.get("consultation") or [] for u in c.get("organization") or [])
+
+
+def nachholen(r, text, p):
+    """Verworfene Kurzfassung (aktuelle Fassung und aktueller Modellstand), deren gespeicherter Grund nach den Prüfungen
+    des PRUEFSTAND entfällt: eine Zahl in anderer Schreibweise oder ein Gremium der Beratungsfolge. Der Entwurf ist nicht
+    aufbewahrt, daher fehlt die Einheit hinter einer Zahl; hier gilt jede Einheit. Die neue Kurzfassung durchläuft danach
+    die volle Prüfung."""
+    v = r.get("verworfen") or ""
+    if r.get("pruefstand", 1) >= PRUEFSTAND or r.get("fassung", 1) != FASSUNG or r.get("modellstand", 1) != MODELLSTAND:
+        return False
+    if v.startswith("Zahl nicht im Text: "):
+        z = v.split(": ", 1)[1]
+        main = re.sub(r"\s+", " ", volltext.clean(text)[0]).strip()[:MAX_ZEICHEN]
+        werte, w = _werte(f"{p.get('name') or ''} {main}"), _wert(z)
+        return w is not None and (w in werte or _gerundet(w, len(z.split(",")[1]) if "," in z else 0, werte, FAKTOREN))
+    if v.startswith("nicht in Titel oder Text: "):
+        name = v.split(": ", 1)[1]
+        return name in GREMIEN and bool(re.search(GREMIEN[name], gremien_von(p)))
+    return False
+
+
+def pruefe(kurz, text, titel="", gremien=""):
+    """Grund, aus dem eine Kurzfassung verworfen wird, oder None. `gremien`: Namen der Gremien der Beratungsfolge."""
     if not kurz:
         return "zu kurz"
     if uebernahme(kurz, text, erlaubt=[titel, *namen()]):
@@ -283,7 +372,7 @@ def pruefe(kurz, text, titel=""):
     z = fremde_zahl(kurz, f"{titel} {text}")   # Zahlen im Titel („Controllingbericht 2023“) zählen mit
     if z:
         return f"Zahl nicht im Text: {z}"
-    a = fremder_akteur(kurz, f"{titel} {text}")
+    a = fremder_akteur(kurz, f"{titel} {text}", gremien)
     if a:
         return f"nicht in Titel oder Text: {a}"
     return None
@@ -367,7 +456,7 @@ def _ergebnis(kurz, grund):
     2026, Nr. 25: der Branch `kurzfassungen` ist öffentlich, 2.861 Entwürfe mit unbelegten Angaben waren dort lesbar).
     Das Feld `entwurf` bleibt leer bestehen; vorhandene Entwürfe werden beim nächsten Lauf ein letztes Mal geprüft
     und dann entfernt. Ändern sich die Regeln, entsteht eine verworfene Kurzfassung erst mit einer neuen Fassung
-    (FASSUNG) neu."""
+    (FASSUNG) neu, oder nach einer Berichtigung der Prüfungen, wenn ihr Grund entfällt (PRUEFSTAND, nachholen)."""
     if not grund:
         return {"kurzfassung": kurz, "verworfen": None, "entwurf": None}
     return {"kurzfassung": None, "verworfen": grund, "entwurf": None}
@@ -419,7 +508,8 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
         elif r.get("fassung", 1) == FASSUNG and kurz and r.get("datei") in texts:
             main = re.sub(r"\s+", " ", volltext.clean(texts[r["datei"]]["text"])[0]).strip()[:MAX_ZEICHEN]
             kurz = ohne_kostensatz(glaetten(kurz), main)
-            grund = pruefe(kurz, main, (papers.get(r["datei"]) or {}).get("name") or "")
+            p = papers.get(r["datei"]) or {}
+            grund = pruefe(kurz, main, p.get("name") or "", gremien_von(p))
             r.update(_ergebnis(kurz, grund))
     for r in have.values():   # Entwürfe ohne Text im Zwischenspeicher: ebenfalls nicht länger aufbewahren
         if r.get("entwurf"):
@@ -430,12 +520,18 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
     alt = lambda uri: have[texts[uri]["sha"]].get("fassung", 1) < FASSUNG
     erneut = lambda uri: (have[texts[uri]["sha"]].get("fehler")
                           and have[texts[uri]["sha"]].get("versuche", 1) < MAX_VERSUCHE)
+    # nach einer Berichtigung der Prüfungen: betroffene Verwerfungen einmal neu (PRUEFSTAND), mit den älteren Fassungen
+    nach = {uri for uri in papers if texts[uri]["sha"] in have and not alt(uri)
+            and nachholen(have[texts[uri]["sha"]], texts[uri]["text"], papers[uri])}
+    if nach:
+        print(f"Kurzfassungen: {len(nach)} verworfene nach berichtigter Prüfung (Stand {PRUEFSTAND}) neu anzufragen")
     def lauf_mit(stand, modell, key, anfrage):
         """Ein Durchgang mit einem Modellstand; gibt (Zähler des Laufs, Stichprobenphase?) zurück."""
-        todo = ([(uri, p) for uri, p in sorted(papers.items()) if texts[uri]["sha"] in have and alt(uri)]
+        todo = ([(uri, p) for uri, p in sorted(papers.items())
+                 if texts[uri]["sha"] in have and (alt(uri) or uri in nach)]
                 + [(uri, p) for uri, p in sorted(papers.items()) if texts[uri]["sha"] not in have]
                 + [(uri, p) for uri, p in sorted(papers.items())
-                   if texts[uri]["sha"] in have and not alt(uri) and erneut(uri)])[:MAX_JE_LAUF]
+                   if texts[uri]["sha"] in have and not alt(uri) and uri not in nach and erneut(uri)])[:MAX_JE_LAUF]
         # Modellstand noch nicht freigegeben: nur die Stichprobe entsteht (etwas mehr Anfragen, weil ein Teil verworfen wird)
         probe = stand not in MODELLSTAND_FREIGEGEBEN
         neue = lambda: [r for r in have.values() if r.get("modellstand", 1) == stand and r["kurzfassung"]
@@ -584,12 +680,12 @@ def _erzeugen_alle(todo, texts, have, base, schluessel, anfrage, gegenlesen, tok
                     geaendert, kurz = neu != kurz, neu
             except Exception:   # Gegenlesen gescheitert: erste Fassung wird wie bisher geprüft
                 pass
-        grund = pruefe(kurz, main, p.get("name") or "")
+        grund = pruefe(kurz, main, p.get("name") or "", gremien_von(p))
         if not grund and stand > 1 and len(_woerter(kurz)) > MAX_WOERTER:
             grund = f"zu lang (mehr als {MAX_WOERTER} Wörter)"
         have[sha] = {"sha": sha, "datei": uri, "drucksache": p["reference"],
                      **_ergebnis(kurz, grund), "modell": modell, "modellstand": stand, "fassung": FASSUNG,
-                     "anweisung": anweisung,
+                     "pruefstand": PRUEFSTAND, "anweisung": anweisung,
                      "gegengelesen": bool(gegenlesen), "beim_gegenlesen_geaendert": geaendert,
                      "erzeugt": datetime.now(timezone.utc).date().isoformat()}
         time.sleep(0.5)

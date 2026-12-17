@@ -623,3 +623,101 @@ class ProtokollTest(unittest.TestCase):
         with mock.patch.dict(os.environ, {"SPRACHMODELL_PREISE": "mistral-large-latest=0.5/1.5"}):
             self.assertEqual(sprachmodell.kosten("mistral-large-latest", 470_000, 690_000), "1.27")
 
+
+
+class PruefstandTest(unittest.TestCase):
+    """Berichtigte Prüfung (17.12.2026): Zahlen in anderer Schreibweise, Gremien der Beratungsfolge, Nachholen."""
+
+    def setUp(self):
+        p = mock.patch.object(kurzfassung, "MODELLSTAND_FREIGEGEBEN", (1, kurzfassung.MODELLSTAND))
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_zahlen_in_anderer_schreibweise(self):
+        text = "Der Zuschuss beträgt 75.000,00 € im Jahr. Die Sanierung kostet 1.250.000 € und die Planung 1.596.000 €."
+        zahl = kurzfassung.fremde_zahl
+        self.assertIsNone(zahl("Die Stadt zahlt einen Zuschuss von 75.000 Euro.", text))     # Betrag mit Cent
+        self.assertIsNone(zahl("Die Sanierung kostet 1,25 Mio. Euro.", text))                 # genau umgerechnet
+        self.assertIsNone(zahl("Für die Planung sind rund 1,6 Millionen Euro vorgesehen.", text))  # richtig gerundet
+        self.assertIsNone(zahl("Für die Planung sind rund 1.596 Tsd. Euro vorgesehen.", text))
+        self.assertEqual(zahl("Für die Planung sind 1,6 vorgesehen.", text), "1,6")           # ohne Einheit: nur gleich
+        self.assertEqual(zahl("Die Planung kostet rund 1,5 Millionen Euro.", text), "1,5")    # falsch gerundet
+        self.assertEqual(zahl("Insgesamt kostet das 2,85 Millionen Euro.", text), "2,85")    # Summe, nicht im Text
+        lose = "Die Kosten liegen bei 126.950 € und der Rest bei 14.289,50 €."
+        self.assertEqual(zahl("Die Kosten liegen bei rund 127.000 Euro.", lose), "127.000")  # lose gerundet
+        self.assertEqual(zahl("Der Rest beträgt 14.289 Euro.", lose), "14.289")              # Cent weggelassen
+        self.assertEqual(zahl("Am 17.02 tagt der Ausschuss.", "Sitzung am 17.2.2027"), "17.02")   # kein Zahlwert
+        lang = "Aktenzeichen 1234567890123456789012345678901 und 1.250.000 €."
+        self.assertEqual(zahl("Es geht um 1,2500000000000000000000000001 Millionen Euro.", lang),
+                         "1,2500000000000000000000000001")   # zu viele Stellen: kein Absturz, nicht belegt
+
+    def test_gremium_der_beratungsfolge_ist_beleg_fraktion_nicht(self):
+        text = "Die Verwaltung schlägt vor, an der Siegburger Straße einen Fußgängerüberweg einzurichten."
+        kurz = "Die Bezirksvertretung Beuel soll über einen neuen Überweg an der Siegburger Straße entscheiden."
+        self.assertEqual(kurzfassung.fremder_akteur(kurz, text), "Bezirksvertretung")
+        self.assertIsNone(kurzfassung.fremder_akteur(kurz, text, "Bezirksvertretung Beuel; Ausschuss für Mobilität"))
+        kurz = "Die Grünen möchten einen neuen Überweg an der Siegburger Straße."
+        self.assertEqual(kurzfassung.fremder_akteur(kurz, text, "Bündnis 90/Die Grünen; Rat"), "Grüne")
+        self.assertEqual(kurzfassung.pruefe("Darüber entscheidet am Ende der Rat der Stadt Bonn nach der Beratung.", text,
+                                            "Überweg", "Rat"), None)
+
+    def _orgs(self, d):
+        orgs = Path(d) / "organizations.json"
+        orgs.write_text(json.dumps([{"id": "o/bv", "name": "Bezirksvertretung Beuel"}, {"id": "o/rat", "name": "Rat"}]))
+        kurzfassung._ORGS.clear()
+        self.addCleanup(kurzfassung._ORGS.clear)
+        return orgs
+
+    def test_gremien_von_und_nachholen(self):
+        with tempfile.TemporaryDirectory() as d:
+            with mock.patch.object(config, "ORGANIZATIONS", self._orgs(d)):
+                p = {"name": "Überweg", "consultation": [{"organization": ["o/bv"]}, {"organization": ["o/unbekannt"]}]}
+                self.assertEqual(kurzfassung.gremien_von(p), "Bezirksvertretung Beuel; ")
+                text = "Die Planung kostet 1.596.000 €. Der Zuschuss beträgt 75.000,00 €."
+                basis = {"fassung": kurzfassung.FASSUNG, "modellstand": kurzfassung.MODELLSTAND, "kurzfassung": None}
+                ja = lambda grund, **x: kurzfassung.nachholen({**basis, "verworfen": grund, **x}, text, p)
+                self.assertTrue(ja("Zahl nicht im Text: 75.000"))
+                self.assertTrue(ja("Zahl nicht im Text: 1,6"))           # Einheit unbekannt: jede gilt
+                self.assertFalse(ja("Zahl nicht im Text: 2,85"))
+                self.assertTrue(ja("nicht in Titel oder Text: Bezirksvertretung"))
+                self.assertFalse(ja("nicht in Titel oder Text: Rat"))    # nicht in der Beratungsfolge dieser Vorlage
+                self.assertFalse(ja("nicht in Titel oder Text: SPD"))    # Fraktionen nie über die Beratungsfolge
+                self.assertFalse(ja(f"wörtliche Übernahme von mehr als {kurzfassung.UEBERNAHME_WOERTER} Wörtern"))
+                self.assertFalse(ja("Zahl nicht im Text: 75.000", pruefstand=kurzfassung.PRUEFSTAND))  # nur einmal
+                self.assertFalse(ja("Zahl nicht im Text: 75.000", modellstand=1))   # nur der aktuelle Modellstand
+
+    def test_betroffene_verwerfungen_werden_einmal_neu_angefragt(self):
+        with tempfile.TemporaryDirectory() as d:
+            text = ("Die Verwaltung schlägt vor, an der Siegburger Straße einen Fußgängerüberweg einzurichten. "
+                    "Die Kosten betragen 75.000,00 € und werden aus dem Haushalt getragen.")
+            texte, papers = Path(d) / "texte.jsonl", Path(d) / "papers.jsonl"
+            texte.write_text("\n".join(json.dumps({"uri": f"f{i}", "sha": f"s{i}", "papers": [], "text": text})
+                                       for i in range(3)))
+            papers.write_text("\n".join(json.dumps({"reference": f"26000{i}", "name": "Fußgängerüberweg",
+                                                    "paperType": "Beschlussvorlage", "mainFile": {"id": f"f{i}"},
+                                                    "consultation": [{"organization": ["o/bv"]}]}) for i in range(3)))
+            out = Path(d) / "kurz"
+            out.mkdir()
+            alt = {"fassung": kurzfassung.FASSUNG, "modellstand": kurzfassung.MODELLSTAND, "kurzfassung": None,
+                   "entwurf": None, "modell": "m", "erzeugt": "2026-12-01"}
+            gueltig = "Die Bezirksvertretung Beuel soll einen neuen Überweg an der Siegburger Straße beschließen."
+            (out / "kurzfassungen.jsonl").write_text("\n".join(json.dumps(r) for r in [
+                {**alt, "sha": "s0", "datei": "f0", "drucksache": "260000", "verworfen": "Zahl nicht im Text: 75.000"},
+                {**alt, "sha": "s1", "datei": "f1", "drucksache": "260001",
+                 "verworfen": f"wörtliche Übernahme von mehr als {kurzfassung.UEBERNAHME_WOERTER} Wörtern"},
+                {**alt, "sha": "s2", "datei": "f2", "drucksache": "260002", "verworfen": None,
+                 "kurzfassung": gueltig}]) + "\n")
+            calls = []
+            def anfrage(titel, text, key):
+                calls.append(titel)
+                return "Für den neuen Überweg an der Siegburger Straße rechnet die Verwaltung mit 75.000 Euro.", {}
+            with mock.patch.dict(os.environ, {"MISTRAL_API_KEY": "test"}), mock.patch.object(config, "TEXTE", texte), \
+                    mock.patch.object(config, "PAPERS", papers), mock.patch.object(config, "ORGANIZATIONS", self._orgs(d)):
+                kurzfassung.erzeugen(out, anfrage=anfrage)
+                kurzfassung.erzeugen(out, anfrage=anfrage)   # zweiter Lauf: nichts mehr nachzuholen
+            rows = kurzfassung.laden(out)
+            self.assertEqual(len(calls), 1)                   # nur die Verwerfung wegen der Zahl
+            self.assertTrue(rows["s0"]["kurzfassung"])
+            self.assertEqual(rows["s0"]["pruefstand"], kurzfassung.PRUEFSTAND)
+            self.assertTrue(rows["s1"]["verworfen"])           # wörtliche Übernahme: nicht nachgeholt
+            self.assertEqual(rows["s2"]["kurzfassung"], gueltig)   # Gremium der Beratungsfolge: bleibt gültig
