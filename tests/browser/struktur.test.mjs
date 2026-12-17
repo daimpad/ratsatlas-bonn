@@ -40,7 +40,8 @@ test("Flächen der statistischen Bezirke, Jahr in der Adresse, Tabelle", async (
   assert.equal(await page.locator('#s-tabelle th[aria-sort="descending"]').count(), 1);
   assert.equal(await page.locator("#s-tabelle tbody tr").count(), 65);
   assert.deepEqual(await axe(page), []);
-  // zurück zur Zahl der Vorlagen: Bezirke weg, Stadtbezirke wieder da
+  // zurück zur Zahl der Vorlagen: Bezirke weg, Stadtbezirke wieder da („Flächen färben nach“ unter „Ebenen“ → „Darstellung“)
+  await page.locator(".map-menu").click();
   await page.selectOption("#nav-metric", "");
   await page.waitForFunction(() => document.querySelectorAll(".leaflet-gebiete-pane path").length < 65);
   assert.ok(!(await page.evaluate(() => location.search.includes("sjahr"))));
@@ -59,7 +60,8 @@ test("Steckbrief: Endenich (zwei Bezirke), Beuel-Mitte (geteilt), ganz Bonn mit 
   };
   await page.goto(SITE + "?gebiet=ortsteil:endenich", { waitUntil: "networkidle" });
   let box = await offen();
-  assert.match(await box.textContent(), /Strukturdaten zu Endenich/);
+  assert.equal(await page.locator("#zahlen-h").textContent(), "Zahlen zu Endenich");
+  assert.match(await box.locator(":scope > summary").textContent(), /^Strukturdaten/);
   assert.match(await box.textContent(), /Statistische Bezirke in Endenich/);
   assert.ok(await box.locator("svg.s-linie").count() > 0);
   await page.goto(SITE + "?gebiet=ortsteil:beuel-mitte", { waitUntil: "networkidle" });

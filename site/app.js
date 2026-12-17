@@ -143,10 +143,11 @@
   const THEME_METHOD = { amt: "Amt", gremium: "Gremium", stichwort: "Stichwort im Titel" };
 
   // --- Flächen ein- und ausklappen ---------------------------------------------------------------
-  const SHEETS = ["panel-list", "panel-detail", "panel-auswertung", "panel-termine", "panel-prozesse", "panel-mitmachen", "timeline-wrap", "panel-assistent"];
+  const SHEETS = ["panel-list", "panel-detail", "panel-prozesse", "panel-mitmachen", "timeline-wrap", "panel-assistent"];
   const LEFT = ["panel-list", "panel-assistent"];  // Liste und Assistent teilen sich die linke Seite
-  const OVERLAYS = ["panel-auswertung", "panel-termine", "panel-prozesse", "panel-mitmachen"];
-  const toggleFor = (id) => document.querySelector(`.toggle[data-panel="${id}"]`);
+  const OVERLAYS = ["panel-prozesse", "panel-mitmachen"];
+  // 17.12.2026: auch „Wer entscheidet“ und „Mitmachen“ in der Leiste sind Schalter ihrer Fläche (data-panel)
+  const toggleFor = (id) => document.querySelector(`.nav [data-panel="${id}"]`);
   // Ratsassistent (site/chat/ui.js und sechs weitere Module) erst laden, wenn die Fläche zum ersten Mal aufgeht
   // oder die Schaltfläche den Fokus bekommt; der Seitenstart braucht ihn nicht
   let chatReady = null, chatDa = false;
@@ -166,12 +167,12 @@
     const el = document.getElementById(id);
     if (open && el.hidden && document.activeElement && document.activeElement !== document.body) opener[id] = document.activeElement;
     el.hidden = !open;
-    document.querySelectorAll(`.toggle[data-panel="${id}"]`).forEach((b) => b.setAttribute("aria-pressed", String(open)));
+    document.querySelectorAll(`.nav [data-panel="${id}"]`).forEach((b) => b.setAttribute("aria-pressed", String(open)));
     if (id === "panel-list") { document.body.classList.toggle("list-open", open); document.body.classList.toggle("list-closed", !open); }
     if (id === "panel-detail") { document.body.classList.toggle("detail-open", open); document.body.classList.toggle("detail-closed", !open); }
     if (id === "panel-assistent") { document.body.classList.toggle("chat-open", open); if (open) loadChat(); }
     if (id === "panel-prozesse") { if (open) openProzesse(); syncUrl(); }
-    if (id === "panel-mitmachen") { if (open) openMitmachen(); syncUrl(); }
+    if (id === "panel-mitmachen") { if (open) mmTab(mmAktiv); syncUrl(); }
     gebietKnopf();
     if (!open) return;
     closeMega();
@@ -244,11 +245,10 @@
       return;
     }
     const t = toggleFor(id);
-    // Vorgang, Auswertung, Prozesse, Termine und Mitmachen haben keine Schaltfläche in der Leiste: Fokus zurück auf das
-    // öffnende Element, sonst auf den Eintrag im Menü (Code-Prüfung 23.10.2026: Fokus lag danach auf <body>)
+    // Fokus zurück auf die Schaltfläche in der Leiste; der Vorgang hat keine: dort auf das öffnende Element, sonst auf
+    // „Vorlagen“ (Code-Prüfung 23.10.2026: Fokus lag danach auf <body>)
     const back = t && t.offsetParent ? t : opener[id]?.isConnected && opener[id].offsetParent ? opener[id]
-      : id === "panel-detail" ? toggleFor("panel-list")
-      : document.querySelector(`[data-mega][aria-controls="${{ "panel-auswertung": "mega-themen", "panel-prozesse": "mega-entscheiden", "panel-termine": "mega-mitmachen", "panel-mitmachen": "mega-mitmachen" }[id] || ""}"]`);
+      : id === "panel-detail" ? toggleFor("panel-list") : t;
     // auf dem Telefon liegen die Schalter im zugeklappten Menü: dann auf die Schaltfläche „Menü“
     if (back && back.offsetParent) back.focus(); else if (MOBILE.matches) burger.focus(); else if (back) back.focus();
   }
@@ -298,7 +298,7 @@
     el.dataset.trigger = trigger ? trigger.id || "" : "";
     document.querySelectorAll(`[data-mega="${id}"]`).forEach((b) => b.setAttribute("aria-expanded", "true"));
     if (id === "mega-suche") fillChips();
-    if (id === "mega-mitmachen" || id === "mega-ueber") fillMitmachen();   // Feeds und Hinweis-Link nach Gebiet und Vorgang
+    if (id === "mega-ueber") fillMitmachen();   // Hinweis-Link nach Vorgang
     if (MOBILE.matches) SHEETS.forEach((s) => !document.getElementById(s).hidden && setPanel(s, false));
   }
   function closeMega(returnFocus) {
@@ -338,7 +338,7 @@
   burger.addEventListener("click", () => setNav(!navIsOpen()));
   // Wahl eines Eintrags schließt das Blatt (Flächen, Seiten, Dialoge, Tour, Links)
   navMore.addEventListener("click", (e) => {
-    if (MOBILE.matches && e.target.closest(".toggle, [data-show], [data-panel], [data-pz-tab], [data-open-tab], #about-open, [data-about], [data-neu], [data-tour], a[href]")) setNav(false);
+    if (MOBILE.matches && e.target.closest(".toggle, [data-show], [data-panel], #about-open, [data-about], [data-neu], [data-tour], a[href]")) setNav(false);
   });
   $("#f-area").addEventListener("change", () => { if (MOBILE.matches) setNav(false); });
   // Tippen außerhalb der Leiste schließt das Blatt
@@ -536,8 +536,9 @@
       tl.setSites(areaSites());
     }
     subscribeArea();
-    if (!$("#panel-termine").hidden) showTermine();
-    if (!$("#panel-auswertung").hidden && !$("#stats").hidden) showStats();
+    if (!$("#panel-mitmachen").hidden && mmAktiv === "sitzungen") showTermine();
+    if (!$("#panel-mitmachen").hidden && mmAktiv === "feeds") fillMitmachen();
+    zahlenKopf();
     render();
     gebietKnopf();
     syncUrl();
@@ -637,7 +638,8 @@
       onAdd() {
         const b = L.DomUtil.create("a", "map-style map-whole map-3d");
         b.id = "map-3d";
-        b.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-3d"/></svg><span class="map-whole-text">In 3D ansehen</span>';
+        b.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-3d"/></svg><span class="map-whole-text">Bonn in 3D</span>';
+        b.classList.add("ziel-seite");   // 17.12.2026: Link auf eine eigene Seite, mit →
         b.title = "Gebäude und Vorlagen als 3D-Karte im Vollbild (Seite „Bonn in 3D“)";
         b.href = link3d();
         L.DomEvent.disableClickPropagation(b);
@@ -649,7 +651,7 @@
     const MapStyle = L.Control.extend({
       options: { position: "bottomright" },
       onAdd() {
-        const b = L.DomUtil.create("button", "map-style");
+        const b = L.DomUtil.create("button", "map-style map-farbig");
         b.type = "button";
         b.textContent = "Farbige Karte";
         b.setAttribute("aria-pressed", String(farbig));
@@ -671,7 +673,7 @@
       onAdd() {
         const b = L.DomUtil.create("button", "map-style map-color");
         b.type = "button";
-        b.textContent = "Farbe nach Thema";
+        b.textContent = "Punkte nach Sachgebiet";
         b.setAttribute("aria-pressed", String(colorBy === "thema"));
         b.addEventListener("click", () => {
           colorBy = colorBy === "thema" ? "sicherheit" : "thema";
@@ -793,9 +795,13 @@
     mapSheet = L.DomUtil.create("section", "map-sheet", map.getContainer());
     mapSheet.id = "map-sheet";
     mapSheet.setAttribute("aria-labelledby", "map-sheet-titel");
+    // 17.12.2026: zwei Abschnitte „Ebenen“ (zuschaltbare Flächen) und „Darstellung“ (Färbung, Hintergrund), auf allen
+    // Breiten im Blatt; Legenden und Quellen kommen nur auf dem Telefon dazu
     mapSheet.innerHTML = '<div class="map-sheet-kopf"><h2 id="map-sheet-titel">Karte</h2>'
       + '<button type="button" class="icon-btn map-sheet-zu" aria-label="Schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>'
-      + '<h3 class="map-sheet-h">Ebenen und Darstellung</h3><div class="map-sheet-ebenen"></div><h3 class="map-sheet-h">Legenden und Quellen</h3>';
+      + '<h3 class="map-sheet-h">Ebenen</h3><div class="map-sheet-ebenen" data-gruppe="ebenen"></div>'
+      + '<h3 class="map-sheet-h">Darstellung</h3><div class="map-sheet-ebenen map-sheet-darstellung" data-gruppe="darstellung"></div>'
+      + '<h3 class="map-sheet-h map-sheet-mobil">Legenden und Quellen</h3>';
     mapSheet.querySelector(".map-sheet-zu").addEventListener("click", () => { setMapMenu(false); document.querySelector(".map-menu").focus(); });
     L.DomEvent.disableClickPropagation(mapSheet);
     L.DomEvent.disableScrollPropagation(mapSheet);
@@ -819,9 +825,13 @@
   }
   function placeMapControls() {
     const mobil = MOBILE.matches;
+    // 17.12.2026: Ebenen und Darstellung immer im Blatt; auf breiten Bildschirmen liegt das Blatt über dem Knopf „Ebenen“
+    const menu = map.getContainer().querySelector(".map-menu");
+    if (mobil) map.getContainer().append(mapSheet); else menu.before(mapSheet);
     for (const [el, mark] of mapToggles) {
-      if (mobil) (el === mapStack ? mapSheet : mapSheet.querySelector(".map-sheet-ebenen")).append(el);
-      else mark.after(el);
+      if (el === mapStack) { if (mobil) mapSheet.append(el); else mark.after(el); continue; }
+      const darst = el.matches(".map-color, .map-farbig");
+      mapSheet.querySelector(darst ? ".map-sheet-darstellung" : '[data-gruppe="ebenen"]').append(el);
     }
     // Quellenzeile auf dem Telefon in einer Zeile: ⓘ öffnet Quellen, Lizenzen und Datenstand im Blatt
     map.attributionControl.setPrefix(mobil ? '<a href="#sources" class="attr-info" aria-label="Quellen, Lizenzen und Datenstand">ⓘ</a>'
@@ -936,7 +946,7 @@
     const box = $("#kontext-box");
     if (!box) return;
     const own = kontext && area && (area.kind === "ortsteil" ? kontext.ortsteile[area.name] : area.kind === "bezirk" ? kontext.bezirke[area.name] : null);
-    if (!own) { box.hidden = true; return; }
+    if (!own) { box.hidden = true; zahlenKopf(); return; }
     const bez = area.kind === "ortsteil" ? areaBezirk() : null;
     const cmp = bez ? kontext.bezirke[bez] : kontext.bonn, cmpName = bez ? `Stadtbezirk ${bez}` : "ganz Bonn";
     const klein = own.einwohner < kontext.meta.mindest_einwohner;
@@ -945,13 +955,14 @@
     const quellen = Object.values(kontext.meta.quellen).map((q) => `<li>${safeUrl(q.url) ? `<a href="${safeUrl(q.url)}">${esc(q.titel)}</a>` : esc(q.titel)}
       – ${esc(q.lizenz)}${q.stand ? `, Stand ${esc(q.stand.length === 10 ? fmtDate(q.stand) : q.stand)}` : ""}${q.uebergang ? ` (${esc(q.uebergang)})` : ""}</li>`).join("");
     const methoden = (kontext.meta.reihenfolge || Object.keys(kontext.meta.kennzahlen)).map((k) => kontext.meta.kennzahlen[k]).map((d) => `<li><strong>${esc(d.titel)}:</strong> ${esc(d.methode)}</li>`).join("");
-    box.innerHTML = `<summary>Zahlen zu ${esc(area.name)}<span class="derived">abgeleitet</span></summary>
+    box.innerHTML = `<summary>Bevölkerung und Umfeld<span class="derived">abgeleitet</span></summary>
       <p class="hint">Zur Einordnung der Vorlagen, kein Urteil über das Gebiet. Alle Werte sind auf ${area.kind === "ortsteil" ? "Ortsteile" : "Stadtbezirke"} umgerechnet; Stichtage verschieden.${klein ? ` Unter ${de(kontext.meta.mindest_einwohner)} Einwohnern keine Anteile und Mittelwerte.` : ""}</p>
       <table class="kontext-table"><thead><tr><th scope="col">Kennzahl</th><th scope="col">${esc(area.name)}</th><th scope="col">${esc(cmpName)}</th></tr></thead>
       <tbody>${rows}</tbody></table>
       ${anliegenSteckbrief(bez)}
       <details class="acc"><summary>Quellen und Methode</summary><div><ul>${quellen}</ul><ul>${methoden}</ul></div></details>`;
     box.hidden = false;
+    zahlenKopf();
   }
   // Mängelmelder (anliegen.json, pipeline/anliegen.py): Meldungen der Einwohnerschaft der letzten 90 Tage nach den
   // Gruppen der Stadt, getrennt von den Kennzahlen und den Vorlagen; kleine Werte als „unter 3“, keine Einzelmeldungen
@@ -1156,15 +1167,16 @@
     if (!box) return;
     if (!area || !["ortsteil", "bezirk", "bonn"].includes(area.kind) || !index) { box.hidden = true; return; }
     if (!struktur && !jetzt && !box.open) {
-      box.innerHTML = `<summary>Strukturdaten zu ${area.kind === "bonn" ? "ganz Bonn" : esc(area.name)}</summary><p class="hint" aria-live="polite">Wird beim Aufklappen geladen …</p>`;
+      box.innerHTML = `<summary>Strukturdaten</summary><p class="hint" aria-live="polite">Wird beim Aufklappen geladen …</p>`;
       box.hidden = false;
+      zahlenKopf();
       return;
     }
     const fuer = area;
     const d = await ladeStruktur();
     if (area !== fuer) return;   // inzwischen ein anderes Gebiet: dessen Aufruf füllt den Kasten
     if (!d) {
-      box.innerHTML = `<summary>Strukturdaten zu ${area.kind === "bonn" ? "ganz Bonn" : esc(area.name)}</summary><p class="hint">Die Strukturdaten konnten nicht geladen werden. Bitte später erneut aufklappen.</p>`;
+      box.innerHTML = `<summary>Strukturdaten</summary><p class="hint">Die Strukturdaten konnten nicht geladen werden. Bitte später erneut aufklappen.</p>`;
       return;
     }
     const m = d.meta, W = d.werte, ids = m.steckbrief, gesamt = (k) => W[k].g;
@@ -1193,11 +1205,12 @@
         <table class="kontext-table s-ww"><thead><tr><th scope="col">Kennzahl</th><th scope="col">Bonn</th><th scope="col">Köln</th><th scope="col">Wuppertal</th><th scope="col">Jahr</th></tr></thead><tbody>${ww}</tbody></table>
         <p class="hint">Quelle: <a href="${safeUrl(m.wegweiser.url)}">Wegweiser Kommune</a> (Bertelsmann Stiftung, ${esc(m.wegweiser.lizenz)}), Abruf ${fmtDate(m.wegweiser.abrufdatum)}. Amtliche Zahlen der Länder, andere Definitionen und Stichtage als die Statistikstelle (z. B. Einwohner nach Fortschreibung statt Melderegister); die beiden Quellen nicht miteinander verrechnen.</p>`;
     }
-    box.innerHTML = `<summary>Strukturdaten zu ${area.kind === "bonn" ? "ganz Bonn" : esc(area.name)}</summary>
+    box.innerHTML = `<summary>Strukturdaten</summary>
       <p class="hint">${STRUKTUR_HINWEIS} Melderegister und Bundesagentur für Arbeit, aufbereitet von der Statistikstelle; andere Stichtage als der Zensus 2022 unter „Zahlen zu …“. Ein Klick auf eine Kennzahl erklärt sie.</p>
       ${inhalt}
       <p class="hint">Quelle: <a href="${safeUrl(m.url)}">Strukturdatenatlas der Statistikstelle der Bundesstadt Bonn</a>, Stand ${fmtDate(m.datenstand)}, ${esc(m.lizenz.replace(/\s*\(.*\)$/, ""))}. „nicht veröffentlicht“: Fallzahl unter 10 (Bundesagentur für Arbeit). Flächenfarbe auf der Karte: „Flächen färben nach“.</p>`;
     box.hidden = false;
+    zahlenKopf();
   }
   $("#struktur-box")?.addEventListener("toggle", (e) => { if (e.currentTarget.open && !e.currentTarget.querySelector("table")) fillStruktur(true); });
   // Stufengrenzen: Ortsteile nach Quintilen, Stadtbezirke in gleichen Abständen bis zum Höchstwert
@@ -1346,6 +1359,8 @@
       syncUrl();
     });
     mapStack.prepend(navLegend);
+    const wahl = navLegend.querySelector(".nav-metric");   // 17.12.2026: Auswahl unter „Darstellung“, die Legende erklärt nur
+    if (wahl && mapSheet) mapSheet.querySelector(".map-sheet-darstellung").prepend(wahl);
     map.on("zoomend", () => updateNav());
     updateNav();
   }
@@ -1412,7 +1427,7 @@
             <li><span class="nav-sw nav-sw-none" aria-hidden="true"></span>zu wenige Vorlagen (unter ${de(z.themen_min || 20)})</li></ol>
           <p>Anteil der Vorlagen mit diesem Thema an allen Vorlagen mit Ortsbezug je ${far ? "Stadtbezirk" : "Ortsteil"} seit Oktober 2019; in ganz Bonn ${pct((z.themen_bonn || {})[navMetric] || 0)}. <span class="derived">abgeleitet</span> Themen aus Amt, Ausschuss und Stichwort; eine Vorlage kann mehrere Themen haben.</p>`
         : `<ol class="nav-ramp">${ranges(br).map((r, k) => `<li><span class="nav-sw nav-sw${k}" aria-hidden="true"></span>${r}</li>`).join("")}</ol>
-          <p>Je ${far ? "Stadtbezirk" : "Ortsteil"}${z.seit ? `, ${fmtDate(z.seit)} bis ${fmtDate(z.bis)}` : ""}. Gezählt werden Vorlagen mit Ortsbezug im Gebiet (Verortung teils abgeleitet); mehr als die Hälfte aller Vorlagen hat keinen. „Auffällig häufig“ beim Überfahren: Thema, das im Gebiet deutlich häufiger vorkommt als in ganz Bonn (abgeleitet).</p>`;
+          <p>Vorlagen mit Ortsbezug${z.seit ? `, ${fmtDate(z.seit)} bis ${fmtDate(z.bis)}` : ""}. <span class="derived">abgeleitet</span></p>`;
     }
     if (far) labels(navBezirke.getLayers(), "nav-label-bz");
     else if (navFocus) labels(navOrtsteile.getLayers().filter((l) => l.feature.properties.bezirk_bez === navFocus), "nav-label-ot");
@@ -1433,7 +1448,7 @@
     const rows = colorBy === "thema"
       ? [...Object.entries(THEMES).map(([k, v]) => [THEME_COLOR[k], v]), [NO_THEME, "ohne Thema"]]
       : [[color("hoch"), "Ort belegt (Angabe der Stadt: Koordinate oder eindeutiger Bebauungsplan)"], [color("mittel"), "Ort erkannt (Name im Titel oder Text)"], [color("niedrig"), "Ort unklar (mehrdeutig)"]];
-    legendEl.innerHTML = `<summary>Punkte: ${colorBy === "thema" ? "Thema" : "Woher der Ort stammt"}</summary><ul>${rows
+    legendEl.innerHTML = `<summary>Punkte: ${colorBy === "thema" ? "Sachgebiet" : "Woher der Ort stammt"}</summary><ul>${rows
       .map(([c, t]) => `<li><span class="swatch" style="background:${c}" aria-hidden="true"></span>${esc(t)}</li>`).join("")}</ul>
       ${colorBy === "thema" ? '<p class="hint">Bei mehreren Themen zählt das erste. Themen sind abgeleitet.</p>' : ""}
       ${planOn ? `<ul><li><span class="swatch swatch-plan" aria-hidden="true"></span>Geltungsbereich eines rechtskräftigen Bebauungsplans (Stadt Bonn)</li></ul>
@@ -2452,7 +2467,7 @@
   }
   $("#termine").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-ref]");
-    if (b) { const p = papers.find((x) => x.reference === b.dataset.ref); if (p) { closePanel("panel-termine"); select(p); } }
+    if (b) { const p = papers.find((x) => x.reference === b.dataset.ref); if (p) { closePanel("panel-mitmachen"); select(p); } }
   });
 
   // --- Menüs „Mitmachen“ und „Über“: Abonnieren und Hinweise ------------------------------------------
@@ -2469,7 +2484,7 @@
     $("#cta-feed-text").textContent = `Neue Vorlagen und Beratungsergebnisse aus ${where} im Feed-Reader erhalten${selected ? ", oder nur den gewählten Vorgang" : ""}.`;
     const report = $("#cta-report");
     report.href = selected ? reportLink(selected) : `${REPO}/issues/new/choose`;
-    report.querySelector(".card-title").textContent = selected ? `Hinweis zu ${selected.reference}` : "Hinweis geben";
+    report.querySelector(".lt").textContent = selected ? `Hinweis zu ${selected.reference}` : "Hinweis geben";
   }
 
   // --- Suche in der Leiste mit Schnellfiltern (Mega-Menü „Suche“) ----------------------------------
@@ -2488,10 +2503,10 @@
     const local = scope() === "gebiet";
     $("#chips-theme").innerHTML = Object.entries(THEMES).map(([k, v]) => chip(v, theme === k, `data-theme="${k}"`, local ? counts[k] || 0 : null)).join("");
     const parties = [...$("#f-party").options].map((o) => o.value).filter(Boolean);
-    $("#chips-party").innerHTML = parties.map((v) => chip(v === "Koalition" ? "Koalition (gemeinsam)" : v, party === v, `data-party="${esc(v)}"`)).join("")
-      || `<span class="hint">${local ? "Im gewählten Gebiet gibt" : "Es gibt"} keine zugeordneten Einreichenden.</span>`;
+    $("#chips-party").innerHTML = parties.map((v) => chip(v === "Koalition" ? "Koalition (gemeinsam)" : v, party === v, `data-party="${esc(v)}"`)).join("");
+    $("#party-wrap").hidden = !parties.length;   // 17.12.2026: ohne Einreichende kein leerer Abschnitt
     document.querySelectorAll(".scope-switch [data-scope]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.scope === scope())));
-    $("#mega-count").textContent = $("#count").textContent;
+    $("#mega-count").textContent = area && area.kind === "bonn" && !$("#q").value ? "" : $("#count").textContent;
   }
   function applyFromBar() {
     shown = LIST_STEP;
@@ -2548,17 +2563,15 @@
     if (!index) document.querySelector(".scope-switch").hidden = true;
   }
 
-  // --- Auswertung: Kennzahlen zum Gebiet und Verfahrenswege ------------------------------------------
-  function openAuswertung(tab, focusTab) {
-    closeMega();
-    setPanel("panel-auswertung", true);
-    const stats = tab === "stats";
-    $("#tab-stats").setAttribute("aria-selected", String(stats)); $("#tab-stats").tabIndex = stats ? 0 : -1;
-    $("#tab-wege").setAttribute("aria-selected", String(!stats)); $("#tab-wege").tabIndex = stats ? -1 : 0;
-    $("#stats").hidden = !stats; $("#wege").hidden = stats;
-    if (stats) showStats(); else showWege();
-    (focusTab ? document.getElementById(stats ? "tab-stats" : "tab-wege") : $("#auswertung-heading")).focus();
+  // --- Zahlen zum Gebiet in der Liste (17.12.2026; bisher Fenster „Auswertung“) ---------------------------------
+  function zahlenKopf() {
+    const bonn = !area || area.kind === "bonn";
+    $("#stats-box").hidden = bonn;
+    $("#zahlen-h").hidden = bonn && $("#kontext-box").hidden && $("#struktur-box").hidden;
+    $("#zahlen-h").textContent = bonn ? "Zahlen zu ganz Bonn" : `Zahlen zu ${area.kind === "ohne" ? "Vorlagen ohne Ortsbezug" : area.name}`;
+    if ($("#stats-box").open) showStats();
   }
+  $("#stats-box").addEventListener("toggle", (e) => { if (e.currentTarget.open) showStats(); });
   function bars(title, rows, attr) {
     const max = Math.max(1, ...rows.map((r) => r.n));
     return `<section class="stat-block"><h3>${esc(title)}</h3><ul class="bars">${rows.map((r) => `<li><button type="button" class="bar" ${attr}="${esc(r.key)}" aria-label="${esc(r.label)}: ${r.n} Vorlagen – Liste danach filtern">
@@ -2572,8 +2585,8 @@
     const pa = count((p) => p.parties || []);
     const yr = count((p) => (p.date ? [p.date.slice(0, 4)] : []));
     const st = count((p) => [p.stand]);
-    $("#stats").innerHTML = `<p class="hint">${list.length} Vorlagen in ${esc(where)}. Ein Klick auf einen Balken filtert die Liste. Themen und Parteien sind abgeleitet.</p>
-      ${bars("Nach Thema", Object.keys(THEMES).filter((k) => th.get(k)).map((k) => ({ key: k, label: THEMES[k], n: th.get(k) })).sort((a, b) => b.n - a.n), "data-stat-theme")}
+    $("#stats").innerHTML = `<p class="hint">${list.length} Vorlagen in ${esc(where)}. Ein Klick auf einen Balken filtert die Liste.</p>
+      ${bars("Nach Sachgebiet", Object.keys(THEMES).filter((k) => th.get(k)).map((k) => ({ key: k, label: THEMES[k], n: th.get(k) })).sort((a, b) => b.n - a.n), "data-stat-theme")}
       ${pa.size ? bars("Nach Einreichenden (Partei, Fraktion, Verwaltung)", [...pa].map(([k, n]) => ({ key: k, label: k, n })).sort((a, b) => b.n - a.n), "data-stat-party") : ""}
       ${bars("Nach Jahr (Datum der Vorlage)", [...yr].map(([k, n]) => ({ key: k, label: k, n })).sort((a, b) => a.key.localeCompare(b.key)), "data-stat-year")}
       ${bars("Nach Stand des Verfahrens", [...st].map(([k, n]) => ({ key: k, label: k, n })).sort((a, b) => b.n - a.n), "data-stat-stand")}`;
@@ -2594,9 +2607,8 @@
     shown = LIST_STEP;
     render();
     syncUrl();
-    closePanel("panel-auswertung");
-    setPanel("panel-list", true);
-    focusPanel("panel-list");
+    $("#stats-box").open = false;
+    $("#papers").focus();
   });
 
   // --- Reiter „Prozesse“ (site/prozesse.js, erst beim Öffnen geladen) ---------------------------------------
@@ -2604,7 +2616,7 @@
   function openProzesse(s) {
     pzReady ||= import("./prozesse.js").then(async (m) => {
       await m.init({
-        BONN, loadSoll,
+        BONN, loadSoll, showWege,
         onState(st) { pzState = st; syncUrl(); },
         async openRef(ref) {
           setPanel("panel-prozesse", false);
@@ -2645,7 +2657,7 @@
         loadSoll,
         meetings: () => (zeit ? zeit.meetings : []),
         onState(st) { mmState = st; syncUrl(); },
-        openTermine() { setPanel("panel-mitmachen", false); setPanel("panel-termine", true); showTermine(); focusPanel("panel-termine"); },
+        openTermine() { mmTab("sitzungen", true); },
         openPlaene() {
           setPanel("panel-mitmachen", false);
           const b = document.querySelector(".map-plans");
@@ -2661,6 +2673,30 @@
     }).catch((e) => { mmReady = null; console.warn("Mitmachen nicht geladen", e); return null; });   // beim nächsten Öffnen erneut
     return mmReady.then((m) => { if (m) m.show(s || { bezirk: (mmState && mmState.bezirk) || areaBezirk() || null }); return m; });
   }
+
+  // --- Fenster „Mitmachen“ mit drei Reitern (17.12.2026) -------------------------------------------------
+  const MM = { sitzungen: "termine", wege: "mm-wege", feeds: "mm-feeds" };
+  let mmAktiv = "sitzungen";
+  function mmTab(t, focusTab) {
+    mmAktiv = Object.hasOwn(MM, t) ? t : "sitzungen";
+    for (const [k, id] of Object.entries(MM)) {
+      const on = k === mmAktiv, tab = $(`#tab-mm-${k}`);
+      tab.setAttribute("aria-selected", String(on)); tab.tabIndex = on ? 0 : -1;
+      $(`#${id}`).hidden = !on;
+    }
+    if (mmAktiv === "sitzungen") showTermine();
+    if (mmAktiv === "wege") openMitmachen();
+    if (mmAktiv === "feeds") fillMitmachen();
+    if (focusTab) $(`#tab-mm-${mmAktiv}`).focus();
+    syncUrl();
+  }
+  $("#panel-mitmachen .tabs").addEventListener("click", (e) => { const t = e.target.closest("[data-mm]"); if (t) mmTab(t.dataset.mm); });
+  $("#panel-mitmachen .tabs").addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    e.preventDefault();
+    const ks = Object.keys(MM), i = ks.indexOf(mmAktiv) + (e.key === "ArrowRight" ? 1 : -1);
+    mmTab(ks[(i + ks.length) % ks.length], true);
+  });
 
   // --- URL-Zustand -----------------------------------------------------------------------------------
   function syncUrl() {
@@ -2685,8 +2721,9 @@
     state.verfahren = pz && pz.tab === "verfahren" && pz.verfahren ? pz.verfahren : "";
     state.gremium = pz && pz.tab === "gremien" && pz.gremium ? pz.gremium : "";
     state.amt = pz && pz.tab === "aemter" && pz.amt ? pz.amt : "";
-    const mm = !$("#panel-mitmachen").hidden && mmState;
-    state.mitmachen = mm ? "1" : "";
+    const mmOffen = !$("#panel-mitmachen").hidden;
+    const mm = mmOffen && mmAktiv === "wege" && mmState;
+    state.mitmachen = !mmOffen ? "" : mmAktiv === "wege" ? "1" : mmAktiv;
     state.bezirk = mm ? mm.bezirk : "";
     for (const [k, v] of Object.entries(state)) (v ? url.searchParams.set(k, v) : url.searchParams.delete(k));
     url.hash = selected ? encodeURIComponent(selected.reference) : "";
@@ -2857,21 +2894,6 @@
       tl.select(papers.find((p) => p.reference === hoverRef), true);
     });
     $("#papers").addEventListener("mouseleave", () => { hoverRef = null; if (tl) tl.select(selected); });
-    // Menü „Mitmachen“: Termine; Menüs „Themen“ und „Wer entscheidet“: Kennzahlen, Verfahrenswege, Prozesse
-    if (zeit) $("#cta-termine").addEventListener("click", () => { setPanel("panel-termine", true); showTermine(); focusPanel("panel-termine"); });
-    else $("#cta-termine").hidden = true;
-    $("#cta-mitmachen").addEventListener("click", () => { closeMega(); setPanel("panel-mitmachen", true); focusPanel("panel-mitmachen"); });
-    document.querySelectorAll("[data-open-tab]").forEach((b) => b.addEventListener("click", () => openAuswertung(b.dataset.openTab)));
-    document.querySelectorAll("[data-pz-tab]").forEach((b) => b.addEventListener("click", () => {
-      closeMega();
-      setPanel("panel-prozesse", true);
-      openProzesse({ tab: b.dataset.pzTab }).then(() => focusPanel("panel-prozesse"));
-    }));
-    $("#tab-stats").addEventListener("click", () => openAuswertung("stats"));
-    $("#tab-wege").addEventListener("click", () => openAuswertung("wege"));
-    $("#panel-auswertung .tabs").addEventListener("keydown", (e) => {
-      if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); openAuswertung($("#tab-stats").getAttribute("aria-selected") === "true" ? "wege" : "stats", true); }
-    });
     initSearchBar();
     document.querySelectorAll('.toggle[data-panel="panel-assistent"]').forEach((b) => {
       b.addEventListener("pointerenter", loadChat, { once: true });
@@ -2916,10 +2938,11 @@
     else if (params.get("baustelle") && bau && bau.baustellen.some((b) => b.id === params.get("baustelle"))) showSite(params.get("baustelle"));
     else showIntro();
     if (params.get("mitmachen") === "1") {
+      mmAktiv = "wege";
       setPanel("panel-mitmachen", true);
       await openMitmachen({ bezirk: params.get("bezirk") || areaBezirk() || null });
-    }
-    if (["verfahren", "gremien", "aemter"].includes(params.get("prozesse"))) {
+    } else if (Object.hasOwn(MM, params.get("mitmachen") || "")) { mmAktiv = params.get("mitmachen"); setPanel("panel-mitmachen", true); }
+    if (["verfahren", "gremien", "aemter", "zahlen"].includes(params.get("prozesse"))) {
       setPanel("panel-prozesse", true);
       await openProzesse({ tab: params.get("prozesse"), view: params.get("ansicht") === "liste" ? "liste" : "schaubild",
         verfahren: params.get("verfahren"), gremium: params.get("gremium"), amt: params.get("amt") });

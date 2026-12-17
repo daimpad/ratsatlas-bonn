@@ -89,7 +89,7 @@ test("Start: Block „Aktuell“ mit je höchstens drei Einträgen, Vorlage öff
   // Drucksachen mit Leerzeichen („262174-01 ST“) stehen kodiert in der Adresse
   await page.waitForFunction((r) => decodeURIComponent(location.hash.slice(1)) === r, ref);
   assert.equal(await page.locator("#detail-heading").textContent(), "Vorgang");
-  // Rückweg zu „Los geht's“: Logo, Link am Ende des Vorgangs, Kachel im Menü „Mitmachen“; das Gebiet bleibt
+  // Rückweg zu „Los geht's“: Logo und Link am Ende des Vorgangs; das Gebiet bleibt
   await page.click("a.brand");
   assert.equal(await page.locator("#detail-heading").textContent(), "Los geht's");
   assert.ok(!page.url().includes("#"), "kein Vorgang mehr in der Adresse");
@@ -97,9 +97,6 @@ test("Start: Block „Aktuell“ mit je höchstens drei Einträgen, Vorlage öff
   await page.waitForFunction(() => document.querySelector("#detail-heading").textContent === "Vorgang");
   await page.click("#detail .back-home button");
   assert.equal(await page.locator("#detail .aktuell").evaluate((d) => d.open), true);
-  await page.click('[data-mega="mega-mitmachen"]');
-  await page.click('#mega-mitmachen [data-home="aktuell"]');
-  assert.equal(await page.locator("#mega-mitmachen").isHidden(), true);
   assert.equal(await page.locator("#detail-heading").textContent(), "Los geht's");
   assert.deepEqual(page.errors, []);
   await page.close();
@@ -141,9 +138,10 @@ test("Link mit Gebiet: Liste, Vorgang mit Prozesslinie, ohne Verstöße", async 
   await page.close();
 });
 
-test("Themenebene: Flächen nach Anteil eines Themas, Zustand in der Adresse", async () => {
+test("Themenebene: Flächen nach Anteil eines Sachgebiets, Zustand in der Adresse", async () => {
   const page = await open();
-  await page.locator(".nav-legend > summary").click();
+  await page.locator(".map-menu").click();   // „Flächen färben nach“ steht unter „Ebenen“ → „Darstellung“ (17.12.2026)
+  assert.ok(await page.locator(".map-sheet-darstellung #nav-metric").isVisible());
   await page.locator("#nav-metric").selectOption("verkehr");
   assert.match(page.url(), /flaechen=verkehr/);
   assert.match(await page.locator(".nav-legend summary").textContent(), /Verkehr/);
@@ -159,7 +157,7 @@ test("Themenebene: Flächen nach Anteil eines Themas, Zustand in der Adresse", a
 
 test("Zahlen zum Gebiet: Flächen nach Kontextdaten, Steckbrief im Ortsteil", async () => {
   const page = await open();
-  await page.locator(".nav-legend > summary").click();
+  await page.locator(".map-menu").click();
   await page.locator("#nav-metric").selectOption("kontext-miete");
   assert.match(page.url(), /flaechen=kontext-miete/);
   assert.match(await page.locator(".nav-legend").textContent(), /Zensus 2022.*Stand 15\.05\.2022.*kein Urteil/s);
@@ -171,6 +169,9 @@ test("Zahlen zum Gebiet: Flächen nach Kontextdaten, Steckbrief im Ortsteil", as
   // Link mit Gebiet: die Farbverläufe der Flächen sind vorhanden (Code-Prüfung 24.10.2026)
   await page.waitForFunction(() => document.querySelector("#nav-c0"));
   await page.locator('.toggle[data-panel="panel-list"]').click();
+  // in der Liste unter „Zahlen zu Endenich“ (17.12.2026, bisher Fenster „Auswertung“)
+  assert.equal(await page.locator("#zahlen-h").textContent(), "Zahlen zu Endenich");
+  assert.match(await page.locator("#kontext-box > summary").textContent(), /^Bevölkerung und Umfeld/);
   await page.locator("#kontext-box > summary").click();
   const head = await page.locator("#kontext-box > table thead").textContent();
   assert.match(head, /Endenich.*Stadtbezirk Bonn/s);
@@ -372,23 +373,66 @@ test("Über und „Was ist neu?“: gestraffter Dialog, eigenes Fenster, ohne Ve
   await page.close();
 });
 
-test("Menüs „Wer entscheidet“ und „Themen“: Karten öffnen Verfahren, Gremien, Ämter und Zahlen", async () => {
+test("Fenster „Wer entscheidet“ mit vier Reitern, Menü „Themen“ mit Themenseiten und Auswertungen", async () => {
   const page = await open();
   await page.keyboard.press("Escape");
-  for (const [tab, id] of [["gremien", "tab-pz-gremien"], ["aemter", "tab-pz-aemter"], ["verfahren", "tab-pz-verfahren"]]) {
-    await page.locator('.menu-btn[data-mega="mega-entscheiden"]').click();
-    await page.locator(`#mega-entscheiden [data-pz-tab="${tab}"]`).click();
-    await page.waitForFunction((i) => !document.getElementById("panel-prozesse").hidden && document.getElementById(i)?.getAttribute("aria-selected") === "true", id);
-    assert.equal(await page.locator("#mega-entscheiden").isVisible(), false, "Menü schließt");
+  const knopf = page.locator('.menu-btn[data-panel="panel-prozesse"]');
+  await knopf.click();
+  assert.equal(await knopf.getAttribute("aria-pressed"), "true");
+  // die Reiter reagieren, sobald prozesse.js geladen ist
+  await page.waitForFunction(() => !/Lädt/.test(document.querySelector("#pz-body")?.textContent || "Lädt"));
+  for (const id of ["tab-pz-gremien", "tab-pz-aemter", "tab-pz-verfahren"]) {
+    await page.locator(`#${id}`).click();
+    await page.waitForFunction((i) => document.getElementById(i)?.getAttribute("aria-selected") === "true", id);
   }
+  // „In Zahlen“: Verfahrenswege für ganz Bonn (bisher Fenster „Auswertung“), ohne Umschalter Schaubild/Liste
+  await page.locator("#tab-pz-zahlen").click();
+  await page.waitForFunction(() => !document.getElementById("wege").hidden && /Vorlagen/.test(document.getElementById("wege").textContent));
+  assert.equal(await page.locator("#pz-body").isVisible(), false);
+  assert.equal(await page.locator(".pz-view").isVisible(), false);
+  assert.match(page.url(), /prozesse=zahlen/);
   assert.deepEqual(await axe(page), []);
   await page.keyboard.press("Escape");
   assert.equal(await page.locator("#panel-prozesse").isVisible(), false);
-  assert.equal(await page.evaluate(() => document.activeElement.dataset.mega), "mega-entscheiden", "Fokus zurück auf den Menüeintrag");
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.panel), "panel-prozesse", "Fokus zurück auf den Knopf");
+  await page.goto(SITE + "?prozesse=zahlen", { waitUntil: "networkidle" });
+  await page.waitForFunction(() => document.getElementById("tab-pz-zahlen")?.getAttribute("aria-selected") === "true");
+  await page.keyboard.press("Escape");
   await page.locator('.menu-btn[data-mega="mega-themen"]').click();
   assert.equal(await page.locator("#mega-themen .theme-links a").count(), 10);
-  await page.locator('#mega-themen [data-open-tab="stats"]').click();
-  assert.ok(await page.locator("#panel-auswertung").isVisible());
+  assert.equal(await page.locator('#mega-themen a[href="rat-im-video/"]').count(), 1);
+  assert.deepEqual(await axe(page), []);
+  assert.deepEqual(page.errors, []);
+  await page.close();
+});
+
+test("Fenster „Mitmachen“: Reiter Sitzungen, Selbst mitwirken, Informiert bleiben, Zustand in der Adresse", async () => {
+  const page = await open("?gebiet=ortsteil:endenich");
+  await page.keyboard.press("Escape");
+  await page.locator('.menu-btn[data-panel="panel-mitmachen"]').click();
+  assert.equal(await page.locator("#tab-mm-sitzungen").getAttribute("aria-selected"), "true");
+  await page.waitForFunction(() => document.querySelectorAll("#termine li, #termine .termin").length > 0 || /Sitzung/.test(document.getElementById("termine").textContent));
+  assert.match(page.url(), /mitmachen=sitzungen/);
+  // Pfeiltasten wechseln den Reiter
+  await page.locator("#tab-mm-sitzungen").focus();
+  await page.keyboard.press("ArrowRight");
+  assert.equal(await page.locator("#tab-mm-wege").getAttribute("aria-selected"), "true");
+  assert.ok(await page.locator("#mm-wege").isVisible());
+  assert.equal(await page.locator("#termine").isVisible(), false);
+  const antrag = page.locator("#mm-wege .mm-aktion a");
+  assert.equal(await antrag.getAttribute("target"), "_blank");
+  assert.match(await antrag.evaluate((a) => getComputedStyle(a, "::after").content), /↗/);
+  assert.match(page.url(), /mitmachen=1/);
+  await page.locator("#tab-mm-feeds").click();
+  assert.match(await page.locator("#cta-feed-text").textContent(), /Endenich/);
+  assert.match(page.url(), /mitmachen=feeds/);
+  assert.deepEqual(await axe(page), []);
+  await page.keyboard.press("Escape");
+  assert.equal(await page.locator("#panel-mitmachen").isVisible(), false);
+  assert.ok(!/mitmachen=/.test(page.url()));
+  await page.goto(SITE + "?mitmachen=feeds", { waitUntil: "networkidle" });
+  await page.waitForFunction(() => document.getElementById("tab-mm-feeds")?.getAttribute("aria-selected") === "true");
+  assert.ok(await page.locator("#mm-feeds").isVisible());
   assert.deepEqual(page.errors, []);
   await page.close();
 });
@@ -424,8 +468,8 @@ test("Tour: alle Schritte bis zum Ende", async () => {
       return !el || !el.offsetParent || el.textContent !== t || document.querySelector("#tour-text").textContent.startsWith("Einen Moment");
     }, title);
   }
-  assert.ok(titles.length >= 14, `nur ${titles.length} Schritte: ${titles.join(" | ")}`);
-  for (const t of ["Menü „Wer entscheidet“", "Menü „Themen“", "Menü „Mitmachen“", "Menü „Über“"]) assert.ok(titles.includes(t), t);
+  assert.ok(titles.length >= 13, `nur ${titles.length} Schritte: ${titles.join(" | ")}`);
+  for (const t of ["Wer entscheidet?", "Mitmachen", "Menü „Themen“", "Menü „Über“"]) assert.ok(titles.includes(t), t);
   assert.ok(titles.includes("Der Vorgang"), "Schritt mit dem Beispielvorgang");
   assert.equal(await page.locator(".tour-card").isVisible(), false, "Tour ist beendet");
   assert.deepEqual(page.errors, []);
@@ -449,13 +493,15 @@ test("Liste in Schritten zu 50: „Weitere anzeigen“ ergänzt 50 Einträge, Fo
   await page.close();
 });
 
-test("Leiste: Ansichten, vier Menüs und Assistent; Menü „Über“ mit Lesehilfen, „Über den Ratsatlas“ und Daten als Kacheln", async () => {
+test("Leiste: Ansichten, zwei Fenster, zwei Menüs und Assistent; Menü „Über“ mit Lesehilfen, Projekt und Daten, Zeichen für das Ziel", async () => {
   for (const width of [1440, 390]) {
     const page = await open("", { width, height: 900 });
     await page.keyboard.press("Escape");
     assert.deepEqual(await page.locator(".nav .menu-btn[data-mega]").evaluateAll((bs) => bs.map((b) => b.dataset.mega)),
-      ["mega-themen", "mega-entscheiden", "mega-mitmachen", "mega-ueber"]);
-    assert.equal(await page.locator('.toggle[data-panel="panel-detail"], .toggle[data-panel="panel-prozesse"]').count(), 0, "kein Schalter für Vorgang und Prozesse");
+      ["mega-themen", "mega-ueber"]);
+    assert.deepEqual(await page.locator(".nav .menu-btn[data-panel]").evaluateAll((bs) => bs.map((b) => b.dataset.panel)),
+      ["panel-prozesse", "panel-mitmachen"]);
+    assert.equal(await page.locator('.toggle[data-panel="panel-detail"]').count(), 0, "kein Schalter für den Vorgang");
     if (width < 900) await page.locator("#nav-burger").click();   // Telefon: Menüs hinter ☰
     await page.locator('.menu-btn[data-mega="mega-ueber"]').click();
     const m = page.locator("#mega-ueber");
@@ -464,8 +510,14 @@ test("Leiste: Ansichten, vier Menüs und Assistent; Menü „Über“ mit Lesehi
     assert.equal(await m.locator('a[href="einfach/"]').count(), 1);
     assert.equal(await m.locator('a[href="begriffe/"]').count(), 1);
     assert.equal(await m.locator("[data-tour]").count(), 1);
-    assert.equal(await m.locator(".card").count(), 13, "drei Gruppen als Kacheln");
-    assert.equal(await m.locator("#about-open.card, [data-neu].card, #cta-report.card, a.card[href='teilen/'], a.card[href='rss/']").count(), 5);
+    assert.equal(await m.locator(".link-list li").count(), 13, "drei Gruppen als Listen");
+    assert.equal(await m.locator("#about-open, [data-neu], #cta-report, a[href='teilen/'], a[href='rss/']").count(), 5);
+    // Zeichen: → eigene Seite, ↗ andere Website, ⤓ Download mit Format; Fenster ohne Zeichen
+    const nach = (sel) => m.locator(sel).evaluate((a) => getComputedStyle(a, "::after").content);
+    assert.match(await nach('a[href="einfach/"]'), /→/);
+    assert.match(await nach("#cta-report"), /↗/);
+    assert.match(await nach('a[data-format="ZIP"]'), /⤓.*ZIP/);
+    assert.match(await nach("#about-open"), /^(none|normal)$/);
     assert.deepEqual(await axe(page), [], `Menü Über (${width} px)`);
     await m.locator('[data-about="pruefung"]').click();
     assert.ok(await page.locator("#about").evaluate((d) => d.open));
@@ -492,8 +544,8 @@ test("Content-Security-Policy aktiv: Start, Gebiet, Vorgang, Wer entscheidet und
   await page.waitForFunction(() => document.querySelectorAll("#papers li").length > 0);
   await page.locator("#papers li button").first().click();
   await page.waitForFunction(() => document.querySelector("#detail-heading")?.textContent === "Vorgang");
-  await page.click('[data-mega="mega-entscheiden"]');
-  await page.click('.card[data-pz-tab="gremien"]');
+  await page.click('.menu-btn[data-panel="panel-prozesse"]');
+  await page.click("#tab-pz-gremien");
   await page.waitForFunction(() => !/Lädt/.test(document.querySelector("#pz-body")?.textContent || "Lädt"));
   await page.keyboard.press("Escape");
   await page.click('.toggle[data-panel="panel-assistent"]');

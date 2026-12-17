@@ -1,5 +1,6 @@
 """Seite rat-im-video/: Aufzeichnungen der Ratssitzungen (Entscheidungen des Auftraggebers 24.11.2026: eigene Seite
-„Rat im Video“ mit Kachel im Menü „Wer entscheidet“, Link im Suchmenü und Zeile in „Aktuell in Bonn“).
+„Rat im Video“ mit Kachel im Menü „Wer entscheidet“, Link im Suchmenü und Zeile in „Aktuell in Bonn“; seit
+17.12.2026 im Menü „Themen“ unter „Auswertungen“).
 
 Regeln wie transkripte/KONZEPT.md: nur Verweise auf Video (YouTube) und Suche in den Ratstranskripten (bonn.biz),
 kein Text, keine Namen, nur auf Ebene der Sitzung; Hinweis „nicht amtlich“ sichtbar, Quelle und Lizenz im Akkordeon.
