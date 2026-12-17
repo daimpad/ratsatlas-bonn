@@ -21,7 +21,7 @@ const WEGE = { "sitzung-besuchen": "Sitzung besuchen", livestream: "Ratssitzung 
   "ansprechen-bv": "Bezirksverordnete ansprechen", "ansprechen-rat": "Fraktionen oder Gruppen ansprechen",
   "eigener-buergerantrag": "Eigenen Bürgerantrag einbringen", offenlage: "Stellungnahme in der Offenlage abgeben" };
 
-const TABS = ["verfahren", "gremien", "aemter"];
+const TABS = ["verfahren", "gremien", "aemter", "zahlen"];   // 17.12.2026: „In Zahlen“ (bisher Verfahrenswege im Fenster „Auswertung“)
 
 let ctx, soll, data, root, state = { tab: "verfahren", view: "schaubild", verfahren: null, gremium: null, amt: null, frueher: false, q: "" };
 
@@ -270,7 +270,10 @@ function render(focusDetail) {
     b.setAttribute("aria-checked", String(b.dataset.view === state.view));
     b.tabIndex = b.dataset.view === state.view ? 0 : -1;
   });
-  const body = root.querySelector("#pz-body");
+  const body = root.querySelector("#pz-body"), wege = root.querySelector("#wege"), zahlen = state.tab === "zahlen";
+  body.hidden = zahlen; wege.hidden = !zahlen;
+  root.querySelector(".pz-view").hidden = zahlen;   // Schaubild oder Liste gilt nicht für die Zahlen
+  if (zahlen) { ctx.showWege(); ctx.onState({ ...state }); return; }
   body.setAttribute("aria-labelledby", `tab-pz-${state.tab}`);
   body.innerHTML = !soll || !data ? '<p class="hint">Die Daten zu den Prozessen sind nicht verfügbar.</p>'
     : state.tab === "gremien" ? renderGremien() : state.tab === "aemter" ? renderAemter() : renderVerfahren();

@@ -112,13 +112,17 @@
         <button type="button" class="toggle" data-panel="timeline-wrap" aria-controls="timeline-wrap" aria-pressed="false" title="Zeitleiste">
           <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Zeitleiste</span></button>
       </div>
+      <!-- 17.12.2026: eine Schaltfläche, eine Wirkung. „Wer entscheidet“ und „Mitmachen“ öffnen direkt ein Fenster über
+           der Karte (ohne ▾), „Themen“ und „Über“ sind Menüs mit Seiten und Infos (mit ▾) -->
+      <div class="nav-group nav-fenster" role="group" aria-label="Fenster über der Karte">
+        <button type="button" class="menu-btn" data-panel="panel-prozesse" aria-controls="panel-prozesse" aria-pressed="false" title="Verfahren, Gremien und Ämter">
+          <svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><span>Wer entscheidet</span></button>
+        <button type="button" class="menu-btn" data-panel="panel-mitmachen" aria-controls="panel-mitmachen" aria-pressed="false" title="Sitzungen, Wege zum Mitwirken und Feeds">
+          <svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg><span>Mitmachen</span></button>
+      </div>
       <div class="nav-group nav-menus" role="group" aria-label="Menü">
         <button type="button" class="menu-btn" data-mega="mega-themen" aria-expanded="false" aria-controls="mega-themen">
           <svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg><span>Themen</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-        <button type="button" class="menu-btn" data-mega="mega-entscheiden" aria-expanded="false" aria-controls="mega-entscheiden">
-          <svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><span>Wer entscheidet</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-        <button type="button" class="menu-btn" data-mega="mega-mitmachen" aria-expanded="false" aria-controls="mega-mitmachen">
-          <svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg><span>Mitmachen</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
         <button type="button" class="menu-btn" data-mega="mega-ueber" aria-expanded="false" aria-controls="mega-ueber">
           <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Über</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
       </div>
@@ -137,29 +141,31 @@
         </div>
         <p class="mega-count" id="mega-count" aria-live="polite"></p>
       </div>
-      <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>Themen</h3>
-      <div class="chips" id="chips-theme" role="group" aria-label="Thema wählen"></div>
-      <p class="hint mega-hint">Diese Themen ordnen alle Vorlagen seit 2019 grob nach Amt, Ausschuss und Stichwort. Die <a href="thema/">Themenseiten</a> im Menü „Themen“ wählen enger aus und beginnen im November 2025; gleiche Namen bedeuten deshalb nicht dieselbe Auswahl.</p>
-      <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg>Partei / Fraktion</h3>
-      <div class="chips" id="chips-party" role="group" aria-label="Partei oder Fraktion wählen"></div>
+      <!-- 17.12.2026: „Sachgebiet“ statt „Thema“ (grobe Zuordnung seit 2019, nicht die Themenseiten); Abschnitt
+           Partei nur mit Einreichenden; ohne Zeile zu Transkripten (steht unter „Themen“ → „Rat im Video“) -->
+      <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>Sachgebiet</h3>
+      <div class="chips" id="chips-theme" role="group" aria-label="Sachgebiet wählen"></div>
+      <div id="party-wrap">
+        <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg>Partei / Fraktion</h3>
+        <div class="chips" id="chips-party" role="group" aria-label="Partei oder Fraktion wählen"></div>
+      </div>
       <div class="doc-search">
         <button type="button" class="btn btn-soft" id="doc-search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>Auch im Text der Dokumente suchen</button>
         <p class="hint" id="doc-status" aria-live="polite"></p>
-        <p class="hint">Fragt die Volltextsuche von OParl-Lite (machdenstaat) ab, erst nach dem Klick. Gezeigt werden die Vorlagen, kein Textausschnitt; bisher hat nur ein Teil der Dokumente einen Text.</p>
+        <p class="hint">Fragt erst nach dem Klick OParl-Lite (machdenstaat) ab; nur ein Teil der Dokumente hat Text.</p>
       </div>
-      <p class="mega-transkripte"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg><a href="https://bonn.biz/ratstranskripte" target="_blank" rel="noopener">In den Ratstranskripten suchen<span class="visually-hidden"> (bonn.biz, neuer Tab)</span></a> <span class="hint">automatisch erkannt, nicht amtlich</span> · <a href="rat-im-video/">Rat im Video</a></p>
       <div class="mega-foot">
         <button type="button" class="btn btn-ghost" id="mega-reset">Filter zurücksetzen</button>
         <button type="button" class="btn btn-cta" id="mega-show"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg>Treffer in der Liste zeigen</button>
       </div>
     </section>
 
-    <!-- Themen: Themenseiten (Liste aus pipeline/themenseiten.ALLE, geprüft in tests/test_navigation.py), Haushalt, Zahlen zum Gebiet -->
-    <section class="mega glass" id="mega-themen" aria-label="Themen" hidden>
+    <!-- Themen (17.12.2026): nur eigene Seiten (→); Themenseiten aus pipeline/themenseiten.ALLE, geprüft in tests/test_navigation.py -->
+    <section class="mega glass mega-seiten" id="mega-themen" aria-label="Themen" hidden>
       <div class="mega-split">
         <div>
           <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>Themenseiten</h3>
-          <ul class="theme-links">
+          <ul class="theme-links ziel-seite">
           <li><a href="thema/kunst-und-kultur/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Kunst und Kultur</a></li>
           <li><a href="thema/verkehr-und-mobilitaet/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17 9.5 9h6l3 8M9.5 9l3 8h-7M13.5 6H17"/></svg>Verkehr und Mobilität</a></li>
           <li><a href="thema/schule-und-bildung/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v5"/></svg>Schule und Bildung</a></li>
@@ -171,160 +177,55 @@
           <li><a href="thema/wirtschaft-und-wissenschaft/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M6 16v-3M10.5 16V9M15 16v-5M19.5 16V5"/><path d="M5 9l5-4 4 3 6-5"/></svg>Wirtschaft und Wissenschaft</a></li>
           <li><a href="thema/digitale-verwaltung/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M10 8l-2 2 2 2M14 8l2 2-2 2"/></svg>Digitale Verwaltung</a></li>
           </ul>
-          <p class="mega-more"><a href="thema/">Alle Themen im Überblick</a></p>
+          <p class="mega-more ziel-seite"><a href="thema/">Alle Themen im Überblick</a></p>
         </div>
-        <div class="cards cards-1">
-          <a class="card" href="haushalt/">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg></span>
-            <span class="card-title">Haushalt auf einen Blick</span>
-            <span class="card-text">Wofür die Stadt Geld ausgibt und woher es kommt: Plan und Ist je Produktbereich, Investitionen und einzelne Maßnahmen, mit Fundstelle.</span></a>
-          <a class="card" href="in-zahlen/">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
-            <span class="card-title">Ratsgeschehen in Zahlen</span>
-            <span class="card-text">Sitzungen, Vorlagen, Entscheidungen, Themen und Orte der letzten 12 Monate für ganz Bonn, mit Zahlen als CSV.</span></a>
-          <a class="card" href="3d/">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
-            <span class="card-title">Bonn in 3D</span>
-            <span class="card-text">Die Vorlagen der letzten 12 Monate als Säulen zwischen den Gebäuden, je Ortsteil und für ganz Bonn.</span></a>
-          <a class="card" href="zu-und-wegzuege/">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
-            <span class="card-title">Zu- und Wegzüge</span>
-            <span class="card-text">Wer nach Bonn zieht und wer Bonn verlässt: Ströme mit den Kreisen in Deutschland, nach Alter und seit 2006.</span></a>
-          <button type="button" class="card" data-open-tab="stats">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
-            <span class="card-title">Zahlen zum gewählten Gebiet</span>
-            <span class="card-text">Vorlagen nach Thema, Partei, Jahr und Stand. Ein Klick auf einen Balken filtert die Liste.</span>
-          </button>
+        <div>
+          <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>Auswertungen</h3>
+          <ul class="link-list ziel-seite">
+            <li><a href="haushalt/"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg>Haushalt auf einen Blick</a></li>
+            <li><a href="in-zahlen/"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>Ratsgeschehen in Zahlen</a></li>
+            <li><a href="zu-und-wegzuege/"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg>Zu- und Wegzüge</a></li>
+            <li><a href="3d/"><svg class="icon" aria-hidden="true"><use href="#i-3d"/></svg>Bonn in 3D</a></li>
+            <li><a href="rat-im-video/"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Rat im Video</a></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Wer entscheidet: Verfahren, Gremien und Ämter (bisher Schalter „Prozesse“) und die Statistik der Verfahrenswege -->
-    <section class="mega glass" id="mega-entscheiden" aria-label="Wer entscheidet" hidden>
-      <div class="cards">
-        <button type="button" class="card" data-pz-tab="verfahren">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
-          <span class="card-title">Verfahren</span>
-          <span class="card-text">Vom Bürgerantrag bis zum Bebauungsplan: Schritte, Fristen und Rechtsgrundlagen.</span></button>
-        <button type="button" class="card" data-pz-tab="gremien">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg></span>
-          <span class="card-title">Gremien</span>
-          <span class="card-text">Rat, Ausschüsse, Bezirksvertretungen und Beiräte: Zuständigkeit, Besetzung, Sitzungen.</span></button>
-        <button type="button" class="card" data-pz-tab="aemter">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg></span>
-          <span class="card-title">Ämter</span>
-          <span class="card-text">Die Verwaltung mit ihren Abteilungen und den Vorlagen, für die sie federführend ist.</span></button>
-        <button type="button" class="card" data-open-tab="wege">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
-          <span class="card-title">Verfahrenswege in Zahlen</span>
-          <span class="card-text">Welche Gremien welche Vorlagenart beraten und wie Verfahren meist enden, für ganz Bonn.</span></button>
-        <a class="card card-wide" href="rat-im-video/">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg></span>
-          <span class="card-title">Rat im Video</span>
-          <span class="card-text">Aufzeichnungen der Ratssitzungen seit 2021, mit Suche im Transkript und den beratenen Vorlagen.</span></a>
-      </div>
-    </section>
-
-    <section class="mega glass" id="mega-mitmachen" aria-label="Mitmachen" hidden>
-      <div class="cards cards-3 cards-mitmachen">
-        <div class="card static">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
-          <span class="card-title">Aktuell in Bonn</span>
-          <span class="card-text">Die nächsten Sitzungen und die neuesten Vorlagen auf einen Blick.</span>
-          <span class="card-actions">
-            <button type="button" class="btn btn-cta" data-home="aktuell"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Aktuell anzeigen</button>
-          </span>
+    <!-- Über (17.12.2026): Listen ohne Beschreibungssätze; Zeichen am Ende: → Seite, ↗ extern (neuer Tab), ⤓ Download;
+         ohne Zeichen öffnet sich ein Fenster -->
+    <section class="mega glass mega-seiten" id="mega-ueber" aria-label="Über den Ratsatlas" hidden>
+      <div class="mega-cols">
+        <div>
+          <h3 class="mega-label mega-label-first"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Lesehilfen</h3>
+          <ul class="link-list">
+            <li><a class="ziel-seite" href="einfach/"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Einfache Sprache</a></li>
+            <li><a class="ziel-seite" href="begriffe/"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>Begriffe erklärt</a></li>
+            <li><button type="button" data-tour><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg>Tour durch alle Funktionen</button></li>
+          </ul>
         </div>
-        <div class="card static">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span>
-          <span class="card-title">Kommende Sitzungen</span>
-          <span class="card-text">Rat, Ausschüsse und Bezirksvertretungen tagen in der Regel öffentlich.</span>
-          <span class="card-actions">
-            <button type="button" class="btn btn-cta" id="cta-termine"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>Termine anzeigen</button>
-            <a class="btn btn-soft" href="data/export/bonn/termine.ics" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Kalender (.ics)</a>
-          </span>
+        <div>
+          <h3 class="mega-label mega-label-first"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Projekt</h3>
+          <ul class="link-list">
+            <li><button type="button" id="about-open" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Über den Ratsatlas</button></li>
+            <li><button type="button" data-about="pruefung"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>Wie verlässlich sind die Angaben?</button></li>
+            <li><button type="button" data-neu><svg class="icon" aria-hidden="true"><use href="#i-new"/></svg>Was ist neu?</button></li>
+            <li><a class="ziel-seite" href="technik/"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>So funktioniert der Ratsatlas</a></li>
+            <li><a class="ziel-extern" id="cta-report" href="https://github.com/daimpad/ratsatlas-bonn/issues/new/choose" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><span class="lt">Hinweis geben</span><span class="visually-hidden"> (GitHub, neuer Tab)</span></a></li>
+          </ul>
         </div>
-        <div class="card static">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg></span>
-          <span class="card-title">Selbst mitwirken</span>
-          <span class="card-text">Mit einem Bürgerantrag (§ 24 GO NRW) bringen Sie Anregungen und Beschwerden selbst ein.</span>
-          <span class="card-actions">
-            <a class="btn btn-cta" href="https://www.bonn.de/vv/produkte/buergerantrag-anregungen-und-beschwerden-gemaess-24-gemeindeordnung-nrw.php" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Bürgerantrag stellen<span class="visually-hidden"> (Seite der Stadt Bonn, neuer Tab)</span></a>
-            <button type="button" class="btn btn-soft" id="cta-mitmachen"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg>Alle Wege im Überblick</button>
-          </span>
-        </div>
-        <div class="card static">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-rss"/></svg></span>
-          <span class="card-title">Informiert bleiben</span>
-          <span class="card-text" id="cta-feed-text">Neue Vorlagen und Beratungsergebnisse im gewählten Gebiet per Feed-Reader erhalten.</span>
-          <span class="card-actions" id="cta-feed"></span>
+        <div>
+          <h3 class="mega-label mega-label-first"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Daten und Bilder</h3>
+          <ul class="link-list">
+            <li><a class="ziel-download" data-format="ZIP" href="https://daimpad.github.io/ratsatlas-bonn/data/export/allris-bonn-export.zip" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Datenpaket</a></li>
+            <li><a class="ziel-download" data-format="GeoJSON" href="data/export/bonn/vorlagen.geojson" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Verortete Vorlagen</a></li>
+            <li><a class="ziel-download" data-format="DCAT" href="data/export/bonn/dcat.jsonld" download><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg>Datensatzbeschreibung</a></li>
+            <li><a class="ziel-seite" href="rss/"><svg class="icon" aria-hidden="true"><use href="#i-rss"/></svg>Feeds abonnieren und einbinden</a></li>
+            <li><a class="ziel-seite" href="teilen/"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Bilder zum Teilen</a></li>
+          </ul>
         </div>
       </div>
-    </section>
-
-    <!-- Über (Entscheidung 13.11.2026): Lesehilfen, „Über den Ratsatlas“ und „Daten und Bilder“, alles als Kacheln -->
-    <section class="mega glass" id="mega-ueber" aria-label="Über den Ratsatlas" hidden>
-      <h3 class="mega-label mega-label-first"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Lesehilfen</h3>
-      <div class="cards cards-sm">
-        <a class="card card-sm" href="einfach/">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
-          <span class="card-title">Einfache Sprache</span>
-          <span class="card-text">Was die Karte zeigt, wer in Bonn entscheidet und wie Sie mitmachen können, in kurzen Sätzen.</span></a>
-        <a class="card card-sm" href="begriffe/">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg></span>
-          <span class="card-title">Begriffe erklärt</span>
-          <span class="card-text">Vorlagenarten, Kürzel, Beratung und Haushalt in einfachen Worten, mit Fundstelle.</span></a>
-        <button class="card card-sm" type="button" data-tour>
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
-          <span class="card-title">Tour durch alle Funktionen</span>
-          <span class="card-text">Schritt für Schritt durch Karte, Liste, Vorgang und Menüs.</span></button>
-      </div>
-      <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Über den Ratsatlas</h3>
-      <div class="cards cards-sm">
-        <button class="card card-sm" type="button" id="about-open" aria-haspopup="dialog">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg></span>
-          <span class="card-title">Über den Ratsatlas</span>
-          <span class="card-text">Wer ihn macht, woher die Daten stammen, Kontakt und Impressum.</span></button>
-        <button class="card card-sm" type="button" data-about="pruefung">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></span>
-          <span class="card-title">Wie verlässlich sind die Angaben?</span>
-          <span class="card-text">Woher Orte und Themen stammen und was die Prüfungen von Hand ergeben haben.</span></button>
-        <a class="card card-sm" href="technik/">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
-          <span class="card-title">So funktioniert der Ratsatlas</span>
-          <span class="card-text">Datenfluss, Zeitplan und Technik in vier Grafiken.</span></a>
-        <button class="card card-sm" type="button" data-neu>
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-new"/></svg></span>
-          <span class="card-title">Was ist neu?</span>
-          <span class="card-text">Die Änderungen seit Version 1.0.</span></button>
-        <a class="card card-sm" id="cta-report" href="https://github.com/daimpad/ratsatlas-bonn/issues/new/choose" target="_blank" rel="noopener">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></span>
-          <span class="card-title">Hinweis geben</span>
-          <span class="card-text">Ort falsch zugeordnet oder etwas unklar? Ein Hinweis hilft, den Ratsatlas zu verbessern.</span></a>
-      </div>
-      <h3 class="mega-label"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Daten und Bilder</h3>
-      <div class="cards cards-sm">
-        <a class="card card-sm" href="https://daimpad.github.io/ratsatlas-bonn/data/export/allris-bonn-export.zip" download>
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span>
-          <span class="card-title">Datenpaket (Zip)</span>
-          <span class="card-text">Alle Exporte, Prüfprotokolle und Lizenzen.</span></a>
-        <a class="card card-sm" href="data/export/bonn/vorlagen.geojson" download>
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span>
-          <span class="card-title">Verortete Vorlagen (GeoJSON)</span>
-          <span class="card-text">Ein Punkt je Vorlage und Straße, mit Fundstelle.</span></a>
-        <a class="card card-sm" href="data/export/bonn/dcat.jsonld">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg></span>
-          <span class="card-title">Datensatzbeschreibung (DCAT-AP)</span>
-          <span class="card-text">Für Open-Data-Portale, mit Lizenz je Datei.</span></a>
-        <a class="card card-sm" href="rss/">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-rss"/></svg></span>
-          <span class="card-title">Feeds abonnieren und einbinden</span>
-          <span class="card-text">Neues je Gebiet und je Vorgang, mit Anleitung.</span></a>
-        <a class="card card-sm" href="teilen/">
-          <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span>
-          <span class="card-title">Bilder zum Teilen</span>
-          <span class="card-text">Grafiken und Bildschirmfotos für soziale Medien, Presse und Druck.</span></a>
-      </div>
+      <p class="mega-zeichen" aria-hidden="true"><span>→ eigene Seite</span><span>↗ andere Website</span><span>⤓ Download</span><span>ohne Zeichen: Fenster über der Karte</span></p>
     </section>
   </header>
 
@@ -361,7 +262,7 @@
             </label>
           </div>
           <div class="filter-row">
-            <label>Thema
+            <label>Sachgebiet
               <select id="f-theme"><option value="">alle</option></select>
             </label>
             <label>Partei / Fraktion
@@ -389,7 +290,10 @@
         </form>
         <p class="count" id="count" aria-live="polite"></p>
         <p class="subscribe" id="subscribe" hidden></p>
-        <details class="acc kontext" id="kontext-box" hidden><summary>Zahlen zum Gebiet</summary></details>
+        <!-- 17.12.2026: alle Zahlen zum gewählten Gebiet an einer Stelle (bisher Fenster „Auswertung“ und „Zahlen zu …“) -->
+        <h3 class="zahlen-h" id="zahlen-h" hidden>Zahlen zum Gebiet</h3>
+        <details class="acc kontext" id="stats-box" hidden><summary>Vorlagen<span class="derived">teils abgeleitet</span></summary><div id="stats"></div></details>
+        <details class="acc kontext" id="kontext-box" hidden><summary>Bevölkerung und Umfeld</summary></details>
         <details class="acc kontext struktur" id="struktur-box" hidden><summary>Strukturdaten</summary></details>
         <ol class="papers" id="papers" tabindex="-1"></ol>
       </div>
@@ -472,22 +376,9 @@
       <div class="panel-body detail" id="detail"></div>
     </section>
 
-    <section id="panel-auswertung" class="glass overlay" aria-labelledby="auswertung-heading" hidden>
-      <div class="panel-head">
-        <h2 id="auswertung-heading" tabindex="-1">Auswertung</h2>
-        <button type="button" class="icon-btn" data-close="panel-auswertung" aria-label="Auswertung schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-      </div>
-      <div class="tabs" role="tablist" aria-label="Auswertung">
-        <button type="button" role="tab" id="tab-stats" aria-controls="stats" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>Kennzahlen zum Gebiet</button>
-        <button type="button" role="tab" id="tab-wege" aria-controls="wege" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg>Verfahrenswege</button>
-      </div>
-      <div class="panel-body" id="stats" role="tabpanel" aria-labelledby="tab-stats"></div>
-      <div class="panel-body" id="wege" role="tabpanel" aria-labelledby="tab-wege" hidden></div>
-    </section>
-
     <section id="panel-prozesse" class="glass overlay overlay-wide" aria-labelledby="prozesse-heading" hidden>
       <div class="panel-head">
-        <h2 id="prozesse-heading" tabindex="-1">Wer entscheidet was?</h2>
+        <h2 id="prozesse-heading" tabindex="-1">Wer entscheidet</h2>
         <button type="button" class="icon-btn" data-close="panel-prozesse" aria-label="Wer entscheidet schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
       </div>
       <div class="pz-bar">
@@ -495,6 +386,7 @@
           <button type="button" role="tab" id="tab-pz-verfahren" data-tab="verfahren" aria-controls="pz-body" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg>Verfahren</button>
           <button type="button" role="tab" id="tab-pz-gremien" data-tab="gremien" aria-controls="pz-body" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg>Gremien</button>
           <button type="button" role="tab" id="tab-pz-aemter" data-tab="aemter" aria-controls="pz-body" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg>Ämter</button>
+          <button type="button" role="tab" id="tab-pz-zahlen" data-tab="zahlen" aria-controls="wege" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>In Zahlen</button>
         </div>
         <div class="seg pz-view" role="radiogroup" aria-label="Darstellung">
           <button type="button" role="radio" data-view="schaubild" aria-checked="true">Schaubild</button>
@@ -502,22 +394,32 @@
         </div>
       </div>
       <div class="panel-body" id="pz-body" role="tabpanel" aria-labelledby="tab-pz-verfahren"><p class="hint">Lädt …</p></div>
+      <div class="panel-body" id="wege" role="tabpanel" aria-labelledby="tab-pz-zahlen" hidden></div>
     </section>
 
-    <section id="panel-termine" class="glass overlay" aria-labelledby="termine-heading" hidden>
-      <div class="panel-head">
-        <h2 id="termine-heading" tabindex="-1">Kommende Sitzungen</h2>
-        <button type="button" class="icon-btn" data-close="panel-termine" aria-label="Termine schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-      </div>
-      <div class="panel-body" id="termine"></div>
-    </section>
-
+    <!-- 17.12.2026: ein Fenster „Mitmachen“ mit drei Reitern (bisher Fenster „Kommende Sitzungen“, „Mitmachen in Bonn“
+         und die Kachel „Informiert bleiben“) -->
     <section id="panel-mitmachen" class="glass overlay overlay-wide" aria-labelledby="mitmachen-heading" hidden>
       <div class="panel-head">
-        <h2 id="mitmachen-heading" tabindex="-1">Mitmachen in Bonn</h2>
-        <button type="button" class="icon-btn" data-close="panel-mitmachen" aria-label="Mitmachen in Bonn schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        <h2 id="mitmachen-heading" tabindex="-1">Mitmachen</h2>
+        <button type="button" class="icon-btn" data-close="panel-mitmachen" aria-label="Mitmachen schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
       </div>
-      <div class="panel-body" id="bt-body"><p class="hint" aria-live="polite">Wird geladen …</p></div>
+      <div class="pz-bar">
+        <div class="tabs" role="tablist" aria-label="Mitmachen">
+          <button type="button" role="tab" id="tab-mm-sitzungen" data-mm="sitzungen" aria-controls="termine" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>Sitzungen</button>
+          <button type="button" role="tab" id="tab-mm-wege" data-mm="wege" aria-controls="mm-wege" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg>Selbst mitwirken</button>
+          <button type="button" role="tab" id="tab-mm-feeds" data-mm="feeds" aria-controls="mm-feeds" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-rss"/></svg>Informiert bleiben</button>
+        </div>
+      </div>
+      <div class="panel-body" id="termine" role="tabpanel" aria-labelledby="tab-mm-sitzungen"></div>
+      <div class="panel-body" id="mm-wege" role="tabpanel" aria-labelledby="tab-mm-wege" hidden>
+        <p class="mm-aktion"><a class="btn btn-cta ziel-extern" href="https://www.bonn.de/vv/produkte/buergerantrag-anregungen-und-beschwerden-gemaess-24-gemeindeordnung-nrw.php" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg>Bürgerantrag stellen<span class="visually-hidden"> (Seite der Stadt Bonn, neuer Tab)</span></a></p>
+        <div id="bt-body"><p class="hint" aria-live="polite">Wird geladen …</p></div>
+      </div>
+      <div class="panel-body" id="mm-feeds" role="tabpanel" aria-labelledby="tab-mm-feeds" hidden>
+        <p id="cta-feed-text"></p>
+        <p class="card-actions" id="cta-feed"></p>
+      </div>
     </section>
 
     <!-- Quellen, Lizenzen und Datenstand: auf der Karte unter den Legenden (app.js setzt das Element in den Stapel) -->
@@ -552,7 +454,7 @@
         <li>Klicken Sie in der Liste oder auf der Karte eine Vorlage an.</li>
         <li>Rechts sehen Sie den Vorgang: wer ihn eingebracht hat, welches Amt zuständig ist und welche Gremien wann darüber beraten haben.</li>
         <li>Mit der Zeitleiste grenzen Sie den Zeitraum ein. Alle Flächen lassen sich über die Leiste oben ein- und ausklappen; Liste und Vorgang lassen sich am Rand breiter ziehen.</li>
-        <li>Über das Suchfeld oben finden Sie Vorlagen in ganz Bonn, auch nach Thema und Partei.</li>
+        <li>Über das Suchfeld oben finden Sie Vorlagen in ganz Bonn, auch nach Sachgebiet und Partei.</li>
       </ol>
       <p><button type="button" class="btn btn-soft" data-tour>Tour durch alle Funktionen starten</button></p>
 
@@ -566,26 +468,26 @@
       </dl>
 
       <h3 id="about-pruefung" tabindex="-1">Wie verlässlich sind die Angaben?</h3>
-      <p>Die meisten Angaben stammen unverändert aus dem Ratsinformationssystem. Erschlossene Angaben – etwa der Ort aus dem Titel oder dem Text eines Dokuments, das Datum einer Sitzung oder das Thema – sind als „abgeleitet“ gekennzeichnet; aus Dokumenten zeigt die Karte nur den erkannten Ort, keinen Textauszug. Bei Orten unterscheiden wir: <strong>gesichert</strong> (Koordinate der Stadt oder eindeutig erkannter Bebauungsplan mit Geltungsbereich), <strong>erschlossen</strong> (Straßen- oder Ortsteilname im Titel) und <strong>unsicher</strong> (der Name passt zu mehreren Orten). Wohnadressen von Privatpersonen werden nicht gezeigt. Abgeleitete Angaben werden in Stichproben von Hand geprüft (richtig / teilweise / falsch):</p>
+      <p>Die meisten Angaben stammen unverändert aus dem Ratsinformationssystem. Erschlossene Angaben – etwa der Ort aus dem Titel oder dem Text eines Dokuments, das Datum einer Sitzung oder das Sachgebiet – sind als „abgeleitet“ gekennzeichnet; aus Dokumenten zeigt die Karte nur den erkannten Ort, keinen Textauszug. Bei Orten unterscheiden wir: <strong>gesichert</strong> (Koordinate der Stadt oder eindeutig erkannter Bebauungsplan mit Geltungsbereich), <strong>erschlossen</strong> (Straßen- oder Ortsteilname im Titel) und <strong>unsicher</strong> (der Name passt zu mehreren Orten). Wohnadressen von Privatpersonen werden nicht gezeigt. Abgeleitete Angaben werden in Stichproben von Hand geprüft (richtig / teilweise / falsch):</p>
       <ul>
         <li>Ort aus dem Titel, Endenich (50 Vorlagen, 20.10.2026): 41 / 4 / 5; danach zwei Regeln verbessert</li>
         <li>Gebäude und Anlagen im Titel (30 Vorlagen, 22.10.2026): 24 / 6 / 0</li>
         <li>Ort aus dem Text der Dokumente (22 Vorlagen, 22.10.2026): 14 / 7 / 1</li>
-        <li>Themen (49 Vorlagen, 20.10.2026): 46 / 2 / 1</li>
+        <li>Sachgebiete (49 Vorlagen, 20.10.2026): 46 / 2 / 1</li>
         <li>KI-Kurzfassungen (30 Vorlagen, 22.10.2026): 18 / 12 / 0; nach einem Modellwechsel beim Anbieter erneut (30 Vorlagen, 23.11.2026): 23 / 7 / 0, Urteile der KI-Vorprüfung übernommen</li>
         <li>Verfahren nach Regelwerk (30 Vorgänge): 30 / 0 / 0</li>
         <li>Themenseiten, Zuordnung zu den Strängen (passend / teilweise / unpassend), 25. und 26.10.2026: Kultur 15 / 7 / 0, Verkehr 16 / 3 / 5, Schule 18 / 3 / 3, Wohnen 19 / 5 / 1, Klima 17 / 6 / 2; 02.11.2026: Kinder 23 / 1 / 1, Soziales 24 / 0 / 1, Sicherheit 24 / 0 / 1, Wirtschaft 21 / 3 / 1, Digitales 24 / 1 / 0, Verkehr (Tempo und Verkehrsregeln) 24 / 1 / 0; danach jeweils Regeln ergänzt</li>
       </ul>
       <p>„Teilweise“ heißt: im Kern richtig, eine Einzelheit ungenau. Ein Teil der Urteile sind Vorschläge, denen der Auftraggeber im Gespräch nicht widersprochen hat. Die Prüfbögen stehen im Datenpaket und im <a href="https://github.com/daimpad/ratsatlas-bonn/blob/main/ABNAHME.md" target="_blank" rel="noopener">Projekt auf GitHub</a>.</p>
 
-      <h3>Nach Themen und Parteien suchen</h3>
-      <p>In der Liste lassen sich Vorlagen nach Thema (zum Beispiel Verkehr, Bauen, Umwelt) und nach Partei oder Fraktion filtern – im gewählten Gebiet oder in ganz Bonn. Die Themen sind aus dem zuständigen Amt, dem beratenden Ausschuss und Stichworten im Titel abgeleitet; bei jeder Vorlage steht, worauf die Zuordnung beruht. Parteien stammen aus den Einreichenden eines Antrags; auf Wunsch erscheinen auch die Antworten der Verwaltung darauf. Die Suche kann auch im Text der Dokumente suchen (über OParl-Lite, erst nach einem Klick).</p>
+      <h3>Nach Sachgebieten und Parteien suchen</h3>
+      <p>In der Liste lassen sich Vorlagen nach Sachgebiet (zum Beispiel Verkehr, Bauen, Umwelt) und nach Partei oder Fraktion filtern – im gewählten Gebiet oder in ganz Bonn. Die Sachgebiete sind aus dem zuständigen Amt, dem beratenden Ausschuss und Stichworten im Titel abgeleitet; bei jeder Vorlage steht, worauf die Zuordnung beruht. Die Themenseiten folgen eigenen, genaueren Regeln. Parteien stammen aus den Einreichenden eines Antrags; auf Wunsch erscheinen auch die Antworten der Verwaltung darauf. Die Suche kann auch im Text der Dokumente suchen (über OParl-Lite, erst nach einem Klick).</p>
 
       <h3 id="about-seiten" tabindex="-1">Weitere Seiten</h3>
       <ul>
         <li><a href="thema/">Themenseiten</a>: zehn Themen (Kunst und Kultur, Verkehr und Mobilität, Schule und Bildung, Wohnen und Bauen, Klima und Umwelt, Kinder, Jugend und Familie, Soziales, Gesundheit und Integration, Sicherheit und Ordnung, Wirtschaft und Wissenschaft, Digitale Verwaltung) mit Prozessbild, nächsten Sitzungen und meist mit Haushalt im Produktbereich; die Zuordnung folgt festen Regeln, bei jeder Vorlage steht der Grund.</li>
         <li><a href="haushalt/">Haushalt auf einen Blick</a>: Aufwendungen der 17 Produktbereiche, Plan und Ist aus den Haushaltsplänen und dem Jahresabschluss 2024, nominal und ohne Bewertung; ein Klick zeigt die Produktgruppen und ihre Aufwandsarten; dazu Veränderung und Investitionen.</li>
-        <li>Reiter „Prozesse“: Verfahren mit Schritten und Fristen, Gremien mit Zuständigkeit und Besetzung, Ämter.</li>
+        <li>„Wer entscheidet“: Verfahren mit Schritten und Fristen, Gremien mit Zuständigkeit und Besetzung, Ämter, Verfahrenswege in Zahlen.</li>
         <li>Zahlen zum Gebiet: in der Liste unter „Zahlen zu …“ und als Flächenfarbe auf der Karte (abgeleitet, zur Einordnung).</li>
         <li><a href="gebiete/">Vorlagen nach Gebiet</a>: eine Übersichtsseite je Ortsteil und Stadtbezirk.</li>
         <li><a href="begriffe/">Begriffe</a>: Vorlagenarten, Gremien, Ergebnisse und Kürzel in einfachen Worten, mit Fundstelle; im Vorgang erklärt ein „?“ neben dem Begriff.</li>
@@ -594,16 +496,16 @@
       </ul>
 
       <h3>Ebenen und Legenden</h3>
-      <p>Unter „Ebenen“ auf der Karte lassen sich die Geltungsbereiche der Bebauungspläne, gemeldete Baustellen, Überschwemmungsgebiete und Bodenrichtwerte einblenden, die Punkte nach Thema färben und der Kartenhintergrund farbig zeigen. Die Legenden unten links sind eingeklappt und öffnen sich mit einem Klick; in der obersten wählen Sie, wonach die Flächen gefärbt werden. Darunter stehen Quellen, Lizenzen und Datenstand. Links zu anderen Seiten, etwa den Dokumenten der Stadt, öffnen sich in einem neuen Tab. Der Ratsassistent beantwortet Fragen zu den Vorlagen; Sie brauchen dafür einen eigenen Schlüssel eines KI-Anbieters.</p>
+      <p>Unter „Ebenen“ auf der Karte lassen sich die Geltungsbereiche der Bebauungspläne, gemeldete Baustellen, Überschwemmungsgebiete und Bodenrichtwerte einblenden; unter „Darstellung“ wählen Sie, wonach die Flächen gefärbt werden, färben die Punkte nach Sachgebiet und zeigen den Kartenhintergrund farbig. Die Legenden unten links sind eingeklappt und öffnen sich mit einem Klick; darunter stehen Quellen, Lizenzen und Datenstand. In den Menüs zeigt ein Zeichen, was ein Klick öffnet: → eine eigene Seite, ↗ eine andere Website in einem neuen Tab, ⤓ einen Download; ohne Zeichen öffnet sich ein Fenster über der Karte. Der Ratsassistent beantwortet Fragen zu den Vorlagen; Sie brauchen dafür einen eigenen Schlüssel eines KI-Anbieters.</p>
 
       <h3>Informiert bleiben</h3>
-      <p>Unter „Mitmachen“ finden Sie einen <strong>Feed</strong> für das gewählte Gebiet, bei einer Vorlage einen Feed für genau diesen Vorgang. Ein Feed-Reader (zum Beispiel im Browser oder E-Mail-Programm) meldet dann neue Vorlagen und Beratungsergebnisse. Den Feed für ganz Bonn, alle weiteren Feeds und eine Anleitung zum Einbinden finden Sie unter <a href="rss/">Abonnieren und weiterverwenden</a>. Unter „Mitmachen“ → „Termine anzeigen“ stehen die kommenden Sitzungen; sie lassen sich als Kalenderdatei in den eigenen Kalender übernehmen.</p>
+      <p>Unter „Mitmachen“ → „Informiert bleiben“ finden Sie einen <strong>Feed</strong> für das gewählte Gebiet, bei einer Vorlage einen Feed für genau diesen Vorgang. Ein Feed-Reader (zum Beispiel im Browser oder E-Mail-Programm) meldet dann neue Vorlagen und Beratungsergebnisse. Den Feed für ganz Bonn, alle weiteren Feeds und eine Anleitung zum Einbinden finden Sie unter <a href="rss/">Abonnieren und weiterverwenden</a>. Unter „Mitmachen“ → „Sitzungen“ stehen die kommenden Sitzungen; sie lassen sich als Kalenderdatei in den eigenen Kalender übernehmen.</p>
 
       <h3>Was die Karte nicht kann</h3>
       <p>Sie ersetzt nicht das Original: Maßgeblich ist immer das Dokument im Ratsinformationssystem, zu dem jede Vorlage verlinkt. Nichtöffentliche Beratungen, die Arbeit innerhalb der Verwaltung und die Umsetzung von Beschlüssen sind von außen nicht einsehbar. Gemeldete Baustellen der Stadt können ein Hinweis auf die Umsetzung sein („Mögliche Umsetzung“), sind aber kein Beleg.</p>
 
       <h3 id="about-mitwirken" tabindex="-1">Selbst mitwirken</h3>
-      <p>Welche Wege bei einem Vorgang offen sind, zeigt dort der Abschnitt „Selbst mitwirken“; alle Wege je Stadtbezirk stehen unter „Mitmachen“ → „Alle Wege im Überblick“.</p>
+      <p>Welche Wege bei einem Vorgang offen sind, zeigt dort der Abschnitt „Selbst mitwirken“; alle Wege je Stadtbezirk stehen unter „Mitmachen“ → „Selbst mitwirken“.</p>
 
       <h3>Wer steckt dahinter?</h3>
       <p>Den Ratsatlas hat <a href="https://paderta.com/" target="_blank" rel="noopener">Damian Paderta<span class="visually-hidden"> (paderta.com, neuer Tab)</span></a> im Rahmen des Hackathons „Hack den Stadtrat“ erstellt; Hintergründe stehen im Blogbeitrag <a href="https://paderta.com/ris-karte-bonn-ratsinformationsdaten-der-stadt-bonn-im-ueberblick/" target="_blank" rel="noopener">„Ratsatlas Bonn – Ratsinformationsdaten der Stadt Bonn im Überblick“<span class="visually-hidden"> (paderta.com, neuer Tab)</span></a>. Er ist ein offenes Projekt; der Code steht unter MIT-Lizenz. Die Daten stammen von der Stadt Bonn (CC0), aus OParl-Lite von machdenstaat (CC BY 4.0) und aus OpenStreetMap (ODbL). machdenstaat und <a href="https://bonn.biz/ratsinformationen" target="_blank" rel="noopener">bonn.biz<span class="visually-hidden"> (Ratsinformationen, neuer Tab)</span></a> betreibt Christoph Görn. Das Modell der Verfahren nach Regelwerk (Abschnitt „Nach Regelwerk (Soll)“ und Hinweise unter „Selbst mitwirken“) stammt aus dem Projekt <a href="https://github.com/anster2025/bonn-entscheidet" target="_blank" rel="noopener">„Bonn entscheidet“<span class="visually-hidden"> (GitHub, neuer Tab)</span></a> von <a href="https://github.com/anster2025" target="_blank" rel="noopener">Thomas (anster2025)<span class="visually-hidden"> (GitHub, neuer Tab)</span></a>, MIT-Lizenz; der Ratsatlas hat es um eigene, belegte Schritte ergänzt. Fehler können Sie über „Verortung falsch?“ bei einer Vorlage oder im <a href="https://github.com/daimpad/ratsatlas-bonn/issues" target="_blank" rel="noopener">Projekt auf GitHub</a> melden.</p>
@@ -638,6 +540,7 @@
       </ul>
       <p>Seit Version 1.0 (Stand 17.12.2026):</p>
       <ul>
+        <li>Einfachere Leiste: „Wer entscheidet“ und „Mitmachen“ öffnen direkt ein Fenster, „Themen“ und „Über“ sind Menüs mit Seiten. Ein Zeichen zeigt, was ein Klick öffnet: → eigene Seite, ↗ andere Website, ⤓ Download. „Mitmachen“ hat die Reiter Sitzungen, Selbst mitwirken und Informiert bleiben; die Verfahrenswege stehen unter „Wer entscheidet“ → „In Zahlen“, die Zahlen zum Gebiet in der Liste. Die grobe Zuordnung in Suche und Liste heißt jetzt „Sachgebiet“, damit sie sich von den Themenseiten unterscheidet.</li>
         <li>Mehr Vorlagen mit Kurzfassung: Übernahm die erste Antwort des Sprachmodells eine längere Wortfolge aus dem Dokument, formuliert eine zweite Anfrage diese Stelle neu; das steht dann unter „Wie die Kurzfassung entstand“. Zahlen in anderer Schreibweise (etwa „2,7 Mio. Euro“) und Gremien der Beratungsfolge gelten nicht mehr als fremd.</li>
         <li>Neue Seite <a href="in-zahlen/">Ratsgeschehen in Zahlen</a>: Sitzungen, Vorlagen, Entscheidungen, Themen und Orte der letzten 12 Monate für ganz Bonn; darunter „Für Fachleute“ mit Zeitreihe, Ämtern, Gremien und Fraktionen, je Grafik mit CSV-Datei; im Menü „Themen“.</li>
         <li>Gebiet wählen öffnet die Liste (auf dem Telefon ein Knopf zur Liste); die Suche findet „Strasse“ wie „Straße“ und schlägt bei Tippfehlern ähnliche Wörter vor; „Link teilen“ im Vorgang.</li>

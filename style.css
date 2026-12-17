@@ -357,6 +357,7 @@ body.detail-closed #timeline-wrap { right: 16px; }
 .pz-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 0 18px 8px; }
 .pz-bar .tabs { margin: 0; }
 .pz-view { display: inline-flex; }
+.pz-view[hidden] { display: none; }
 .pz-view button { border: 0; background: transparent; border-radius: 999px; padding: 7px 14px; cursor: pointer; font-weight: 500; font-size: 13px; color: var(--text); }
 .pz-view button[aria-checked="true"] { background: #fff; color: var(--accent-ink); box-shadow: 0 1px 3px rgba(15, 15, 20, 0.12); }
 .pz-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 500; margin: 4px 0 10px; }
@@ -470,7 +471,6 @@ body.detail-closed #timeline-wrap { right: 16px; }
 .papers .doc-tag { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px dashed var(--border-alt); color: var(--text); }
 .doc-search { margin: 12px 0 4px; display: grid; gap: 4px; justify-items: start; }
 .doc-search .hint { margin: 0; }
-.mega-hint { margin: 6px 0 0; max-width: 70ch; }
 .path { display: grid; gap: 4px; padding: 10px 0; border-bottom: 1px solid var(--border-alt); }
 .path-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 13px; }
 .station { background: var(--surface); border: 1px solid var(--border-alt); border-radius: 999px; padding: 2px 9px; }
@@ -592,8 +592,6 @@ body.chat-open .leaflet-left { left: calc(var(--chat-w) + 32px); }
 .akt-date { margin-left: auto; font-size: 12px; color: var(--text-muted); }
 .akt-video { display: flex; gap: 8px; align-items: flex-start; margin: 4px 0 2px; padding: 8px 0 2px; border-top: 1px solid var(--border-alt); font-size: 13px; line-height: 1.45; color: var(--text); }
 .akt-video .icon { flex: none; width: 18px; height: 18px; margin-top: 1px; color: var(--accent-ink); }
-.mega-transkripte { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 14px; }
-.mega-transkripte .icon { width: 18px; height: 18px; color: var(--accent-ink); }
 /* Kachel „Rat im Video“ über die ganze Breite des Menüs „Wer entscheidet“ */
 .card.card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: center; }
 .card.card-wide .card-icon { grid-row: span 2; margin: 0; }
@@ -603,8 +601,6 @@ body.chat-open .leaflet-left { left: calc(var(--chat-w) + 32px); }
 a.brand { text-decoration: none; border-radius: 10px; }
 a.brand:hover .marke { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .site-title a { color: inherit; text-decoration: none; border-radius: 999px; }
-/* Menü „Mitmachen“ mit vier Kacheln in einer Reihe (Aktuell, Sitzungen, Mitwirken, Feeds) */
-@media (min-width: 1100px) { .cards-mitmachen { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .tour-cta { width: 100%; justify-content: center; gap: 10px; padding: 12px 16px; font-size: 15px; margin: 0 0 16px; animation: cta-pulse 2.4s var(--ease) infinite; }
 .tour-cta-dot { width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: dot-pulse 1.6s ease-out infinite; }
 @keyframes cta-pulse {
@@ -966,3 +962,53 @@ mark.unbelegt { background: #fde68a; color: #5c3300; border-radius: 4px; padding
 
 /* Rückmeldung zu „Link teilen“ im Vorgang */
 .teilen-status { display: block; font-size: 13px; color: var(--text-muted); min-height: 1em; }
+
+/* --- Leiste vereinfacht (17.12.2026): eine Schaltfläche, eine Wirkung ------------------------------------------------
+   Zeichen am Ende eines Eintrags: → eigene Seite, ↗ andere Website (neuer Tab), ⤓ Download mit Format;
+   ohne Zeichen öffnet sich ein Fenster über der Karte. Die Zeichen sind nur sichtbar, Vorleseprogramme nennen
+   Link und Schaltfläche ohnehin. */
+.ziel-seite a::after, a.ziel-seite::after, a.ziel-extern::after, a.ziel-download::after {
+  margin-left: auto; padding-left: 10px; color: var(--text-muted); font-weight: 400; }
+.ziel-seite a::after, a.ziel-seite::after { content: "→" / ""; }
+a.ziel-extern::after { content: "↗" / ""; }
+a.ziel-download::after { content: "⤓ " attr(data-format) / ""; font-size: 12px; white-space: nowrap; }
+.btn.ziel-extern::after { color: inherit; padding-left: 4px; }
+.mega-more.ziel-seite a { display: inline-flex; gap: 6px; }
+.mega-more.ziel-seite a::after { margin-left: 0; padding-left: 0; color: inherit; }
+.link-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.link-list a, .link-list button {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 40px; padding: 6px 10px; border: 0; border-radius: 12px;
+  background: none; color: var(--text); text-decoration: none; font: 500 14px/1.3 var(--font-body); text-align: left; cursor: pointer; }
+.link-list a:hover, .link-list a:focus-visible, .link-list button:hover, .link-list button:focus-visible { background: rgba(124, 58, 237, 0.08); color: var(--accent-ink); }
+.link-list .icon { color: var(--accent-ink); flex: none; }
+.mega-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.mega-zeichen { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--border-alt); font-size: 12px; color: var(--text-muted); }
+@media (max-width: 700px) { .mega-cols { grid-template-columns: minmax(0, 1fr); } }
+/* Leiste: Fenster-Schalter ohne ▾, Menüs mit ▾ auf allen breiten Bildschirmen (das ▾ unterscheidet sie) */
+.nav-fenster .menu-btn[aria-pressed="true"] { background: #fff; color: var(--accent-ink); box-shadow: 0 1px 3px rgba(15, 15, 20, 0.12); }
+@media (min-width: 1280px) { .nav-menus .menu-btn .chev { display: inline; } }
+/* Liste: alle Zahlen zum Gebiet unter einer Überschrift */
+.zahlen-h { margin: 14px 0 6px; font: 600 12px/1 var(--font-body); letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); }
+.zahlen-h[hidden] { display: none; }
+#stats .stat-block:first-of-type h3 { margin-top: 6px; }
+/* Fenster „Mitmachen“ */
+.mm-aktion { margin: 4px 0 8px; }
+/* Karte: „Ganz Bonn ansehen“ als Symbol; Ebenen und Darstellung als Blatt über dem Knopf „Ebenen“ */
+@media (min-width: 901px) {   /* auf dem Telefon bleibt das Symbol 44 px groß (Touch-Ziel) */
+  .map-style.map-whole:not(.map-3d) { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; }
+  .map-whole:not(.map-3d) .icon { display: block; width: 20px; height: 20px; }
+  .map-whole:not(.map-3d) .map-whole-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media (min-width: 901px) {
+  .leaflet-right .map-sheet { display: none; }
+  .leaflet-container.map-menu-open .leaflet-right .map-sheet {
+    display: block; clear: both; float: right; width: 260px; margin: 0 10px 8px 0; padding: 4px 14px 14px; border-radius: 18px;
+    background: rgba(255, 255, 255, 0.97); border: 1px solid var(--border); box-shadow: var(--shadow-lift), var(--highlight);
+    font: 400 13px/1.4 var(--font-body); color: var(--text); animation: mega-in .2s var(--ease); cursor: auto; pointer-events: auto; }
+  .map-sheet-kopf, .map-sheet-mobil { display: none; }
+  .leaflet-right .map-sheet-h { margin: 12px 0 6px; font: 600 11px/1 var(--font-body); letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); }
+  .leaflet-right .map-sheet-ebenen { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  .leaflet-right .map-sheet .map-style { display: block; margin: 0; box-shadow: none; text-align: left; }
+  .leaflet-right .map-sheet .nav-metric { margin: 0 0 2px; font-size: 12px; }
+}
+@media (max-width: 900px) { .map-3d::after { display: none; } .map-sheet .nav-metric { font-size: 13px; } }
