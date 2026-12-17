@@ -782,7 +782,7 @@ class ZweiterVersuchTest(unittest.TestCase):
         self.assertIn("„eine Stelle“", gesendet[0]["messages"][3]["content"])
 
     def test_gelungen_verworfen_und_erst_nach_freigabe_sichtbar(self):
-        with tempfile.TemporaryDirectory() as d:
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(kurzfassung, "NACHBESSERUNG_FREIGEGEBEN", False):
             out, erste, zweite = self._lauf(d, iter([self.KOPIE, self.KOPIE]), iter([self.EIGEN, self.KOPIE]))
             rows = kurzfassung.laden(out)
             self.assertEqual(len(erste), 2)
@@ -799,6 +799,7 @@ class ZweiterVersuchTest(unittest.TestCase):
             self.assertEqual(kurzfassung.fuer_seite(out), {})   # nachgebessert: erst nach Freigabe
             with mock.patch.object(kurzfassung, "NACHBESSERUNG_FREIGEGEBEN", True):
                 self.assertEqual(list(kurzfassung.fuer_seite(out)), ["260000"])
+                self.assertIs(kurzfassung.fuer_seite(out)["260000"]["nachgebessert"], True)
 
     def test_ohne_uebernahme_kein_zweiter_versuch(self):
         with tempfile.TemporaryDirectory() as d:
@@ -807,6 +808,7 @@ class ZweiterVersuchTest(unittest.TestCase):
             r = kurzfassung.laden(out)["s0"]
             self.assertIsNone(r["zweiter_versuch"])
             self.assertEqual(list(kurzfassung.fuer_seite(out)), ["260000"])
+            self.assertIsNone(kurzfassung.fuer_seite(out)["260000"]["nachgebessert"])
 
     def test_kostendeckel_laesst_den_zweiten_versuch_aus(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(kurzfassung, "MAX_AUSGABE", 5):
@@ -820,7 +822,8 @@ class ZweiterVersuchTest(unittest.TestCase):
                "verworfen": f"wörtliche Übernahme von mehr als {kurzfassung.UEBERNAHME_WOERTER} Wörtern"}
         vorher = [{**alt, "sha": f"s{i}", "datei": f"f{i}", "drucksache": f"26000{i}"} for i in range(3)]
         vorher[2]["modellstand"] = 1   # älterer Modellstand: nicht in der Stichprobe
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(kurzfassung, "STICHPROBE_NACHBESSERUNG", 1):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(kurzfassung, "STICHPROBE_NACHBESSERUNG", 1), \
+                mock.patch.object(kurzfassung, "NACHBESSERUNG_FREIGEGEBEN", False):
             out, erste, zweite = self._lauf(d, iter([self.KOPIE] * 5), iter([self.EIGEN] * 5), vorher=vorher, n=3)
             self.assertEqual(len(erste), 2)            # s0 und s1 (Modellstand 2), nicht s2
             self.assertEqual(len(zweite), 2)
