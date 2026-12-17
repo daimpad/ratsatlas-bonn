@@ -73,8 +73,11 @@ STICHPROBE_MODELL = 30
 # ist, nach Prüfung einer Stichprobe von 30 (`stichprobe_kurzfassungen_nachbesserung.tsv`) mit KI-Vorprüfung und Prüfung
 # durch den Auftraggeber. Für die Stichprobe werden bis dahin Vorlagen erneut angefragt, die bisher wegen Übernahme
 # verworfen wurden (höchstens 100 je Lauf).
+# Freigegeben 17.12.2026 auf Anweisung des Auftraggebers ohne Rückfrage, nach der KI-Vorprüfung der Stichprobe: 22
+# plausibel, 8 teilweise, keine falsch (`data/export/kurzfassungen/vorpruefung_kurzfassungen_nachbesserung.tsv`; Modellstand
+# 2 ohne zweiten Versuch: 23, 7, 0). Eine Prüfung von Hand ist danach möglich (`ABNAHME.md` Nr. 9).
 NACHBESSERUNG_AKTIV = True
-NACHBESSERUNG_FREIGEGEBEN = False
+NACHBESSERUNG_FREIGEGEBEN = True
 STICHPROBE_NACHBESSERUNG = 30
 NACHBESSERUNG = """Deine Kurzfassung übernimmt diese Wortfolge wörtlich aus dem Text: „{stelle}“
 Formuliere diese Stelle mit eigenen Worten neu, ohne den Inhalt zu verändern. Übernimm auch sonst keine längere
@@ -824,8 +827,10 @@ def fuer_seite(verzeichnis=None):
         return {}
     # Hausnummern auch hier prüfen: die übrigen Prüfungen laufen nur beim Erzeugen (mit Schlüssel). Geprüft wird der
     # geglättete Text, der erscheint („Straße **12**“ wird erst durch das Glätten zu „Straße 12“).
+    # `nachgebessert` nur bei gelungenem zweitem Versuch (sonst None; der Export lässt leere Angaben weg)
     return {r["drucksache"]: {"text": glaetten(r["kurzfassung"]), "modell": r["modell"], "erzeugt": r["erzeugt"],
-                              "fassung": r.get("fassung", 1), "anweisung": r.get("anweisung")}
+                              "fassung": r.get("fassung", 1), "anweisung": r.get("anweisung"),
+                              "nachgebessert": True if r.get("zweiter_versuch") == "gelungen" else None}
             for r in laden(verzeichnis).values()
             if r["kurzfassung"] and r.get("fassung", 1) == FASSUNG and not hausnummer(glaetten(r["kurzfassung"]))
             and r.get("modellstand", 1) in MODELLSTAND_FREIGEGEBEN

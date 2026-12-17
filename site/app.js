@@ -1803,9 +1803,11 @@
   // Kennung der Anweisung an das Sprachmodell (16.12.2026): Wortlaut und Einstellungen im Branch kurzfassungen
   const kurzHerkunft = (k) => {
     const am = k.erzeugt ? ` am ${esc(fmtDate(k.erzeugt))}` : "";
+    // zweiter Versuch (17.12.2026): die erste Antwort übernahm eine längere Wortfolge aus dem Dokument
+    const nach = k.nachgebessert ? " In einer zweiten Anfrage nachgebessert: Die erste Antwort übernahm eine längere Wortfolge aus dem Dokument, das Modell sollte nur diese Stelle mit eigenen Worten neu formulieren." : "";
     if (/^kf-[0-9a-f]{12}$/.test(k.anweisung || "")) {
       return `Erzeugt${am} mit der Anweisung ${link(`${REPO}/blob/kurzfassungen/anweisungen/${k.anweisung}.md`, k.anweisung)}. `
-        + "Die Kennung steht für Wortlaut und Einstellungen der Anfrage; ändert sich ein Wort, entsteht eine neue Kennung.";
+        + "Die Kennung steht für Wortlaut und Einstellungen der Anfrage; ändert sich ein Wort, entsteht eine neue Kennung." + nach;
     }
     return `Erzeugt${am}, vor Einführung der Kennung der Anweisung (16.12.2026); verzeichnet ist dafür nur die Fassung der Anweisung.`;
   };
