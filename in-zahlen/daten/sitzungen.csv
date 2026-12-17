@@ -1,8 +1,8 @@
 # Ratsatlas Bonn: Sitzungen der nächsten 8 Wochen (nicht abgesagt)
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-16
-# Zitieren: Ratsatlas Bonn, Datenversion 2026.12.16. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-17
+# Zitieren: Ratsatlas Bonn, Datenstand 17.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
 sitzungen,Sportausschuss,2026-12-17 18:00,1,2026-12-17,2026-12-17
 sitzungen,Schulausschuss,2027-01-13 18:00,1,2027-01-13,2027-01-13
@@ -22,3 +22,5 @@ sitzungen,Beirat Bürgerbeteiligung,2027-01-29 16:00,1,2027-01-29,2027-01-29
 sitzungen,Hauptausschuss,2027-02-02 18:00,1,2027-02-02,2027-02-02
 sitzungen,Ausschuss für Beteiligung der Bürgerinnen und Bürger,2027-02-03 18:00,1,2027-02-03,2027-02-03
 sitzungen,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",2027-02-10 18:00,1,2027-02-10,2027-02-10
+sitzungen,"Ausschuss für Kinder, Jugend und Familie",2027-02-11 18:00,1,2027-02-11,2027-02-11
+sitzungen,"Ausschuss für Umwelt, Klima und Lokale Agenda",2027-02-11 18:00,1,2027-02-11,2027-02-11

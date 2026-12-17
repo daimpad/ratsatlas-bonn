@@ -1,36 +1,36 @@
 # Ratsatlas Bonn: Vorlagen in 12 Monaten je beratendem Gremium
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-16
-# Zitieren: Ratsatlas Bonn, Datenversion 2026.12.16. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-17
+# Zitieren: Ratsatlas Bonn, Datenstand 17.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-gremien,Rat,Vorlagen,1123,2025-12-17,2026-12-16
-gremien,Bezirksvertretung Bonn,Vorlagen,733,2025-12-17,2026-12-16
-gremien,Bezirksvertretung Beuel,Vorlagen,529,2025-12-17,2026-12-16
-gremien,Bezirksvertretung Bad Godesberg,Vorlagen,508,2025-12-17,2026-12-16
-gremien,Bezirksvertretung Hardtberg,Vorlagen,293,2025-12-17,2026-12-16
-gremien,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Vorlagen,260,2025-12-17,2026-12-16
-gremien,"Ausschuss für Planen, Bauen und Denkmalschutz",Vorlagen,243,2025-12-17,2026-12-16
-gremien,Ausschuss für Mobilität und Verkehr,Vorlagen,242,2025-12-17,2026-12-16
-gremien,"Ausschuss für Umwelt, Klima und Lokale Agenda",Vorlagen,236,2025-12-17,2026-12-16
-gremien,Hauptausschuss,Vorlagen,204,2025-12-17,2026-12-16
-gremien,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Vorlagen,203,2025-12-17,2026-12-16
-gremien,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Vorlagen,189,2025-12-17,2026-12-16
-gremien,Sportausschuss,Vorlagen,105,2025-12-17,2026-12-16
-gremien,Kulturausschuss,Vorlagen,105,2025-12-17,2026-12-16
-gremien,Ausschuss für Chancengerechtigkeit und Integration,Vorlagen,104,2025-12-17,2026-12-16
-gremien,Betriebsausschuss SGB,Vorlagen,102,2025-12-17,2026-12-16
-gremien,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Vorlagen,101,2025-12-17,2026-12-16
-gremien,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Vorlagen,99,2025-12-17,2026-12-16
-gremien,Schulausschuss,Vorlagen,98,2025-12-17,2026-12-16
-gremien,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Vorlagen,87,2025-12-17,2026-12-16
-gremien,"Ausschuss für Kinder, Jugend und Familie",Vorlagen,82,2025-12-17,2026-12-16
-gremien,"Ausschuss für Wissenschaft, Europa und Internationales",Vorlagen,75,2025-12-17,2026-12-16
-gremien,Rechnungsprüfungsausschuss,Vorlagen,38,2025-12-17,2026-12-16
-gremien,Beirat Bürgerbeteiligung,Vorlagen,32,2025-12-17,2026-12-16
-gremien,Beirat Kinder- und Jugendbeteiligung,Vorlagen,32,2025-12-17,2026-12-16
-gremien,Naturschutzbeirat,Vorlagen,22,2025-12-17,2026-12-16
-gremien,Projektbeirat Sanierung Stadthalle Bad Godesberg,Vorlagen,4,2025-12-17,2026-12-16
-gremien,"Ausschuss für Wohnen, Planung und Bauen",Vorlagen,2,2025-12-17,2026-12-16
-gremien,"Ausschuss für Europa, Internationales, Wissenschaft, Wirtschaft und Arbeit",Vorlagen,1,2025-12-17,2026-12-16
-gremien,Wahlprüfungsausschuss (Kommunalwahl 2025),Vorlagen,1,2025-12-17,2026-12-16
+gremien,Rat,Vorlagen,1122,2025-12-18,2026-12-17
+gremien,Bezirksvertretung Bonn,Vorlagen,733,2025-12-18,2026-12-17
+gremien,Bezirksvertretung Beuel,Vorlagen,528,2025-12-18,2026-12-17
+gremien,Bezirksvertretung Bad Godesberg,Vorlagen,507,2025-12-18,2026-12-17
+gremien,Bezirksvertretung Hardtberg,Vorlagen,293,2025-12-18,2026-12-17
+gremien,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Vorlagen,260,2025-12-18,2026-12-17
+gremien,"Ausschuss für Planen, Bauen und Denkmalschutz",Vorlagen,243,2025-12-18,2026-12-17
+gremien,Ausschuss für Mobilität und Verkehr,Vorlagen,242,2025-12-18,2026-12-17
+gremien,"Ausschuss für Umwelt, Klima und Lokale Agenda",Vorlagen,236,2025-12-18,2026-12-17
+gremien,Hauptausschuss,Vorlagen,203,2025-12-18,2026-12-17
+gremien,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Vorlagen,203,2025-12-18,2026-12-17
+gremien,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Vorlagen,189,2025-12-18,2026-12-17
+gremien,Sportausschuss,Vorlagen,105,2025-12-18,2026-12-17
+gremien,Kulturausschuss,Vorlagen,105,2025-12-18,2026-12-17
+gremien,Ausschuss für Chancengerechtigkeit und Integration,Vorlagen,104,2025-12-18,2026-12-17
+gremien,Betriebsausschuss SGB,Vorlagen,102,2025-12-18,2026-12-17
+gremien,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Vorlagen,101,2025-12-18,2026-12-17
+gremien,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Vorlagen,99,2025-12-18,2026-12-17
+gremien,Schulausschuss,Vorlagen,98,2025-12-18,2026-12-17
+gremien,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Vorlagen,87,2025-12-18,2026-12-17
+gremien,"Ausschuss für Kinder, Jugend und Familie",Vorlagen,82,2025-12-18,2026-12-17
+gremien,"Ausschuss für Wissenschaft, Europa und Internationales",Vorlagen,75,2025-12-18,2026-12-17
+gremien,Rechnungsprüfungsausschuss,Vorlagen,38,2025-12-18,2026-12-17
+gremien,Beirat Bürgerbeteiligung,Vorlagen,32,2025-12-18,2026-12-17
+gremien,Beirat Kinder- und Jugendbeteiligung,Vorlagen,32,2025-12-18,2026-12-17
+gremien,Naturschutzbeirat,Vorlagen,22,2025-12-18,2026-12-17
+gremien,Projektbeirat Sanierung Stadthalle Bad Godesberg,Vorlagen,4,2025-12-18,2026-12-17
+gremien,"Ausschuss für Wohnen, Planung und Bauen",Vorlagen,2,2025-12-18,2026-12-17
+gremien,"Ausschuss für Europa, Internationales, Wissenschaft, Wirtschaft und Arbeit",Vorlagen,1,2025-12-18,2026-12-17
+gremien,Wahlprüfungsausschuss (Kommunalwahl 2025),Vorlagen,1,2025-12-18,2026-12-17

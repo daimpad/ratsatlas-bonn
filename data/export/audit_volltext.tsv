@@ -15965,6 +15965,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261190	kein Ort						
 261190-01 AA	kein Ort						
 261190-02 ST	kein Ort						
+261190-03	kein Ort						
 261191	Titel ohne gemeinsamen Ort, nicht verortet						
 261192	nur in Anlagen genannt, nicht verortet						
 261194	kein Ort						
@@ -17082,4 +17083,5 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262347	verortet	Hauptteil	volltext_strasse+kreuzung	Konrad-Adenauer-Platz	Beuel-Mitte	mittel	2
 262352	kein Ort						
 262365	verortet	Hauptteil	volltext_strasse+hausnummer	Engeltalstraße	Bonn-Zentrum	niedrig	1
+262368	Titel ohne gemeinsamen Ort, nicht verortet						
 262381	kein Ort						
