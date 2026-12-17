@@ -18823,6 +18823,13 @@
      "bv"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Ein Antrag beantragt, den provisorischen Zebrastreifen in der Frongasse in Endenich auch nach Fertigstellung der angrenzenden Gebäude beizubehalten. Damit bleibt die sichere Querung der Frongasse gewährleistet.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-17",
+    "anweisung": "kf-806521887650",
+    "nachgebessert": true
    }
   },
   {
