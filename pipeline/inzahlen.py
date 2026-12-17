@@ -419,7 +419,7 @@ def body(k, root, zitat):
     orte_fach = _karte("orte-t", "Wie verlässlich die Orte sind", f"Vorlagen {zr12} nach ihrer besten Ortsangabe",
                        _stapel(k["orte"], "Vorlagen nach bester Ortsangabe")
                        + f'<p class="iz-hinweis">„Ort belegt“: von der Stadt angegeben; „erkannt“ und „unklar“: aus Titel oder Text abgeleitet, wie die Legende der Karte. '
-                         f'Ergebnisse der Prüfungen von Hand: auf der Karte im Menü „Über“, „Wie sicher sind die Angaben?“. Zusammen {_n(n_orte)} Vorlagen.</p>',
+                         f'Ergebnisse der Prüfungen von Hand: auf der Karte im Menü „Über“, „Wie verlässlich sind die Angaben?“. Zusammen {_n(n_orte)} Vorlagen.</p>',
                        fach=True, chip=True, csv="orte")
 
     begriffe = begriffsseite.akkordeon({*k["arten_alle"], *(r for r, _ in e["wortlaut"])}, root)
