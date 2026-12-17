@@ -721,3 +721,111 @@ class PruefstandTest(unittest.TestCase):
             self.assertEqual(rows["s0"]["pruefstand"], kurzfassung.PRUEFSTAND)
             self.assertTrue(rows["s1"]["verworfen"])           # wörtliche Übernahme: nicht nachgeholt
             self.assertEqual(rows["s2"]["kurzfassung"], gueltig)   # Gremium der Beratungsfolge: bleibt gültig
+
+
+class ZweiterVersuchTest(unittest.TestCase):
+    """Zweiter Versuch nach wörtlicher Übernahme (17.12.2026): eigene Anfrage, eigene Kennung, erst nach Freigabe sichtbar."""
+
+    TEXT = ("Die Verwaltung schlägt vor, an der Siegburger Straße einen Fußgängerüberweg einzurichten. "
+            "Dazu werden zwei Bordsteine abgesenkt und eine Mittelinsel mit Beleuchtung gebaut.")
+    KOPIE = "Dazu werden zwei Bordsteine abgesenkt und eine Mittelinsel mit Beleuchtung gebaut, schlägt die Verwaltung vor."
+    EIGEN = "Die Verwaltung möchte an der Siegburger Straße einen sicheren Überweg mit Insel und Licht anlegen."
+
+    def setUp(self):
+        for name, wert in (("MODELLSTAND_FREIGEGEBEN", (1, kurzfassung.MODELLSTAND)), ("_ohne_denkaufwand", True)):
+            p = mock.patch.object(kurzfassung, name, wert)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def _lauf(self, d, antworten, nach, vorher=(), n=2, freigegeben=False):
+        texte, papers = Path(d) / "texte.jsonl", Path(d) / "papers.jsonl"
+        texte.write_text("\n".join(json.dumps({"uri": f"f{i}", "sha": f"s{i}", "papers": [], "text": self.TEXT})
+                                   for i in range(n)))
+        papers.write_text("\n".join(json.dumps({"reference": f"26000{i}", "name": "Fußgängerüberweg",
+                                                "paperType": "Beschlussvorlage", "mainFile": {"id": f"f{i}"}})
+                                    for i in range(n)))
+        out = Path(d) / "kurz"
+        out.mkdir(exist_ok=True)
+        if vorher:
+            (out / "kurzfassungen.jsonl").write_text("\n".join(json.dumps(r) for r in vorher) + "\n")
+        erste, zweite = [], []
+        def anfrage(titel, text, key):
+            erste.append(titel)
+            return next(antworten), {"prompt_tokens": 10, "completion_tokens": 5}
+        def nachbessern(titel, text, kurz, stelle, key):
+            zweite.append(stelle)
+            return next(nach), {"prompt_tokens": 20, "completion_tokens": 6, "anweisung": kurzfassung.kennung(nachbesserung=True)}
+        with mock.patch.dict(os.environ, {"MISTRAL_API_KEY": "test"}), mock.patch.object(config, "TEXTE", texte), \
+                mock.patch.object(config, "PAPERS", papers), mock.patch("builtins.print"):
+            kurzfassung.erzeugen(out, anfrage=anfrage, nachbessern=nachbessern)
+        return out, erste, zweite
+
+    def test_stelle_in_der_schreibweise_der_kurzfassung(self):
+        w = kurzfassung.uebernahme(self.KOPIE, self.TEXT)
+        self.assertEqual(kurzfassung._stelle(self.KOPIE, w),
+                         "Dazu werden zwei Bordsteine abgesenkt und eine Mittelinsel mit Beleuchtung gebaut")
+
+    def test_zweite_anfrage_im_selben_gespraech(self):
+        import io
+        gesendet = []
+        def urlopen(req, timeout=0):
+            gesendet.append(json.loads(req.data))
+            return io.BytesIO(json.dumps({"choices": [{"message": {"content": "Neu."}}], "usage": {}}).encode())
+        with mock.patch.object(kurzfassung.urllib.request, "urlopen", urlopen):
+            antwort, usage = kurzfassung._nachbessern("Titel", "Text", "Alt.", "eine Stelle", "k")
+        self.assertEqual(antwort, "Neu.")
+        self.assertEqual(usage["anweisung"], kurzfassung.kennung(nachbesserung=True))
+        self.assertNotEqual(usage["anweisung"], kurzfassung.kennung())
+        rollen = [m["role"] for m in gesendet[0]["messages"]]
+        self.assertEqual(rollen, ["system", "user", "assistant", "user"])
+        self.assertEqual(gesendet[0]["messages"][2]["content"], "Alt.")
+        self.assertIn("„eine Stelle“", gesendet[0]["messages"][3]["content"])
+
+    def test_gelungen_verworfen_und_erst_nach_freigabe_sichtbar(self):
+        with tempfile.TemporaryDirectory() as d:
+            out, erste, zweite = self._lauf(d, iter([self.KOPIE, self.KOPIE]), iter([self.EIGEN, self.KOPIE]))
+            rows = kurzfassung.laden(out)
+            self.assertEqual(len(erste), 2)
+            self.assertEqual(zweite, ["Dazu werden zwei Bordsteine abgesenkt und eine Mittelinsel mit Beleuchtung gebaut"] * 2)
+            self.assertEqual(rows["s0"]["kurzfassung"], self.EIGEN)
+            self.assertEqual(rows["s0"]["zweiter_versuch"], "gelungen")
+            self.assertEqual(rows["s0"]["anweisung"], kurzfassung.kennung(nachbesserung=True))
+            self.assertTrue((out / "anweisungen" / f"{kurzfassung.kennung(nachbesserung=True)}.md").exists())
+            self.assertEqual(rows["s1"]["zweiter_versuch"], "verworfen")
+            self.assertTrue(rows["s1"]["verworfen"].startswith("wörtliche Übernahme"))
+            self.assertIsNone(rows["s1"]["kurzfassung"])
+            zeile = (out / "laeufe.tsv").read_text().splitlines()[1].split("\t")
+            self.assertEqual(zeile[3], "4")   # zwei erste und zwei zweite Anfragen
+            self.assertEqual(kurzfassung.fuer_seite(out), {})   # nachgebessert: erst nach Freigabe
+            with mock.patch.object(kurzfassung, "NACHBESSERUNG_FREIGEGEBEN", True):
+                self.assertEqual(list(kurzfassung.fuer_seite(out)), ["260000"])
+
+    def test_ohne_uebernahme_kein_zweiter_versuch(self):
+        with tempfile.TemporaryDirectory() as d:
+            out, erste, zweite = self._lauf(d, iter([self.EIGEN]), iter([]), n=1)
+            self.assertEqual(zweite, [])
+            r = kurzfassung.laden(out)["s0"]
+            self.assertIsNone(r["zweiter_versuch"])
+            self.assertEqual(list(kurzfassung.fuer_seite(out)), ["260000"])
+
+    def test_kostendeckel_laesst_den_zweiten_versuch_aus(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(kurzfassung, "MAX_AUSGABE", 5):
+            out, erste, zweite = self._lauf(d, iter([self.KOPIE]), iter([]), n=1)
+            self.assertEqual(zweite, [])
+            self.assertEqual(kurzfassung.laden(out)["s0"]["zweiter_versuch"], "ausgelassen")
+
+    def test_stichprobe_aus_bisher_verworfenen_bis_genug_nachgebessert(self):
+        alt = {"fassung": kurzfassung.FASSUNG, "modellstand": kurzfassung.MODELLSTAND, "kurzfassung": None,
+               "entwurf": None, "modell": "m", "erzeugt": "2026-12-01",
+               "verworfen": f"wörtliche Übernahme von mehr als {kurzfassung.UEBERNAHME_WOERTER} Wörtern"}
+        vorher = [{**alt, "sha": f"s{i}", "datei": f"f{i}", "drucksache": f"26000{i}"} for i in range(3)]
+        vorher[2]["modellstand"] = 1   # älterer Modellstand: nicht in der Stichprobe
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(kurzfassung, "STICHPROBE_NACHBESSERUNG", 1):
+            out, erste, zweite = self._lauf(d, iter([self.KOPIE] * 5), iter([self.EIGEN] * 5), vorher=vorher, n=3)
+            self.assertEqual(len(erste), 2)            # s0 und s1 (Modellstand 2), nicht s2
+            self.assertEqual(len(zweite), 2)
+            out, erste, zweite = self._lauf(d, iter([self.KOPIE] * 5), iter([self.EIGEN] * 5), n=3)
+            self.assertEqual(erste, [])                # genug nachgebessert: keine weiteren Anfragen
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(kurzfassung, "NACHBESSERUNG_FREIGEGEBEN", True):
+            out, erste, zweite = self._lauf(d, iter([]), iter([]), vorher=vorher, n=3)
+            self.assertEqual(erste, [])                # nach der Freigabe: keine Stichprobe mehr

@@ -66,6 +66,20 @@ MODELLSTAND = 2
 # „teilweise“ lagen dem Auftraggeber einzeln vor, er hat alle Urteile übernommen (pruefung_kurzfassungen_modell2.tsv)
 MODELLSTAND_FREIGEGEBEN = (1, 2)
 STICHPROBE_MODELL = 30
+# Zweiter Versuch (Entscheidung des Auftraggebers 17.12.2026): Wird eine Kurzfassung wegen wörtlicher Übernahme
+# verworfen (84 % aller Verwerfungen des Modellstands 2), bittet eine zweite Anfrage, nur diese Stelle neu zu
+# formulieren; danach gilt dieselbe Prüfung. Die zweite Anfrage zählt zum Kostendeckel und zu den Anfragen des Laufs.
+# Nachgebesserte Kurzfassungen (`zweiter_versuch`: „gelungen“) erscheinen erst, wenn NACHBESSERUNG_FREIGEGEBEN gesetzt
+# ist, nach Prüfung einer Stichprobe von 30 (`stichprobe_kurzfassungen_nachbesserung.tsv`) mit KI-Vorprüfung und Prüfung
+# durch den Auftraggeber. Für die Stichprobe werden bis dahin Vorlagen erneut angefragt, die bisher wegen Übernahme
+# verworfen wurden (höchstens 100 je Lauf).
+NACHBESSERUNG_AKTIV = True
+NACHBESSERUNG_FREIGEGEBEN = False
+STICHPROBE_NACHBESSERUNG = 30
+NACHBESSERUNG = """Deine Kurzfassung übernimmt diese Wortfolge wörtlich aus dem Text: „{stelle}“
+Formuliere diese Stelle mit eigenen Worten neu, ohne den Inhalt zu verändern. Übernimm auch sonst keine längere
+Wortfolge aus dem Text; Namen von Gremien dürfen bleiben. Ändere nichts anderes und ergänze nichts. Antworte nur mit der
+vollständigen Kurzfassung, ohne Kommentar."""
 # Denkschritte zählen zur Längengrenze der Antwort; die Kurzfassung selbst bleibt bei höchstens 60 Wörtern (Anweisung).
 # Die Grenze ist eine Obergrenze, bezahlt werden die tatsächlich erzeugten Tokens; der Lauf nennt Mittel und Höchstwert
 # je Antwort. 3.000 waren dem Auftraggeber zu knapp (22.11.2026), 16.000 lassen auch langen Denkschritten Raum. Der
@@ -378,8 +392,9 @@ def pruefe(kurz, text, titel="", gremien=""):
     return None
 
 
-def einstellungen(claude=False):
-    """Einstellungen der Anfrage, die mit dem Wortlaut die Kennung bilden (wie tatsächlich gesendet)."""
+def einstellungen(claude=False, nachbesserung=False):
+    """Einstellungen der Anfrage, die mit dem Wortlaut die Kennung bilden (wie tatsächlich gesendet). Bei einer
+    nachgebesserten Kurzfassung gehört der Wortlaut der zweiten Anfrage dazu."""
     if claude:
         return {"anbieter": "anthropic", "modell": MODELL_CLAUDE, "max_tokens": MAX_TOKENS, "effort": AUFWAND_CLAUDE}
     e = {"anbieter": "mistral", "modell": MODELL, "temperature": 0.2, "max_tokens": MAX_TOKENS}
@@ -387,18 +402,20 @@ def einstellungen(claude=False):
         e["reasoning_effort"] = DENKAUFWAND
     if GEGENLESEN_AKTIV:
         e["gegenlesen"] = GEGENLESEN
+    if nachbesserung:
+        e["nachbesserung"] = NACHBESSERUNG
     return e
 
 
-def kennung(claude=False):
-    return sprachmodell.kennung("kf", ANWEISUNG, einstellungen(claude))
+def kennung(claude=False, nachbesserung=False):
+    return sprachmodell.kennung("kf", ANWEISUNG, einstellungen(claude, nachbesserung))
 
 
-def _anfrage(titel, text, schluessel, tries=4, system=ANWEISUNG, zusatz=""):
+def _anfrage(titel, text, schluessel, tries=4, system=ANWEISUNG, zusatz="", verlauf=()):
     global _ohne_denkaufwand
     koerper = {"model": MODELL, "temperature": 0.2, "max_tokens": MAX_TOKENS, "messages": [
         {"role": "system", "content": system},
-        {"role": "user", "content": f"Titel: {titel}\n\nText der Vorlage:\n{text}{zusatz}"}]}
+        {"role": "user", "content": f"Titel: {titel}\n\nText der Vorlage:\n{text}{zusatz}"}, *verlauf]}
     for i in range(tries):
         body = koerper if _ohne_denkaufwand else {**koerper, "reasoning_effort": DENKAUFWAND}
         req = urllib.request.Request(API, data=json.dumps(body).encode(),
@@ -451,6 +468,21 @@ def _gegenlesen(titel, text, kurz, schluessel):
     return _anfrage(titel, text, schluessel, system=GEGENLESEN, zusatz=f"\n\nKurzfassung zum Prüfen:\n{kurz}")
 
 
+def _stelle(kurz, woerter):
+    """Übernommene Stelle in der Schreibweise der Kurzfassung (uebernahme liefert die Wörter klein geschrieben)."""
+    w = (woerter or "").split()
+    m = re.search(r"\W+".join(map(re.escape, w)), kurz or "", re.I) if w else None
+    return m.group() if m else " ".join(w)
+
+
+def _nachbessern(titel, text, kurz, stelle, schluessel):
+    """Zweite Anfrage im selben Gespräch: nur die übernommene Stelle neu formulieren. Die Stelle stammt aus der eigenen
+    Antwort des Modells; sie wird weder gespeichert noch ausgegeben."""
+    antwort, usage = _anfrage(titel, text, schluessel, verlauf=[
+        {"role": "assistant", "content": kurz}, {"role": "user", "content": NACHBESSERUNG.format(stelle=stelle)}])
+    return antwort, {**usage, "anweisung": kennung(nachbesserung=True)}
+
+
 def _ergebnis(kurz, grund):
     """Felder eines Ergebnisses. Ein verworfener Entwurf wird nicht mehr aufbewahrt, nur der Grund (Prüfung November
     2026, Nr. 25: der Branch `kurzfassungen` ist öffentlich, 2.861 Entwürfe mit unbelegten Angaben waren dort lesbar).
@@ -477,10 +509,12 @@ def _schreiben(base, have):
     tmp.replace(base / "kurzfassungen.jsonl")
 
 
-def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
+def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None, nachbessern=None):
     """Neue Kurzfassungen für Hauptdokumente mit Text (höchstens MAX_JE_LAUF je Lauf); Stichprobe einmalig."""
     if gegenlesen is None and anfrage is _anfrage and GEGENLESEN_AKTIV:
         gegenlesen = _gegenlesen
+    if nachbessern is None and anfrage is _anfrage and NACHBESSERUNG_AKTIV:
+        nachbessern = _nachbessern
     schluessel = os.environ.get("MISTRAL_API_KEY")
     if not schluessel:
         print("Kurzfassungen: MISTRAL_API_KEY fehlt – nichts erzeugt.")
@@ -525,13 +559,29 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
             and nachholen(have[texts[uri]["sha"]], texts[uri]["text"], papers[uri])}
     if nach:
         print(f"Kurzfassungen: {len(nach)} verworfene nach berichtigter Prüfung (Stand {PRUEFSTAND}) neu anzufragen")
+    # Stichprobe zum zweiten Versuch: bis 30 nachgebesserte vorliegen, Vorlagen erneut anfragen, die bisher wegen
+    # Übernahme verworfen wurden (noch ohne zweiten Versuch); gezogen mit festem Startwert
+    gelungen = lambda: [r for r in have.values() if r.get("zweiter_versuch") == "gelungen" and r["kurzfassung"]
+                        and r.get("fassung", 1) == FASSUNG]
+    probe_nb = set()
+    rest_nb = STICHPROBE_NACHBESSERUNG - len(gelungen())
+    if nachbessern and not NACHBESSERUNG_FREIGEGEBEN and rest_nb > 0:
+        v = lambda uri: have[texts[uri]["sha"]]
+        pool = sorted(uri for uri in papers if texts[uri]["sha"] in have and not alt(uri) and uri not in nach
+                      and (v(uri).get("verworfen") or "").startswith("wörtliche Übernahme")
+                      and not v(uri).get("zweiter_versuch") and v(uri).get("modellstand", 1) == MODELLSTAND)
+        probe_nb = set(random.Random(20261217).sample(pool, min(len(pool), rest_nb * 3, 100)))
+        if probe_nb:
+            print(f"Kurzfassungen: {len(probe_nb)} wegen Übernahme verworfene für die Stichprobe zum zweiten Versuch "
+                  f"neu anzufragen ({len(gelungen())} von {STICHPROBE_NACHBESSERUNG} nachgebesserten liegen vor)")
     def lauf_mit(stand, modell, key, anfrage):
         """Ein Durchgang mit einem Modellstand; gibt (Zähler des Laufs, Stichprobenphase?) zurück."""
+        extra = (nach | probe_nb) if stand == MODELLSTAND else set()   # nicht im Ausweichweg
         todo = ([(uri, p) for uri, p in sorted(papers.items())
-                 if texts[uri]["sha"] in have and (alt(uri) or uri in nach)]
+                 if texts[uri]["sha"] in have and (alt(uri) or uri in extra)]
                 + [(uri, p) for uri, p in sorted(papers.items()) if texts[uri]["sha"] not in have]
                 + [(uri, p) for uri, p in sorted(papers.items())
-                   if texts[uri]["sha"] in have and not alt(uri) and uri not in nach and erneut(uri)])[:MAX_JE_LAUF]
+                   if texts[uri]["sha"] in have and not alt(uri) and uri not in extra and erneut(uri)])[:MAX_JE_LAUF]
         # Modellstand noch nicht freigegeben: nur die Stichprobe entsteht (etwas mehr Anfragen, weil ein Teil verworfen wird)
         probe = stand not in MODELLSTAND_FREIGEGEBEN
         neue = lambda: [r for r in have.values() if r.get("modellstand", 1) == stand and r["kurzfassung"]
@@ -546,7 +596,8 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
         lauf = {"gesendet": 0, "beantwortet": 0, "gescheitert": 0, "abbruch": None, "max_aus": 0, "frist": frist,
                 "verbraucht": verbraucht}
         try:
-            _erzeugen_alle(todo, texts, have, base, key, anfrage, gegenlesen, tokens, lauf, stand, modell)
+            _erzeugen_alle(todo, texts, have, base, key, anfrage, gegenlesen, tokens, lauf, stand, modell,
+                           nachbessern if stand == MODELLSTAND else None)
         finally:   # bricht der Lauf ab (Zeitgrenze, Fehler), bleibt das Erzeugte erhalten
             _schreiben(base, have)
         ok = [r for r in have.values() if r["kurzfassung"] and r.get("fassung", 1) == FASSUNG]
@@ -557,13 +608,17 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
                                lauf["gescheitert"] + verworfen)
         je = f"; je Antwort im Mittel {tokens[1] // lauf['beantwortet']}, höchstens {lauf['max_aus']} Ausgabe-Tokens " \
              f"bei einer Grenze von {MAX_TOKENS}" if lauf["beantwortet"] else ""
-        print(f"Kurzfassungen ({modell}): {len(todo)} geplant, {lauf['gesendet']} gesendet, {lauf['beantwortet']} "
+        zw = lauf.get("zweite", [0, 0])
+        zweite = f"; davon {zw[0]} zweite Versuche nach wörtlicher Übernahme, {zw[1]} gelungen" if zw[0] else ""
+        print(f"Kurzfassungen ({modell}): {len(todo)} geplant, {lauf['gesendet']} gesendet{zweite}, {lauf['beantwortet']} "
               f"beantwortet ({tokens[0]} Eingabe-, {tokens[1]} Ausgabe-Tokens{je}), "
               f"{len(ok)} vorhanden, {sum(1 for r in have.values() if r.get('verworfen'))} verworfen, "
               f"{sum(1 for r in have.values() if r.get('fehler'))} gescheitert → {base}")
         _stichprobe(base, ok, papers)
         if stand > 1:
             _stichprobe(base, neue(), papers, f"stichprobe_kurzfassungen_modell{stand}.tsv")
+        if stand == MODELLSTAND:
+            _stichprobe(base, gelungen(), papers, "stichprobe_kurzfassungen_nachbesserung.tsv")
         return lauf, probe
 
     frist = time.monotonic() + ZEITBUDGET   # gilt für den ganzen Lauf, auch einen Ausweichweg
@@ -606,7 +661,7 @@ def erzeugen(verzeichnis=None, anfrage=_anfrage, gegenlesen=None):
 
 
 def _erzeugen_alle(todo, texts, have, base, schluessel, anfrage, gegenlesen, tokens, lauf=None, stand=None,
-                   modell=None):
+                   modell=None, nachbessern=None):
     stand, modell = stand or MODELLSTAND, modell or MODELL
     lauf = lauf if lauf is not None else {"gesendet": 0, "beantwortet": 0, "gescheitert": 0, "abbruch": None}
     serie = []   # (sha, Eintrag vorher) der zuletzt in Folge gescheiterten Anfragen
@@ -683,14 +738,55 @@ def _erzeugen_alle(todo, texts, have, base, schluessel, anfrage, gegenlesen, tok
         grund = pruefe(kurz, main, p.get("name") or "", gremien_von(p))
         if not grund and stand > 1 and len(_woerter(kurz)) > MAX_WOERTER:
             grund = f"zu lang (mehr als {MAX_WOERTER} Wörter)"
+        versuch = None
+        if nachbessern and grund and grund.startswith("wörtliche Übernahme"):
+            kurz, grund, versuch, anweisung = _zweiter_versuch(nachbessern, titel, main, kurz, grund, p, schluessel,
+                                                               tokens, lauf, stand, anweisung, base)
         have[sha] = {"sha": sha, "datei": uri, "drucksache": p["reference"],
                      **_ergebnis(kurz, grund), "modell": modell, "modellstand": stand, "fassung": FASSUNG,
-                     "pruefstand": PRUEFSTAND, "anweisung": anweisung,
+                     "pruefstand": PRUEFSTAND, "zweiter_versuch": versuch, "anweisung": anweisung,
                      "gegengelesen": bool(gegenlesen), "beim_gegenlesen_geaendert": geaendert,
                      "erzeugt": datetime.now(timezone.utc).date().isoformat()}
         time.sleep(0.5)
         if i % 25 == 0:   # Zwischenstand sichern: bricht der Lauf ab, bleibt das Erzeugte erhalten
             _schreiben(base, have)
+
+
+def _zweiter_versuch(nachbessern, titel, main, kurz, grund, p, schluessel, tokens, lauf, stand, anweisung, base):
+    """Zweite Anfrage nach wörtlicher Übernahme; gibt (Kurzfassung, Grund, Ergebnis des Versuchs, Kennung) zurück. Nach
+    Zeitbudget oder Kostendeckel entfällt sie („ausgelassen“); eine gescheiterte zweite Anfrage lässt die erste
+    Verwerfung bestehen."""
+    verbraucht = lauf.get("verbraucht") or tokens
+    if ((lauf.get("frist") is not None and time.monotonic() >= lauf["frist"])
+            or verbraucht[0] >= MAX_EINGABE or verbraucht[1] >= MAX_AUSGABE):
+        return kurz, grund, "ausgelassen", anweisung
+    stelle = _stelle(kurz, uebernahme(kurz, main, erlaubt=[p.get("name") or "", *namen()]))
+    lauf["gesendet"] += 1
+    zw = lauf.setdefault("zweite", [0, 0])
+    zw[0] += 1
+    try:
+        neu, usage = nachbessern(titel, main, kurz, stelle, schluessel)
+    except Exception:   # Fehler beim Anbieter: die erste Verwerfung bleibt
+        return kurz, grund, "gescheitert", anweisung
+    lauf["beantwortet"] += 1
+    tokens[0] += usage.get("prompt_tokens", 0)
+    tokens[1] += usage.get("completion_tokens", 0)
+    if lauf.get("verbraucht") is not None:
+        lauf["verbraucht"][0] += usage.get("prompt_tokens", 0)
+        lauf["verbraucht"][1] += usage.get("completion_tokens", 0)
+    lauf["max_aus"] = max(lauf.get("max_aus", 0), usage.get("completion_tokens", 0))
+    neu = ohne_kostensatz(glaetten(neu if isinstance(neu, str) else ""), main)
+    grund_neu = pruefe(neu, main, p.get("name") or "", gremien_von(p))
+    if not grund_neu and stand > 1 and len(_woerter(neu)) > MAX_WOERTER:
+        grund_neu = f"zu lang (mehr als {MAX_WOERTER} Wörter)"
+    if grund_neu:
+        return neu, grund_neu, "verworfen", anweisung
+    zw[1] += 1
+    kennung_neu = usage.get("anweisung") or kennung(nachbesserung=True)
+    if kennung_neu not in lauf.setdefault("anweisungen", set()):
+        lauf["anweisungen"].add(kennung_neu)
+        sprachmodell.anweisung_ablegen(base, kennung_neu, "kurzfassungen", ANWEISUNG, einstellungen(nachbesserung=True))
+    return neu, None, "gelungen", kennung_neu
 
 
 def _stichproben_nachziehen(base):
@@ -732,4 +828,5 @@ def fuer_seite(verzeichnis=None):
                               "fassung": r.get("fassung", 1), "anweisung": r.get("anweisung")}
             for r in laden(verzeichnis).values()
             if r["kurzfassung"] and r.get("fassung", 1) == FASSUNG and not hausnummer(glaetten(r["kurzfassung"]))
-            and r.get("modellstand", 1) in MODELLSTAND_FREIGEGEBEN}
+            and r.get("modellstand", 1) in MODELLSTAND_FREIGEGEBEN
+            and (NACHBESSERUNG_FREIGEGEBEN or r.get("zweiter_versuch") != "gelungen")}
