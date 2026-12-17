@@ -11837,9 +11837,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241177-06	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	niedrig	1
 241177-07 ST	kein Ort						
 241177-09 ST	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	mittel	3
-241177-10	verortet	Hauptteil	volltext_ortsteil_adjektiv	Lessenich/Meßdorf	Lessenich/Meßdorf	mittel	1
-241177-10	verortet	Hauptteil	volltext_strasse	Lambareneweg	Nordstadt	mittel	5
-241177-10	verortet	Hauptteil	volltext_strasse+ortsteil	Alfterer Straße	Dransdorf	mittel	4
 241177-11 ST	kein Ort						
 241177-12 AA	kein Ort						
 241177-13 AA	kein Ort						
@@ -15419,7 +15416,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260661-01 ST	kein Ort						
 260661-02 ST	kein Ort						
 260662	Titel ohne gemeinsamen Ort, nicht verortet						
-260663	nur in Anlagen genannt, nicht verortet						
 260675	Liste (9 Ortsteile), nicht verortet	Hauptteil					
 260675-01 ST	verortet	Hauptteil	volltext_strasse	Gotenstraße	Plittersdorf	mittel	5
 260675-01 ST	verortet	Hauptteil	volltext_strasse	Max-Braubach-Straße	Ückesdorf	mittel	1
