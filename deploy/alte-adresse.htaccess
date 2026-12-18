@@ -1,0 +1,8 @@
+# Frühere Hauptadresse ris-bonn.datenatlas.de (bis 04.11.2026): dauerhaft mit Pfad und Query auf die neue Adresse.
+# Nur für Weg B in TECHNIK.md: eigene Domain in Plesk ohne Git, im Webverzeichnis ausschließlich diese Datei
+# als ".htaccess" (sonst liefert nginx vorhandene Dateien wie index.html direkt aus, ohne Weiterleitung).
+# Die Ausnahme für /.well-known/acme-challenge/ hält die Verlängerung des Let's-Encrypt-Zertifikats möglich.
+# Wird nicht in den Branch deploy übernommen (pages.yml kopiert nur deploy/htaccess).
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteRule ^ https://bonn.ratsatlas.de%{REQUEST_URI} [R=301,L]
