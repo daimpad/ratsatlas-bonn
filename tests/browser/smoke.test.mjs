@@ -462,6 +462,16 @@ test("Tour: alle Schritte bis zum Ende", async () => {
     if (!(await page.locator("#tour-title").isVisible())) break;
     const title = await page.locator("#tour-title").textContent();
     titles.push(title);
+    // Die Karte der Tour gleitet nach jedem Schritt bis zu rund 0,8 s an ihren Platz, in Sprüngen mit kurzen Pausen.
+    // Playwright hält den Knopf in einer Pause für ruhig; springt die Karte vor dem Klick weiter, landet er daneben
+    // und die Tour bleibt stehen (CI 18.12.2026). Darum erst klicken, wenn der Knopf 300 ms lang ruht.
+    await page.evaluate(() => { window.__tourRuhe = null; });
+    await page.waitForFunction(() => {
+      const r = document.querySelector('[data-tour-act="next"]').getBoundingClientRect();
+      const k = `${r.left},${r.top}`, w = window.__tourRuhe;
+      if (!w || w.k !== k) { window.__tourRuhe = { k, t: performance.now() }; return false; }
+      return performance.now() - w.t >= 300 && !document.querySelector(".tour-card").getAnimations().length;
+    }, null, { polling: 50 });
     await page.locator('[data-tour-act="next"]').click();
     await page.waitForFunction((t) => {
       const el = document.querySelector("#tour-title");
