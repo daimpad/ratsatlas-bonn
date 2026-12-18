@@ -10502,6 +10502,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240089-01 ST	verortet	Hauptteil	volltext_strasse	Villemombler Straße	Lengsdorf	mittel	1
 240090	Titel ohne gemeinsamen Ort, nicht verortet						
 240090-01 ST	kein Ort						
+240091	verortet	Hauptteil	volltext_ortsteil_name	Duisdorf	Duisdorf	niedrig	1
 240095	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 240096	kein Ort						
 240098	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -10741,6 +10742,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240333	verortet	Hauptteil	volltext_ortsteil_name	Tannenbusch	Tannenbusch	niedrig	1
 240334	kein Ort						
 240335	kein Ort						
+240336	nur in Anlagen genannt, nicht verortet						
 240337	kein Ort						
 240338	nur in Anlagen genannt, nicht verortet						
 240339	kein Ort						
