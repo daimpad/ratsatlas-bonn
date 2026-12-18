@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/bezirk-beuel</id>
 <title>Ratsatlas Bonn – Stadtbezirk Beuel, ohne genaueren Ort</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Stadtbezirk Beuel, ohne genaueren Ort</subtitle>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-17T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/bezirk-beuel.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030440#vorlage</id>
+<title>Neue Vorlage 262173: Grüne-Anfrage: Führerscheinprüfungen auf Beueler Stadtgebiet</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262173"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030440"/>
+<summary>Kleine Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion stellt eine Anfrage zu Führerscheinprüfungen in Beuel. Sie fragt, auf welchen Plätzen dort noch praktische Prüfungen stattfinden und welche Parkplätze der TÜV künftig zusätzlich nutzen könnte. Hintergrund sind Meldungen, dass Beueler Fahrschulen dafür ins Stadtgebiet Bad Honnef/Königswinter ausweichen müssen.</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030959#vorlage</id>
 <title>Neue Vorlage 262363: FDP/BBB Große Anfrage: Erfolgskontrolle der Radverkehrsförderung im Beueler Stadtgebiet und tatsächliche Verkehrsentwicklung</title>
@@ -567,14 +575,6 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#241704-08%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029671"/>
 <summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Anfrage der BBB- und FDP-Fraktion zum Parkraumkonzept Beuel. Sie erklärt, dass die Daten von 2023 weiterhin aktuell sind und eine erneute Erhebung vor der Einführung am 01.01.2027 nicht nötig ist. Die Umsetzung soll wie geplant erfolgen, auch angesichts der Sperrung der Nordbrücke.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030440#vorlage</id>
-<title>Neue Vorlage 262173: Grüne-Anfrage: Führerscheinprüfungen auf Beueler Stadtgebiet</title>
-<updated>2026-11-12T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bezirk:beuel#262173"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030440"/>
-<summary>Kleine Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion stellt eine Anfrage zu Führerscheinprüfungen in Beuel. Sie fragt, auf welchen Plätzen dort noch praktische Prüfungen stattfinden und welche Parkplätze der TÜV künftig zusätzlich nutzen könnte. Hintergrund sind Meldungen, dass Beueler Fahrschulen dafür ins Stadtgebiet Bad Honnef/Königswinter ausweichen müssen.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029922#vorlage</id>

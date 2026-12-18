@@ -1,9 +1,9 @@
 # Ratsatlas Bonn: Vorlagen in 12 Monaten
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-17
-# Zitieren: Ratsatlas Bonn, Datenstand 17.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-18
+# Zitieren: Ratsatlas Bonn, Datenstand 18.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-vorlagen,alle Vorlagen,Anzahl,4012,2025-12-18,2026-12-17
-vorlagen,neue Vorgänge,Anzahl,2058,2025-12-18,2026-12-17
-vorlagen,Folgevorlagen,Anzahl,1954,2025-12-18,2026-12-17
+vorlagen,alle Vorlagen,Anzahl,4006,2025-12-19,2026-12-18
+vorlagen,neue Vorgänge,Anzahl,2051,2025-12-19,2026-12-18
+vorlagen,Folgevorlagen,Anzahl,1955,2025-12-19,2026-12-18
