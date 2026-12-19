@@ -10095,7 +10095,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 232011	verortet	Hauptteil	volltext_strasse+ortsteil	Auf dem Hügel	Endenich	mittel	2
 232011	verortet	Hauptteil	volltext_strasse+ortsteil	Siemensstraße	Endenich	mittel	2
 232011-01 ST	kein Ort						
-232012	kein Ort						
 232012-01 ST	kein Ort						
 232012-02 ST	verortet	Hauptteil	volltext_strasse	An der Elisabethkirche	Südstadt	niedrig	1
 232012-02 ST	verortet	Hauptteil	volltext_strasse	Kaiserstraße	Gronau	niedrig	1
@@ -12660,7 +12659,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242109	Titel ohne gemeinsamen Ort, nicht verortet						
 242112	nur in Anlagen genannt, nicht verortet						
 242114	kein Ort						
-242116	kein Ort						
 242117	kein Ort						
 242118	kein Ort						
 242119	kein Ort						
@@ -17086,3 +17084,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262365	verortet	Hauptteil	volltext_strasse+hausnummer	Engeltalstraße	Bonn-Zentrum	niedrig	1
 262368	Titel ohne gemeinsamen Ort, nicht verortet						
 262381	kein Ort						
+262390	verortet	Hauptteil	volltext_ortsteil_name	Dransdorf	Dransdorf	niedrig	1
+262390	verortet	Hauptteil	volltext_ortsteil_name	Endenich	Endenich	niedrig	1
+262390	verortet	Hauptteil	volltext_ortsteil_name	Graurheindorf	Graurheindorf	niedrig	1
+262390	verortet	Hauptteil	volltext_ortsteil_name	Lessenich/Meßdorf	Lessenich/Meßdorf	niedrig	1
+262390	verortet	Hauptteil	volltext_ortsteil_name	Vilich	Vilich	niedrig	1

@@ -43,6 +43,211 @@
  },
  "papers": [
   {
+   "reference": "262390",
+   "name": "Große Anfrage der Grünen-Fraktion: Sachstand Hochwasserschutz",
+   "paper_type": "Große Anfrage",
+   "date": "2026-12-18",
+   "amt": "01-2 Ratsbüro",
+   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031040",
+   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=3289838&OTYP=41",
+   "responsibility": [
+    {
+     "kind": "federfuehrend",
+     "method": "underDirectionOf",
+     "evidence": null,
+     "derived": 0,
+     "label": "01-2 Ratsbüro",
+     "name": "01-2 Ratsbüro"
+    }
+   ],
+   "originators": [
+    {
+     "actor": "Grüne",
+     "actor_type": "Fraktion/Gruppe",
+     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/gr/47",
+     "method": "title",
+     "evidence": "Große Anfrage der Grünen-Fraktion",
+     "derived": 1
+    }
+   ],
+   "process": [
+    {
+     "position": 0,
+     "role": "Kenntnisnahme",
+     "authoritative": 0,
+     "meeting_id": null,
+     "gremium": "Ausschuss für Umwelt, Klima und Lokale Agenda",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    },
+    {
+     "position": 1,
+     "role": "Kenntnisnahme",
+     "authoritative": 0,
+     "meeting_id": null,
+     "gremium": "Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    }
+   ],
+   "superordinated": [],
+   "subordinated": [],
+   "locations": [
+    {
+     "level": "ortsteil",
+     "name": "Dransdorf",
+     "ortsteil": "Dransdorf",
+     "stadtbezirk": "Bonn",
+     "lon": 7.049516,
+     "lat": 50.736959,
+     "stage": "B",
+     "method": "volltext_ortsteil_name",
+     "confidence": "niedrig",
+     "evidence": "im Hauptteil des Hauptdokuments genannt: Dransdorf",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+     "source": "geo-bonn"
+    },
+    {
+     "level": "ortsteil",
+     "name": "Endenich",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.070351,
+     "lat": 50.725238,
+     "stage": "B",
+     "method": "volltext_ortsteil_name",
+     "confidence": "niedrig",
+     "evidence": "im Hauptteil des Hauptdokuments genannt: Endenich",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+     "source": "geo-bonn"
+    },
+    {
+     "level": "ortsteil",
+     "name": "Graurheindorf",
+     "ortsteil": "Graurheindorf",
+     "stadtbezirk": "Bonn",
+     "lon": 7.080833,
+     "lat": 50.761477,
+     "stage": "B",
+     "method": "volltext_ortsteil_name",
+     "confidence": "niedrig",
+     "evidence": "im Hauptteil des Hauptdokuments genannt: Graurheindorf",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+     "source": "geo-bonn"
+    },
+    {
+     "level": "ortsteil",
+     "name": "Lessenich/Meßdorf",
+     "ortsteil": "Lessenich/Meßdorf",
+     "stadtbezirk": "Bonn",
+     "lon": 7.041713,
+     "lat": 50.726092,
+     "stage": "B",
+     "method": "volltext_ortsteil_name",
+     "confidence": "niedrig",
+     "evidence": "im Hauptteil des Hauptdokuments genannt: Lessenich/Meßdorf",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+     "source": "geo-bonn"
+    },
+    {
+     "level": "ortsteil",
+     "name": "Vilich",
+     "ortsteil": "Vilich",
+     "stadtbezirk": "Beuel",
+     "lon": 7.133462,
+     "lat": 50.749014,
+     "stage": "B",
+     "method": "volltext_ortsteil_name",
+     "confidence": "niedrig",
+     "evidence": "im Hauptteil des Hauptdokuments genannt: Vilich",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+     "source": "geo-bonn"
+    }
+   ],
+   "plans": [],
+   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+   "stand": "offen",
+   "themes": [
+    {
+     "theme": "umwelt",
+     "method": "gremium",
+     "evidence": "Ausschuss für Umwelt, Klima und Lokale Agenda",
+     "confidence": "mittel"
+    },
+    {
+     "theme": "sicherheit",
+     "method": "gremium",
+     "evidence": "Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",
+     "confidence": "mittel"
+    }
+   ],
+   "parties": [
+    "Grüne"
+   ],
+   "steps": [
+    {
+     "typ": "initiierung",
+     "label": "Große Anfrage",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+     "actors": [
+      "Grüne"
+     ],
+     "actors_status": "abgeleitet"
+    },
+    {
+     "typ": "veroeffentlichung",
+     "label": "Datum der Vorlage",
+     "status": "belegt",
+     "date": "2026-12-18",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2031040",
+     "note": "datum"
+    },
+    {
+     "typ": "beratung",
+     "label": "Ausschuss für Umwelt, Klima und Lokale Agenda",
+     "role": "Kenntnisnahme",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    },
+    {
+     "typ": "beratung",
+     "label": "Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",
+     "role": "Kenntnisnahme",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    }
+   ],
+   "soll": {
+    "verfahren": "grosse-anfrage",
+    "sicherheit": "hoch",
+    "grund": "Vorlagenart „Große Anfrage“",
+    "passung": "passt",
+    "ist": [
+     "aus"
+    ],
+    "abweichung": []
+   }
+  },
+  {
    "reference": "210686",
    "name": "Bau und Umzug von Gedenkstätte und NS-Dokumentationszentrum Bonn auf das Gelände des ehemaligen Klosters in Bonn-Endenich",
    "paper_type": "Beschlussvorlage",
@@ -52481,147 +52686,6 @@
    }
   },
   {
-   "reference": "231164-03 ST",
-   "name": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben",
-   "paper_type": "Stellungnahme der Verwaltung",
-   "date": "2023-11-21",
-   "amt": "61 Stadtplanungsamt",
-   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2014821",
-   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=2632379&OTYP=41",
-   "responsibility": [
-    {
-     "kind": "federfuehrend",
-     "method": "underDirectionOf",
-     "evidence": null,
-     "derived": 0,
-     "label": "61 Stadtplanungsamt",
-     "name": "61-3 Stadtverkehr"
-    }
-   ],
-   "originators": [
-    {
-     "actor": "Verwaltung",
-     "actor_type": "Verwaltung",
-     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/227",
-     "method": "paper_type",
-     "evidence": "Stellungnahme der Verwaltung",
-     "derived": 1
-    }
-   ],
-   "process": [
-    {
-     "position": 0,
-     "role": "Kenntnisnahme",
-     "authoritative": 0,
-     "meeting_id": "https://www.bonn.sitzung-online.de/oparl/meetings/2001889",
-     "gremium": "Bezirksvertretung Bonn",
-     "meeting": "Sitzung der Bezirksvertretung Bonn",
-     "start_date": "2023-12-05T16:00:00.000Z",
-     "cancelled": 0,
-     "number": "6.5.3",
-     "result": "zur Kenntnis genommen",
-     "public": 1,
-     "status": "beraten"
-    }
-   ],
-   "superordinated": [
-    {
-     "reference": "231164",
-     "paper_type": "Bürgerantrag § 24 GO - Öffentlich",
-     "name": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben",
-     "date": "2023-07-03"
-    }
-   ],
-   "subordinated": [],
-   "locations": [
-    {
-     "level": "strasse",
-     "name": "Am Burggraben",
-     "ortsteil": "Endenich",
-     "stadtbezirk": "Bonn",
-     "lon": 7.072678,
-     "lat": 50.724117,
-     "stage": "B",
-     "method": "strasse",
-     "confidence": "mittel",
-     "evidence": "Am Burggraben",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
-     "source": "osm"
-    }
-   ],
-   "plans": [],
-   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
-   "stand": "beraten, ohne Entscheidung",
-   "themes": [
-    {
-     "theme": "verkehr",
-     "method": "amt",
-     "evidence": "61-3 Stadtverkehr",
-     "confidence": "mittel"
-    }
-   ],
-   "parties": [
-    "Verwaltung"
-   ],
-   "steps": [
-    {
-     "typ": "initiierung",
-     "label": "Stellungnahme der Verwaltung",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
-     "actors": [
-      "Verwaltung"
-     ],
-     "actors_status": "abgeleitet"
-    },
-    {
-     "typ": "vorbereitung",
-     "label": "Verwaltungsinterne Vorbereitung",
-     "status": "nicht_öffentlich",
-     "note": "vorbereitung"
-    },
-    {
-     "typ": "veroeffentlichung",
-     "label": "Datum der Vorlage",
-     "status": "belegt",
-     "date": "2023-11-21",
-     "source": "oparl-bonn",
-     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
-     "note": "datum"
-    },
-    {
-     "typ": "beratung",
-     "label": "Bezirksvertretung Bonn",
-     "role": "Kenntnisnahme",
-     "status": "belegt",
-     "source": "oparl-bonn",
-     "date": "2023-12-05",
-     "date_status": "abgeleitet",
-     "date_source": "oparl-lite",
-     "number": "6.5.3",
-     "result": "zur Kenntnis genommen",
-     "stand": "beraten",
-     "result_source": "oparl-lite"
-    }
-   ],
-   "soll": {
-    "verfahren": "buergerantrag",
-    "sicherheit": "hoch",
-    "grund": "Vorlagenart „Bürgerantrag § 24 GO - Öffentlich“ (§ 24 GO NRW)",
-    "passung": "passt",
-    "ist": [
-     "bv"
-    ],
-    "abweichung": []
-   },
-   "kurzfassung": {
-    "text": "Die Verwaltung nimmt Stellung zu einem Bürgerantrag für einen Gehweg in der Straße Am Burggraben zwischen Pastoratsgasse und Am Cöllenhof. Sie prüft, ob ein verkehrsberuhigter Bereich möglich ist, da die Straße zu schmal für Gehwege neben der geplanten Fahrradstraße ist.",
-    "modell": "mistral-large-latest",
-    "erzeugt": "2026-10-24"
-   }
-  },
-  {
    "reference": "231724-02 ST",
    "name": "Carsharing-Parkplätze auf dem Magdalenenplatz - Stellungnahme der Verwaltung",
    "paper_type": "Stellungnahme der Verwaltung",
@@ -58449,12 +58513,6 @@
      "date": "2023-10-09"
     },
     {
-     "reference": "231164-03 ST",
-     "paper_type": "Stellungnahme der Verwaltung",
-     "name": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben",
-     "date": "2023-11-21"
-    },
-    {
      "reference": "231164-04 AA",
      "paper_type": "Änderungsantrag",
      "name": "SPD-Bezirksfraktion Änderungsantrag: Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben Antrag zur Vorlage 231164",
@@ -58528,15 +58586,6 @@
      "date": "2023-10-09",
      "source": "oparl-bonn",
      "reference": "231164-02 ST",
-     "title": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben"
-    },
-    {
-     "typ": "folgevorlage",
-     "label": "Stellungnahme der Verwaltung",
-     "status": "belegt",
-     "date": "2023-11-21",
-     "source": "oparl-bonn",
-     "reference": "231164-03 ST",
      "title": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben"
     },
     {

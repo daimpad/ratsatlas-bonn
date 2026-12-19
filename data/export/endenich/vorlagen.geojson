@@ -53,6 +53,30 @@
     ]
    },
    "properties": {
+    "reference": "262390",
+    "name": "Große Anfrage der Grünen-Fraktion: Sachstand Hochwasserschutz",
+    "paper_type": "Große Anfrage",
+    "date": "2026-12-18",
+    "amt": "01-2 Ratsbüro",
+    "place": "Endenich",
+    "level": "ortsteil",
+    "ortsteil": "Endenich",
+    "stage": "B",
+    "method": "volltext_ortsteil_name",
+    "confidence": "niedrig",
+    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031040"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.070351,
+     50.725238
+    ]
+   },
+   "properties": {
     "reference": "210686",
     "name": "Bau und Umzug von Gedenkstätte und NS-Dokumentationszentrum Bonn auf das Gelände des ehemaligen Klosters in Bonn-Endenich",
     "paper_type": "Beschlussvorlage",
@@ -8705,30 +8729,6 @@
     "method": "strasse",
     "confidence": "mittel",
     "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2014896"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.072678,
-     50.724117
-    ]
-   },
-   "properties": {
-    "reference": "231164-03 ST",
-    "name": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben",
-    "paper_type": "Stellungnahme der Verwaltung",
-    "date": "2023-11-21",
-    "amt": "61 Stadtplanungsamt",
-    "place": "Am Burggraben",
-    "level": "strasse",
-    "ortsteil": "Endenich",
-    "stage": "B",
-    "method": "strasse",
-    "confidence": "mittel",
-    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2014821"
    }
   },
   {

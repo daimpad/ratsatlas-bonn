@@ -3,11 +3,51 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-friesdorf</id>
 <title>Ratsatlas Bonn – Friesdorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Friesdorf</subtitle>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-17T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-friesdorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030102#beratung-2026-12-17-Sportausschuss</id>
+<title>Sportausschuss: „vertagt“ – 262012 Große Anfrage der FDP Gruppe im Rat der Stadt Bonn zu Kosten, Wirtschaftlichkeit und gesetzliche Vorgaben im vorgelegten Bäderkonzept</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262012"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030102"/>
+<summary>Kenntnisnahme am 2026-12-17; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029276#beratung-2026-12-17-Sportausschuss</id>
+<title>Sportausschuss: „zurückgezogen“ – 261281-08 AA Volt-Änderungsantrag zu Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft Antrag zur Vorlage 261281</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281-08%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029276"/>
+<summary>Empfehlung am 2026-12-17; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028962#beratung-2026-12-17-Sportausschuss</id>
+<title>Sportausschuss: „abgelehnt“ – 261281-04 AA BBB-Änderungsantrag: Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281-04%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028962"/>
+<summary>Empfehlung am 2026-12-17; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028534#beratung-2026-12-17-Sportausschuss</id>
+<title>Sportausschuss: „zurückgezogen“ – 261281-02 AA Volt-Änderungsantrag: Bäderlandschaft sichern! Antrag zur Vorlage 261281</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281-02%20AA"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028534"/>
+<summary>Empfehlung am 2026-12-17; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2028269#beratung-2026-12-17-Sportausschuss</id>
+<title>Sportausschuss: „vertagt - mit Maßgabe“ – 261281 Fortschreibung des Rahmenplans zur Neuordnung der Bonner Bäderlandschaft</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028269"/>
+<summary>Empfehlung am 2026-12-17; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030937#vorlage</id>
 <title>Neue Vorlage 262354: Bürgerantrag: Verkehrsberuhigende Maßnahmen im Bereich "In der Kumme" in Bonn-Friesdorf</title>
@@ -263,14 +303,6 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262018"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030116"/>
 <summary>Empfehlung am 2026-11-19; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030102#beratung-2026-11-19-Sportausschuss</id>
-<title>Sportausschuss: „vertagt“ – 262012 Große Anfrage der FDP Gruppe im Rat der Stadt Bonn zu Kosten, Wirtschaftlichkeit und gesetzliche Vorgaben im vorgelegten Bäderkonzept</title>
-<updated>2026-11-19T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#262012"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030102"/>
-<summary>Kenntnisnahme am 2026-11-19; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030102#beratung-2026-11-19-Betriebsausschuss%20SGB</id>
@@ -534,7 +566,7 @@
 <updated>2026-09-07T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261281-08%20AA"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029276"/>
-<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, dass der Rat bis zur Entscheidung über das Bürgerbegehren zum Melbbad keine Entscheidung trifft und keine Maßnahmen einleitet, die dem Begehren entgegenstehen, sofern der Antrag angenommen wird. Die Verwaltung soll neun Fragen zu den Kosten des Melbbads beantworten.</summary>
+<summary>Änderungsantrag · federführend: 01-2 Ratsbüro · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Volt-Fraktion beantragt, dass der Rat bis zur Entscheidung über das Bürgerbegehren zum Melbbad keine Entscheidung trifft und keine Maßnahmen einleitet, die dem Begehren entgegenstehen, sofern der Antrag angenommen wird. Die Verwaltung soll neun Fragen zu den Kosten des Melbbads beantworten.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2029225#vorlage</id>
@@ -775,37 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261031-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2028027"/>
 <summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung beantwortet eine Große Anfrage der FDP-Fraktion zu illegalen Müllablagerungen im Wald an der Annaberger Straße. Die Ordnungsbehörde war die Ablagerung nicht bekannt, und eine Meldung über den Mängelmelder wurde nicht an sie weitergeleitet. Der Ermittlungsdienst Abfall hat den Ort kontrolliert, fand aber keinen Müll und wird ihn künftig regelmäßig kontrollieren.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027810#vorlage</id>
-<title>Neue Vorlage 253839-02: N- Vorlage: Installation von Straßenlaternen auf der Straße "Am Südfriedhof" und auf dem kurzen Zuweg zum Radweg an der Nahum-Goldmann-Allee</title>
-<updated>2026-06-12T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#253839-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027810"/>
-<summary>Beschlussvorlage · federführend: 66 Tiefbauamt · Stand: entschieden</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027901#vorlage</id>
-<title>Neue Vorlage 261130: BBB-Dringlichkeitsantrag: Maßnahmen im Zusammenhang mit der Sperrung der Nordbrücke</title>
-<updated>2026-06-08T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#261130"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027901"/>
-<summary>Dringlichkeitsantrag · federführend: 01-2 Ratsbüro · Stand: entschieden · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BBB-Fraktion beantragt, dass der Oberbürgermeister schnellstmöglich ein Verkehrskonzept für den Stadtbezirk Bad Godesberg entwickelt. Es soll die Folgen einer längerfristigen oder dauerhaften Sperrung der Nordbrücke berücksichtigen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2027549#beratung-2026-06-03-Schulausschuss</id>
-<title>Schulausschuss: „zur Kenntnis genommen“ – 260965 Anmeldeverfahren an den städtischen weiterführenden Schulen zum Schuljahr 2026/2027</title>
-<updated>2026-06-03T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#260965"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2027549"/>
-<summary>Kenntnisnahme am 2026-06-03; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2026057#beratung-2026-05-21-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
-<title>Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren: „ungeändert beschlossen - mit Protokollnotiz“ – 260422 Zuschuss an das Bildungswerk interKultur</title>
-<updated>2026-05-21T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:friesdorf#260422"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2026057"/>
-<summary>Entscheidung am 2026-05-21; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

@@ -1,8 +1,8 @@
 # Ratsatlas Bonn: Vorlagen je Monat (Datum der Vorlage)
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-18
-# Zitieren: Ratsatlas Bonn, Datenstand 18.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-19
+# Zitieren: Ratsatlas Bonn, Datenstand 19.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
 monate,2019-10,Anzahl,484,2019-10-01,
 monate,2019-11,Anzahl,446,2019-11-01,
@@ -53,7 +53,7 @@ monate,2023-07,Anzahl,284,2023-07-01,
 monate,2023-08,Anzahl,380,2023-08-01,
 monate,2023-09,Anzahl,214,2023-09-01,
 monate,2023-10,Anzahl,422,2023-10-01,
-monate,2023-11,Anzahl,359,2023-11-01,
+monate,2023-11,Anzahl,358,2023-11-01,
 monate,2023-12,Anzahl,166,2023-12-01,
 monate,2024-01,Anzahl,273,2024-01-01,
 monate,2024-02,Anzahl,334,2024-02-01,
@@ -83,11 +83,11 @@ monate,2026-01,Anzahl,200,2026-01-01,
 monate,2026-02,Anzahl,245,2026-02-01,
 monate,2026-03,Anzahl,349,2026-03-01,
 monate,2026-04,Anzahl,414,2026-04-01,
-monate,2026-05,Anzahl,399,2026-05-01,
+monate,2026-05,Anzahl,398,2026-05-01,
 monate,2026-06,Anzahl,460,2026-06-01,
 monate,2026-07,Anzahl,199,2026-07-01,
 monate,2026-08,Anzahl,335,2026-08-01,
 monate,2026-09,Anzahl,390,2026-09-01,
 monate,2026-10,Anzahl,349,2026-10-01,
 monate,2026-11,Anzahl,483,2026-11-01,
-monate,2026-12,Anzahl,154,2026-12-01,2026-12-18
+monate,2026-12,Anzahl,154,2026-12-01,2026-12-19
