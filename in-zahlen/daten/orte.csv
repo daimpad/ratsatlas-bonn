@@ -1,10 +1,10 @@
 # Ratsatlas Bonn: Vorlagen in 12 Monaten nach bester Ortsangabe
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: ODbL 1.0 (© OpenStreetMap-Mitwirkende: Ortsbezüge teils aus OSM); übrige Angaben CC0 1.0 (Stadt Bonn)
-# Datenstand: 2026-12-19
-# Zitieren: Ratsatlas Bonn, Datenstand 19.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-20
+# Zitieren: Ratsatlas Bonn, Datenstand 20.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-orte,Ort belegt,Anzahl,171,2025-12-20,2026-12-19
-orte,Ort erkannt,Anzahl,1696,2025-12-20,2026-12-19
-orte,Ort unklar,Anzahl,394,2025-12-20,2026-12-19
-orte,ohne Ortsbezug,Anzahl,1739,2025-12-20,2026-12-19
+orte,Ort belegt,Anzahl,171,2025-12-21,2026-12-20
+orte,Ort erkannt,Anzahl,1697,2025-12-21,2026-12-20
+orte,Ort unklar,Anzahl,394,2025-12-21,2026-12-20
+orte,ohne Ortsbezug,Anzahl,1739,2025-12-21,2026-12-20

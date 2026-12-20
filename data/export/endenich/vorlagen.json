@@ -1,7 +1,7 @@
 {
  "meta": {
   "ortsteil": "Endenich",
-  "count": 714,
+  "count": 715,
   "sources": [
    {
     "name": "oparl-bonn",
@@ -245,6 +245,12 @@
      "aus"
     ],
     "abweichung": []
+   },
+   "kurzfassung": {
+    "text": "Die Grünen-Fraktion fragt in einer großen Anfrage nach dem Hochwasserschutz in Vilich, Vilich-Mühldorf, Hardtberg, Lessenich, Endenich, Dransdorf und Graurheindorf. Sie will wissen, wie viele Bau-Ausnahmen in Überschwemmungsgebieten seit Juli 2021 genehmigt wurden und wie Hilfsorganisationen bei Evakuierungen eingebunden werden.",
+    "modell": "mistral-large-latest",
+    "erzeugt": "2026-12-19",
+    "anweisung": "kf-3c5441c38770"
    }
   },
   {
@@ -52686,6 +52692,138 @@
    }
   },
   {
+   "reference": "231164-03 ST",
+   "name": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben",
+   "paper_type": "Stellungnahme der Verwaltung",
+   "date": "2023-11-21",
+   "amt": "61 Stadtplanungsamt",
+   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2014821",
+   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=2632379&OTYP=41",
+   "responsibility": [
+    {
+     "kind": "federfuehrend",
+     "method": "underDirectionOf",
+     "evidence": null,
+     "derived": 0,
+     "label": "61 Stadtplanungsamt",
+     "name": "61-3 Stadtverkehr"
+    }
+   ],
+   "originators": [
+    {
+     "actor": "Verwaltung",
+     "actor_type": "Verwaltung",
+     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/227",
+     "method": "paper_type",
+     "evidence": "Stellungnahme der Verwaltung",
+     "derived": 1
+    }
+   ],
+   "process": [
+    {
+     "position": 0,
+     "role": "Kenntnisnahme",
+     "authoritative": 0,
+     "meeting_id": null,
+     "gremium": "Bezirksvertretung Bonn",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    }
+   ],
+   "superordinated": [
+    {
+     "reference": "231164",
+     "paper_type": "Bürgerantrag § 24 GO - Öffentlich",
+     "name": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben",
+     "date": "2023-07-03"
+    }
+   ],
+   "subordinated": [],
+   "locations": [
+    {
+     "level": "strasse",
+     "name": "Am Burggraben",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.072678,
+     "lat": 50.724117,
+     "stage": "B",
+     "method": "strasse",
+     "confidence": "mittel",
+     "evidence": "Am Burggraben",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
+     "source": "osm"
+    }
+   ],
+   "plans": [],
+   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
+   "stand": "offen",
+   "themes": [
+    {
+     "theme": "verkehr",
+     "method": "amt",
+     "evidence": "61-3 Stadtverkehr",
+     "confidence": "mittel"
+    }
+   ],
+   "parties": [
+    "Verwaltung"
+   ],
+   "steps": [
+    {
+     "typ": "initiierung",
+     "label": "Stellungnahme der Verwaltung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
+     "actors": [
+      "Verwaltung"
+     ],
+     "actors_status": "abgeleitet"
+    },
+    {
+     "typ": "vorbereitung",
+     "label": "Verwaltungsinterne Vorbereitung",
+     "status": "nicht_öffentlich",
+     "note": "vorbereitung"
+    },
+    {
+     "typ": "veroeffentlichung",
+     "label": "Datum der Vorlage",
+     "status": "belegt",
+     "date": "2023-11-21",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2014821",
+     "note": "datum"
+    },
+    {
+     "typ": "beratung",
+     "label": "Bezirksvertretung Bonn",
+     "role": "Kenntnisnahme",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    }
+   ],
+   "soll": {
+    "verfahren": "buergerantrag",
+    "sicherheit": "hoch",
+    "grund": "Vorlagenart „Bürgerantrag § 24 GO - Öffentlich“ (§ 24 GO NRW)",
+    "passung": "passt",
+    "ist": [
+     "bv"
+    ],
+    "abweichung": []
+   }
+  },
+  {
    "reference": "231724-02 ST",
    "name": "Carsharing-Parkplätze auf dem Magdalenenplatz - Stellungnahme der Verwaltung",
    "paper_type": "Stellungnahme der Verwaltung",
@@ -58513,6 +58651,12 @@
      "date": "2023-10-09"
     },
     {
+     "reference": "231164-03 ST",
+     "paper_type": "Stellungnahme der Verwaltung",
+     "name": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben",
+     "date": "2023-11-21"
+    },
+    {
      "reference": "231164-04 AA",
      "paper_type": "Änderungsantrag",
      "name": "SPD-Bezirksfraktion Änderungsantrag: Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben Antrag zur Vorlage 231164",
@@ -58586,6 +58730,15 @@
      "date": "2023-10-09",
      "source": "oparl-bonn",
      "reference": "231164-02 ST",
+     "title": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben"
+    },
+    {
+     "typ": "folgevorlage",
+     "label": "Stellungnahme der Verwaltung",
+     "status": "belegt",
+     "date": "2023-11-21",
+     "source": "oparl-bonn",
+     "reference": "231164-03 ST",
      "title": "Bürgerantrag: Einrichtung eines Gehweges im Bereich Am Burggraben"
     },
     {

@@ -10095,6 +10095,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 232011	verortet	Hauptteil	volltext_strasse+ortsteil	Auf dem Hügel	Endenich	mittel	2
 232011	verortet	Hauptteil	volltext_strasse+ortsteil	Siemensstraße	Endenich	mittel	2
 232011-01 ST	kein Ort						
+232012	kein Ort						
 232012-01 ST	kein Ort						
 232012-02 ST	verortet	Hauptteil	volltext_strasse	An der Elisabethkirche	Südstadt	niedrig	1
 232012-02 ST	verortet	Hauptteil	volltext_strasse	Kaiserstraße	Gronau	niedrig	1
@@ -12593,7 +12594,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241997-01 ST	verortet	Hauptteil	volltext_strasse	Adenauerallee	Südstadt	niedrig	1
 241997-01 ST	verortet	Hauptteil	volltext_strasse	Bornheimer Straße	Nordstadt	niedrig	1
 241998	kein Ort						
-241998-01 ST	kein Ort						
 242006	Titel ohne gemeinsamen Ort, nicht verortet						
 242009	Titel ohne gemeinsamen Ort, nicht verortet						
 242011	nur in Anlagen genannt, nicht verortet						
@@ -12659,6 +12659,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242109	Titel ohne gemeinsamen Ort, nicht verortet						
 242112	nur in Anlagen genannt, nicht verortet						
 242114	kein Ort						
+242116	kein Ort						
 242117	kein Ort						
 242118	kein Ort						
 242119	kein Ort						
