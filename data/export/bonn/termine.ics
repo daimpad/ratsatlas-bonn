@@ -312,10 +312,10 @@ BEGIN:VEVENT
 UID:https://www.bonn.sitzung-online.de/oparl/meetings/2006629
 DTSTAMP:20261221T000000Z
 DTSTART:20270113T170000Z
-SUMMARY:Schulausschuss
+SUMMARY:Schulausschuss (abgesagt)
 DESCRIPTION:Sitzung des Schulausschusses\nTagesordnung noch nicht veröffen
  tlicht.\nQuelle: OParl-API der Stadt Bonn (CC0 1.0)
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:https://www.bonn.sitzung-online.de/oparl/meetings/2006811
