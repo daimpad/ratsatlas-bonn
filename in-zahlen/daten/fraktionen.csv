@@ -1,50 +1,50 @@
 # Ratsatlas Bonn: Anträge und Anfragen je Fraktion, laufende Wahlperiode (abgeleitet)
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-20
-# Zitieren: Ratsatlas Bonn, Datenstand 20.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-21
+# Zitieren: Ratsatlas Bonn, Datenstand 21.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-fraktionen,Grüne,gesamt,467,2025-11-01,2026-12-20
-fraktionen,Grüne,allein,360,2025-11-01,2026-12-20
-fraktionen,Grüne,gemeinsam mit anderen,107,2025-11-01,2026-12-20
-fraktionen,Grüne,davon in einer Bezirksvertretung,87,2025-11-01,2026-12-20
-fraktionen,CDU,gesamt,293,2025-11-01,2026-12-20
-fraktionen,CDU,allein,98,2025-11-01,2026-12-20
-fraktionen,CDU,gemeinsam mit anderen,195,2025-11-01,2026-12-20
-fraktionen,CDU,davon in einer Bezirksvertretung,44,2025-11-01,2026-12-20
-fraktionen,SPD,gesamt,250,2025-11-01,2026-12-20
-fraktionen,SPD,allein,55,2025-11-01,2026-12-20
-fraktionen,SPD,gemeinsam mit anderen,195,2025-11-01,2026-12-20
-fraktionen,SPD,davon in einer Bezirksvertretung,43,2025-11-01,2026-12-20
-fraktionen,FDP,gesamt,208,2025-11-01,2026-12-20
-fraktionen,FDP,allein,80,2025-11-01,2026-12-20
-fraktionen,FDP,gemeinsam mit anderen,128,2025-11-01,2026-12-20
-fraktionen,FDP,davon in einer Bezirksvertretung,1,2025-11-01,2026-12-20
-fraktionen,BBB,gesamt,205,2025-11-01,2026-12-20
-fraktionen,BBB,allein,187,2025-11-01,2026-12-20
-fraktionen,BBB,gemeinsam mit anderen,18,2025-11-01,2026-12-20
-fraktionen,BBB,davon in einer Bezirksvertretung,4,2025-11-01,2026-12-20
-fraktionen,Volt,gesamt,134,2025-11-01,2026-12-20
-fraktionen,Volt,allein,63,2025-11-01,2026-12-20
-fraktionen,Volt,gemeinsam mit anderen,71,2025-11-01,2026-12-20
-fraktionen,Volt,davon in einer Bezirksvertretung,2,2025-11-01,2026-12-20
-fraktionen,Die Linke,gesamt,119,2025-11-01,2026-12-20
-fraktionen,Die Linke,allein,65,2025-11-01,2026-12-20
-fraktionen,Die Linke,gemeinsam mit anderen,54,2025-11-01,2026-12-20
-fraktionen,Die Linke,davon in einer Bezirksvertretung,13,2025-11-01,2026-12-20
-fraktionen,SBI,gesamt,60,2025-11-01,2026-12-20
-fraktionen,SBI,allein,5,2025-11-01,2026-12-20
-fraktionen,SBI,gemeinsam mit anderen,55,2025-11-01,2026-12-20
-fraktionen,SBI,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-20
-fraktionen,BSW,gesamt,54,2025-11-01,2026-12-20
-fraktionen,BSW,allein,0,2025-11-01,2026-12-20
-fraktionen,BSW,gemeinsam mit anderen,54,2025-11-01,2026-12-20
-fraktionen,BSW,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-20
-fraktionen,AfD,gesamt,30,2025-11-01,2026-12-20
-fraktionen,AfD,allein,29,2025-11-01,2026-12-20
-fraktionen,AfD,gemeinsam mit anderen,1,2025-11-01,2026-12-20
-fraktionen,AfD,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-20
-fraktionen,Die PARTEI,gesamt,3,2025-11-01,2026-12-20
-fraktionen,Die PARTEI,allein,2,2025-11-01,2026-12-20
-fraktionen,Die PARTEI,gemeinsam mit anderen,1,2025-11-01,2026-12-20
-fraktionen,Die PARTEI,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-20
+fraktionen,Grüne,gesamt,466,2025-11-01,2026-12-21
+fraktionen,Grüne,allein,359,2025-11-01,2026-12-21
+fraktionen,Grüne,gemeinsam mit anderen,107,2025-11-01,2026-12-21
+fraktionen,Grüne,davon in einer Bezirksvertretung,87,2025-11-01,2026-12-21
+fraktionen,CDU,gesamt,292,2025-11-01,2026-12-21
+fraktionen,CDU,allein,98,2025-11-01,2026-12-21
+fraktionen,CDU,gemeinsam mit anderen,194,2025-11-01,2026-12-21
+fraktionen,CDU,davon in einer Bezirksvertretung,44,2025-11-01,2026-12-21
+fraktionen,SPD,gesamt,249,2025-11-01,2026-12-21
+fraktionen,SPD,allein,55,2025-11-01,2026-12-21
+fraktionen,SPD,gemeinsam mit anderen,194,2025-11-01,2026-12-21
+fraktionen,SPD,davon in einer Bezirksvertretung,43,2025-11-01,2026-12-21
+fraktionen,FDP,gesamt,207,2025-11-01,2026-12-21
+fraktionen,FDP,allein,80,2025-11-01,2026-12-21
+fraktionen,FDP,gemeinsam mit anderen,127,2025-11-01,2026-12-21
+fraktionen,FDP,davon in einer Bezirksvertretung,1,2025-11-01,2026-12-21
+fraktionen,BBB,gesamt,205,2025-11-01,2026-12-21
+fraktionen,BBB,allein,187,2025-11-01,2026-12-21
+fraktionen,BBB,gemeinsam mit anderen,18,2025-11-01,2026-12-21
+fraktionen,BBB,davon in einer Bezirksvertretung,4,2025-11-01,2026-12-21
+fraktionen,Volt,gesamt,134,2025-11-01,2026-12-21
+fraktionen,Volt,allein,63,2025-11-01,2026-12-21
+fraktionen,Volt,gemeinsam mit anderen,71,2025-11-01,2026-12-21
+fraktionen,Volt,davon in einer Bezirksvertretung,2,2025-11-01,2026-12-21
+fraktionen,Die Linke,gesamt,119,2025-11-01,2026-12-21
+fraktionen,Die Linke,allein,65,2025-11-01,2026-12-21
+fraktionen,Die Linke,gemeinsam mit anderen,54,2025-11-01,2026-12-21
+fraktionen,Die Linke,davon in einer Bezirksvertretung,13,2025-11-01,2026-12-21
+fraktionen,SBI,gesamt,60,2025-11-01,2026-12-21
+fraktionen,SBI,allein,5,2025-11-01,2026-12-21
+fraktionen,SBI,gemeinsam mit anderen,55,2025-11-01,2026-12-21
+fraktionen,SBI,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-21
+fraktionen,BSW,gesamt,54,2025-11-01,2026-12-21
+fraktionen,BSW,allein,0,2025-11-01,2026-12-21
+fraktionen,BSW,gemeinsam mit anderen,54,2025-11-01,2026-12-21
+fraktionen,BSW,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-21
+fraktionen,AfD,gesamt,30,2025-11-01,2026-12-21
+fraktionen,AfD,allein,29,2025-11-01,2026-12-21
+fraktionen,AfD,gemeinsam mit anderen,1,2025-11-01,2026-12-21
+fraktionen,AfD,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-21
+fraktionen,Die PARTEI,gesamt,3,2025-11-01,2026-12-21
+fraktionen,Die PARTEI,allein,2,2025-11-01,2026-12-21
+fraktionen,Die PARTEI,gemeinsam mit anderen,1,2025-11-01,2026-12-21
+fraktionen,Die PARTEI,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-21

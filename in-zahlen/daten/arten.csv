@@ -1,22 +1,22 @@
 # Ratsatlas Bonn: Vorlagen in 12 Monaten nach Vorlagenart
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-20
-# Zitieren: Ratsatlas Bonn, Datenstand 20.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-21
+# Zitieren: Ratsatlas Bonn, Datenstand 21.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-arten,Stellungnahme der Verwaltung,Anzahl,1115,2025-12-21,2026-12-20
-arten,Beschlussvorlage,Anzahl,545,2025-12-21,2026-12-20
-arten,Mitteilungsvorlage,Anzahl,468,2025-12-21,2026-12-20
-arten,Änderungsantrag,Anzahl,439,2025-12-21,2026-12-20
-arten,Antrag,Anzahl,379,2025-12-21,2026-12-20
-arten,Große Anfrage,Anzahl,378,2025-12-21,2026-12-20
-arten,Anregungen und Beschwerden,Anzahl,269,2025-12-21,2026-12-20
-arten,Tagesordnungspunkte in nichtöffentlicher Sitzung,Anzahl,156,2025-12-21,2026-12-20
-arten,Dringlichkeitsantrag,Anzahl,87,2025-12-21,2026-12-20
-arten,Beschlussvorlage: Einleitung,Anzahl,71,2025-12-21,2026-12-20
-arten,Informationsbrief,Anzahl,51,2025-12-21,2026-12-20
-arten,Kleine Anfrage,Anzahl,20,2025-12-21,2026-12-20
-arten,Einwohnerfrage,Anzahl,12,2025-12-21,2026-12-20
-arten,Beschlussvorlage: Auftrag,Anzahl,4,2025-12-21,2026-12-20
-arten,Dringlichkeitsentscheidung BV,Anzahl,4,2025-12-21,2026-12-20
-arten,Dringlichkeitsentscheidung OB,Anzahl,3,2025-12-21,2026-12-20
+arten,Stellungnahme der Verwaltung,Anzahl,1108,2025-12-22,2026-12-21
+arten,Beschlussvorlage,Anzahl,541,2025-12-22,2026-12-21
+arten,Mitteilungsvorlage,Anzahl,464,2025-12-22,2026-12-21
+arten,Änderungsantrag,Anzahl,439,2025-12-22,2026-12-21
+arten,Antrag,Anzahl,379,2025-12-22,2026-12-21
+arten,Große Anfrage,Anzahl,378,2025-12-22,2026-12-21
+arten,Anregungen und Beschwerden,Anzahl,269,2025-12-22,2026-12-21
+arten,Tagesordnungspunkte in nichtöffentlicher Sitzung,Anzahl,156,2025-12-22,2026-12-21
+arten,Dringlichkeitsantrag,Anzahl,87,2025-12-22,2026-12-21
+arten,Beschlussvorlage: Einleitung,Anzahl,71,2025-12-22,2026-12-21
+arten,Informationsbrief,Anzahl,50,2025-12-22,2026-12-21
+arten,Kleine Anfrage,Anzahl,18,2025-12-22,2026-12-21
+arten,Einwohnerfrage,Anzahl,12,2025-12-22,2026-12-21
+arten,Beschlussvorlage: Auftrag,Anzahl,4,2025-12-22,2026-12-21
+arten,Dringlichkeitsentscheidung BV,Anzahl,4,2025-12-22,2026-12-21
+arten,Dringlichkeitsentscheidung OB,Anzahl,3,2025-12-22,2026-12-21
