@@ -20,6 +20,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      # Zeitgrenze für den Verbindungsaufbau aller curl-Aufrufe: Ohne sie wartete jeder Versuch auf einen nicht
+      # erreichbaren Server über zwei Minuten; die Prüfung lief am 17. und 19.12.2026 in ihre Zeitgrenze von
+      # 45 Minuten und endete als „abgebrochen“ statt mit einem Fehler, also ohne Benachrichtigung.
+      - name: Zeitgrenze für curl
+        run: echo "connect-timeout = 30" > ~/.curlrc
+
       # Ist main inzwischen weiter, folgt ein neuerer Lauf mit eigener Prüfung. Diese Prüfung entfällt dann: Sie
       # würde den älteren Stand mit den Erwartungen des neueren vergleichen, und eine vom neueren Lauf ersetzte
       # Veröffentlichung auf GitHub Pages als Fehler melden (beides am 10.11.2026 geschehen).
@@ -75,23 +81,40 @@ jobs:
         if: steps.stand.outputs.aktuell == 'true' && github.event_name == 'workflow_run' && steps.lauf.outputs.veroeffentlicht == 'true'
         run: sleep 180
 
+      # Einmal vorab: Ist die Hauptadresse nicht erreichbar, prüft der nächste Schritt nur den Spiegel und endet mit
+      # einem Fehler, nach rund fünf Minuten statt nach vier Versuchen je Adresse (am 17. und 19.12.2026 über 40 Minuten).
+      - name: Hauptadresse erreichbar?
+        id: erreichbar
+        if: steps.stand.outputs.aktuell == 'true' && (github.event_name != 'workflow_run' || steps.lauf.outputs.veroeffentlicht == 'true')
+        run: |
+          if curl -fsS -o /dev/null --connect-timeout 20 --max-time 60 --retry 5 --retry-delay 30 --retry-all-errors https://bonn.ratsatlas.de/; then
+            echo "haupt=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error::https://bonn.ratsatlas.de/ nicht erreichbar (curl-Fehler $?, sechs Versuche in rund fünf Minuten); geprüft wird nur der Spiegel"
+            echo "haupt=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Hauptadresse und Spiegel prüfen
         if: steps.stand.outputs.aktuell == 'true' && (github.event_name != 'workflow_run' || steps.lauf.outputs.veroeffentlicht == 'true')
+        env:
+          HAUPT: ${{ steps.erreichbar.outputs.haupt }}
         run: |
           set -u
           fail=0
+          basen="https://daimpad.github.io/ratsatlas-bonn/"
+          if [ "$HAUPT" = "true" ]; then basen="https://bonn.ratsatlas.de/ $basen"; fi
           check() {  # Adresse, erwarteter Inhalt
             body=$(curl -fsSL --retry 3 --retry-delay 10 "$1") || { echo "::error::$1 nicht erreichbar"; fail=1; return; }
             echo "$body" | grep -q "$2" || { echo "::error::$1 enthält nicht „$2“"; fail=1; return; }
             echo "ok  $1"
           }
-          for base in https://bonn.ratsatlas.de/ https://daimpad.github.io/ratsatlas-bonn/; do
+          for base in $basen; do
             check "$base" "Ratsatlas"
             check "${base}data/export/bonn/index.json" "generated_at"
             check "${base}datenschutz.html" "Verantwortlich"
           done
           # Unterseiten und Feed über ganz Bonn (seit 01.11.2026; Themen- und Haushaltsseite, Seite rss/, eine Gebietsseite)
-          for base in https://bonn.ratsatlas.de/ https://daimpad.github.io/ratsatlas-bonn/; do
+          for base in $basen; do
             check "${base}rss/" "Inhalte abonnieren und weiterverwenden"
             check "${base}haushalt/" "Investitionsmaßnahmen"
             check "${base}thema/" "<h1>Themen"
@@ -117,7 +140,7 @@ jobs:
             if [ "${n:-0}" -gt 0 ]; then echo "ok  $feed ($n Einträge)"; else echo "::error::$feed ist kein Atom-Feed mit Einträgen"; fail=1; fi
           done
           # Graue Kartenkacheln (kacheln.yml, seit 02.11.2026); fehlen sie, zeigt die Seite OSM grau gefiltert: nur Hinweis
-          for base in https://bonn.ratsatlas.de/ https://daimpad.github.io/ratsatlas-bonn/; do
+          for base in $basen; do
             if curl -fsSL --retry 3 --retry-delay 10 "${base}kacheln/stand.json" | grep -q '"build"' \
               && curl -fsSIL --retry 3 --retry-delay 10 "${base}kacheln/12/2128/1375.png" > /dev/null; then
               echo "ok  ${base}kacheln/"
@@ -126,7 +149,7 @@ jobs:
             fi
           done
           # Gebäude für 3d/ (gebaeude.yml, vierteljährlich); fehlen sie, zeigt die Seite nur die Säulen: nur Hinweis
-          for base in https://bonn.ratsatlas.de/ https://daimpad.github.io/ratsatlas-bonn/; do
+          for base in $basen; do
             if curl -fsSL --retry 3 --retry-delay 10 "${base}3d/gebaeude/stand.json" | grep -q '"gebaeude"' \
               && curl -fsSIL --retry 3 --retry-delay 10 "${base}3d/gebaeude/endenich.json" > /dev/null; then
               echo "ok  ${base}3d/gebaeude/"
@@ -134,6 +157,8 @@ jobs:
               echo "::warning::${base}3d/gebaeude/ fehlt (3D ohne Gebäude)"
             fi
           done
+          # Die folgenden Prüfungen betreffen nur die Hauptadresse; den Ausfall meldet der Schritt „Hauptadresse erreichbar?“
+          if [ "$HAUPT" != "true" ]; then exit 1; fi
           check https://bonn.ratsatlas.de/robots.txt "Sitemap: https://bonn.ratsatlas.de/sitemap.xml"
           check https://bonn.ratsatlas.de/sitemap.xml "<sitemapindex"
           check https://bonn.ratsatlas.de/sitemap-seiten.xml "<urlset"
