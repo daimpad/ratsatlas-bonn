@@ -3,11 +3,59 @@
 <id>tag:allris-bonn,2026:feed/ganz-bonn</id>
 <title>Ratsatlas Bonn – ganz Bonn</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: ganz Bonn</subtitle>
-<updated>2026-12-18T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ganz-bonn.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=bonn:ganz"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031073#vorlage</id>
+<title>Neue Vorlage 262406: Große Anfrage der Grünen Fraktion - Nordbrückensperrung - LSA-Schaltungen entlang der Ost-West-Achse</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262406"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031073"/>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031072#vorlage</id>
+<title>Neue Vorlage 262405: Antrag der Grünen-Fraktion - Nordbrückensperrung - Zusätzliche Fahrradabstellanlagen</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262405"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031072"/>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031071#vorlage</id>
+<title>Neue Vorlage 262404: Große Anfrage der Grünen Fraktion: Einstellung des Leih-Lastenrad-Angebots von welo</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262404"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031071"/>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031063#vorlage</id>
+<title>Neue Vorlage 262401: Grüner Antrag zum Erhalt der Joki-Kita in Bonn-Duisdorf</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#262401"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031063"/>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031062#vorlage</id>
+<title>Neue Vorlage 262400: Linke-Antrag: Beleuchtung auf dem Parkplatz des Franz-Elbern-Stadions verbessern (Neustraße/Am Stadion)</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:beuel-mitte#262400"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031062"/>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031058#vorlage</id>
+<title>Neue Vorlage 262399: Antrag der Grünen Ratsfraktion auf Erweiterung des mehrsprachigen Angebots auf der Webseite der Stadt Bonn</title>
+<updated>2026-12-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262399"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031058"/>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2031040#vorlage</id>
 <title>Neue Vorlage 262390: Große Anfrage der Grünen-Fraktion: Sachstand Hochwasserschutz</title>
@@ -759,53 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:buschdorf#253210-06%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030821"/>
 <summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030782#beratung-2026-12-10-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 261700-07 ST Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027 hier: Stellungnahme zur Großen Anfrage BBB DS-Nr. 261700-04</title>
-<updated>2026-12-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#261700-07%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030782"/>
-<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030777#beratung-2026-12-10-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 261989-02 ST AfD-Anfrage: Obdachlosenunterkunft in der Karl-Finkelnburg-Straße</title>
-<updated>2026-12-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ruengsdorf#261989-02%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030777"/>
-<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030760#vorlage</id>
-<title>Neue Vorlage 261201-04 ST: Ergänzende ST zum Zielbeschluss über die Entwicklung der Fläche "Petrusacker" im Ortsteil Buschdorf, Stadtbezirk Bonn.</title>
-<updated>2026-12-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:buschdorf#261201-04%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030760"/>
-<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: beraten, ohne Entscheidung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung gibt eine Stellungnahme zur Fläche Petrusacker in Buschdorf ab. Sie warnt, dass nur untergeordnete Gewerbeflächen dort zu einem sehr geringen Gewerbeanteil führen und den bestehenden Mangel an Gewerbeflächen in Bonn verschärfen würden. Sie weist auf den Verlust von Gewerbesteuer hin, falls nicht 1,8 Hektar Gewerbefläche entstehen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030760#beratung-2026-12-10-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 261201-04 ST Ergänzende ST zum Zielbeschluss über die Entwicklung der Fläche "Petrusacker" im Ortsteil Buschdorf, Stadtbezirk Bonn.</title>
-<updated>2026-12-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:buschdorf#261201-04%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030760"/>
-<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030758#beratung-2026-12-10-Rat</id>
-<title>Rat: „zur Kenntnis genommen“ – 220386-02 ST Aufhebung des Grundsatzbeschlusses: Schaffung eines Ersatzbaus für die dreigruppige städtische Einrichtung Ossietzkystraße; hier: Beantwortung von Fragen aus einer Maßgabe der BV Hardtberg</title>
-<updated>2026-12-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#220386-02%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030758"/>
-<summary>Kenntnisnahme am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030716#beratung-2026-12-10-Rat</id>
-<title>Rat: „abgelehnt“ – 261700-06 AA BSW/SBI-Gruppe Änderungsantrag: Gebührenkalkulation des Friedhofs- und Bestattungswesens für das Jahr 2027</title>
-<updated>2026-12-10T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261700-06%20AA"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030716"/>
-<summary>Entscheidung am 2026-12-10; Ergebnis laut OParl-Lite. Stand der Vorlage: entschieden</summary>
 </entry>
 </feed>

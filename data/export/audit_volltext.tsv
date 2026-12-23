@@ -12111,9 +12111,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241471-02	verortet	Hauptteil	volltext_strasse+kreuzung	Rheinaustraße	Beuel-Mitte	mittel	6
 241471-02	verortet	Hauptteil	volltext_strasse+kreuzung	Rheindorfer Straße	Beuel-Mitte	mittel	7
 241471-02	verortet	Hauptteil	volltext_strasse+kreuzung	Von-Sandt-Straße	Beuel-Mitte	mittel	2
-241472	verortet	Hauptteil	volltext_strasse+kreuzung	Burghofstraße	Holtorf	mittel	4
-241472	verortet	Hauptteil	volltext_strasse+kreuzung	Löwenburgstraße	Holtorf	mittel	1
-241472	verortet	Hauptteil	volltext_strasse+kreuzung	Zur Saalkirche	Holtorf	mittel	3
 241473	kein Ort						
 241476	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 241478	verortet	Hauptteil	volltext_ortsteil_name	Dransdorf	Dransdorf	niedrig	1
@@ -15717,7 +15714,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Argelanderstraße	Südstadt	niedrig	1
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Ermekeilstraße	Südstadt	niedrig	1
 260971	kein Ort						
-260971-01 ST	kein Ort						
 260972	nur in Anlagen genannt, nicht verortet						
 260974	Titel ohne gemeinsamen Ort, nicht verortet						
 260976	kein Ort						
@@ -17091,3 +17087,18 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262390	verortet	Hauptteil	volltext_ortsteil_name	Graurheindorf	Graurheindorf	niedrig	1
 262390	verortet	Hauptteil	volltext_ortsteil_name	Lessenich/Meßdorf	Lessenich/Meßdorf	niedrig	1
 262390	verortet	Hauptteil	volltext_ortsteil_name	Vilich	Vilich	niedrig	1
+262399	kein Ort						
+262404	kein Ort						
+262405	kein Ort						
+262406	verortet	Hauptteil	volltext_strasse	Hermannstraße	Beuel-Mitte	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse	Professor-Neu-Allee	Beuel-Mitte	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Belderberg	Bonn-Zentrum	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Berliner Freiheit	Bonn-Zentrum	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Berliner Platz	Bonn-Zentrum	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Berliner Platz	Nordstadt	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Bertha-von-Suttner-Platz	Bonn-Zentrum	mittel	2
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Elisabeth-Selbert-Platz	Nordstadt	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Kölnstraße	Bonn-Zentrum	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Oxfordstraße	Bonn-Zentrum	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Sandkaule	Bonn-Zentrum	niedrig	1
+262406	verortet	Hauptteil	volltext_strasse+kreuzung	Sterntorbrücke	Bonn-Zentrum	niedrig	1
