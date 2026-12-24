@@ -138,6 +138,23 @@ test("Link mit Gebiet: Liste, Vorgang mit Prozesslinie, ohne Verstöße", async 
   await page.close();
 });
 
+test("Hinweis geben: per E-Mail ohne Konto und über GitHub, mit den Angaben der Vorlage", async () => {
+  const page = await open("?gebiet=ortsteil:endenich&suche=gebiet");
+  await page.waitForFunction(() => document.querySelectorAll("#papers li").length > 0);
+  await page.locator("#papers li button").first().click();
+  const mail = page.locator('#detail [data-hinweis="mail"]');
+  await mail.waitFor();
+  const ref = decodeURIComponent(new URL(page.url()).hash.slice(1));
+  const url = new URL(await mail.getAttribute("href"));
+  assert.equal(url.protocol + url.pathname, "mailto:contact@nozilla.de");
+  assert.equal(url.searchParams.get("subject"), `Hinweis zu ${ref}`);
+  assert.match(url.searchParams.get("body"), new RegExp(`Drucksache: ${ref}\\r\\nTitel: .+\\r\\nGebiet im Ratsatlas: Endenich`));
+  assert.ok(!url.search.includes("+"), "Leerzeichen als %20, sonst zeigen E-Mail-Programme ein Plus");
+  assert.match(await page.locator('#detail a[href*="/issues/new?"]').getAttribute("href"), new RegExp(`drucksache=${encodeURIComponent(ref)}`));
+  assert.equal(await page.locator("#cta-report-mail").getAttribute("href"), await mail.getAttribute("href"), "Menü „Über“ nennt denselben Vorgang");
+  await page.close();
+});
+
 test("Themenebene: Flächen nach Anteil eines Sachgebiets, Zustand in der Adresse", async () => {
   const page = await open();
   await page.locator(".map-menu").click();   // „Flächen färben nach“ steht unter „Ebenen“ → „Darstellung“ (17.12.2026)
@@ -520,12 +537,13 @@ test("Leiste: Ansichten, zwei Fenster, zwei Menüs und Assistent; Menü „Über
     assert.equal(await m.locator('a[href="einfach/"]').count(), 1);
     assert.equal(await m.locator('a[href="begriffe/"]').count(), 1);
     assert.equal(await m.locator("[data-tour]").count(), 1);
-    assert.equal(await m.locator(".link-list li").count(), 13, "drei Gruppen als Listen");
+    assert.equal(await m.locator(".link-list li").count(), 14, "drei Gruppen als Listen");
     assert.equal(await m.locator("#about-open, [data-neu], #cta-report, a[href='teilen/'], a[href='rss/']").count(), 5);
     // Zeichen: → eigene Seite, ↗ andere Website, ⤓ Download mit Format; Fenster ohne Zeichen
     const nach = (sel) => m.locator(sel).evaluate((a) => getComputedStyle(a, "::after").content);
     assert.match(await nach('a[href="einfach/"]'), /→/);
     assert.match(await nach("#cta-report"), /↗/);
+    assert.match(await m.locator("#cta-report-mail").getAttribute("href"), /^mailto:contact@nozilla\.de\?subject=/, "Hinweis ohne GitHub-Konto");
     assert.match(await nach('a[data-format="ZIP"]'), /⤓.*ZIP/);
     assert.match(await nach("#about-open"), /^(none|normal)$/);
     assert.deepEqual(await axe(page), [], `Menü Über (${width} px)`);
