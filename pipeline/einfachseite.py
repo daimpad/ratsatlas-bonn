@@ -112,7 +112,7 @@ def body(root):
     <h2 id="kontakt">Kontakt</h2>
     <p>Den Ratsatlas hat Damian Paderta beim Hackathon „Hack den Stadtrat“ gemacht.</p>
     <p>E-Mail: <a href="mailto:contact@nozilla.de">contact@nozilla.de</a></p>
-    <p>Haben Sie einen Fehler gefunden? Schreiben Sie uns. Oder klicken Sie auf der Karte im Vorgang auf „Verortung falsch? Hinweis geben“.</p>
+    <p>Haben Sie einen Fehler gefunden? Schreiben Sie uns eine E-Mail. Auf der Karte geht das auch direkt: Öffnen Sie einen Vorgang. Unter „Verortung falsch? Hinweis geben“ klicken Sie auf „Per E-Mail“.</p>
     </div>
     <details class="hh-mehr meta-acc"><summary>Über diese Seite</summary><p>Diese Seite ist in Einfacher Sprache geschrieben, nicht in Leichter Sprache: Eine Prüfgruppe hat sie nicht geprüft.</p></details>
     <p><a href="{root}">Zur Karte</a> · <a href="{root}begriffe/">Begriffe</a></p>"""

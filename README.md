@@ -126,7 +126,7 @@ Einzelheiten zu Aufbau, Regeln und Prüfungen: [`TECHNIK.md`](TECHNIK.md). Feeds
 
 ## 🤝 Mitmachen und Kontakt
 
-- 🐞 **Fehler gefunden?** Bei jeder Vorlage führt „Hinweis geben“ zu einem vorausgefüllten Issue.
+- 🐞 **Fehler gefunden?** Bei jeder Vorlage führt „Hinweis geben“ zu einer vorbereiteten E-Mail (ohne Konto) oder zu einem vorausgefüllten Issue auf GitHub.
 - 💡 **Mitentwickeln:** [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - 🔁 **Frühere Namen:** RIS-Karte Bonn (bis 03.11.2026), Repository `daimpad/allris-test` und Adresse `ris-bonn.datenatlas.de` (bis 04.11.2026; die alte Adresse leitet weiter).
 - 👤 Erstellt von [Damian Paderta](https://paderta.com/) im Rahmen des Hackathons „Hack den Stadtrat“ · [Impressum](https://nozilla.de/impressum/) · [Datenschutz](https://bonn.ratsatlas.de/datenschutz.html)
