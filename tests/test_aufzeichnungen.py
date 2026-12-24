@@ -11,8 +11,10 @@ from pipeline import aufzeichnungen as az
 from pipeline import vorgangsseiten
 
 
-def _post(antworten, aufrufe):
+def _post(antworten, aufrufe, zahl=0):
     def post(url, query, variables):
+        if "transcriptStats" in query:
+            return {"transcriptStats": {"meetingsMatched": zahl}}
         aufrufe.append(variables)
         if "meetingByIdRef" in query:
             return {"meetingByIdRef": {"id": f"lite-{variables['r']}"} if variables["r"] != "9" else None}
@@ -39,10 +41,10 @@ class Abruf(unittest.TestCase):
     def tearDown(self):
         self._tmp.cleanup()
 
-    def _lauf(self, antworten, alle=False, heute="2026-11-10"):
+    def _lauf(self, antworten, alle=False, heute="2026-11-10", zahl=0):
         aufrufe = []
         with mock.patch.object(az.config, "RAW", self.raw), mock.patch.object(az, "PAUSE", 0):
-            az.fetch(alle=alle, post=_post(antworten, aufrufe), heute=heute, datei=self.datei)
+            az.fetch(alle=alle, post=_post(antworten, aufrufe, zahl), heute=heute, datei=self.datei)
         return json.loads(self.datei.read_text()), aufrufe
 
     def test_nur_rat_und_hauptausschuss_vergangen_nur_youtube(self):
@@ -63,6 +65,15 @@ class Abruf(unittest.TestCase):
         self.assertEqual([v["r"] for v in aufrufe if "r" in v], ["5"])
         _, aufrufe = self._lauf({}, alle=True, heute="2028-01-01")
         self.assertEqual(sorted(v["r"] for v in aufrufe if "r" in v), ["1", "2", "5", "9"])
+
+    def test_aeltere_erneut_wenn_die_quelle_mehr_nennt(self):
+        a = {"sourceUrl": "https://www.youtube.com/watch?v=a", "durationMs": "0"}
+        self._lauf({"lite-1": a})
+        b = {"sourceUrl": "https://www.youtube.com/watch?v=b", "durationMs": "0"}
+        d, _ = self._lauf({"lite-1": a, "lite-2": b}, heute="2028-01-01", zahl=2)   # nachträglich zugeordnet
+        self.assertEqual(d["2"]["video"], "https://www.youtube.com/watch?v=b")
+        _, aufrufe = self._lauf({"lite-1": a, "lite-2": b}, heute="2029-06-01", zahl=2)   # wieder gleichauf
+        self.assertEqual([v["r"] for v in aufrufe if "r" in v], [])
 
     def test_fehler_behalten_den_stand(self):
         self._lauf({"lite-1": {"sourceUrl": "https://www.youtube.com/watch?v=a", "durationMs": "0"}})

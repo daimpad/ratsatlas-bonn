@@ -5,7 +5,8 @@ Nur Angaben zur Aufzeichnung je Sitzung (Video-Adresse, Dauer, Zahl der Abschnit
 Ratsatlas verweist auf das Video und auf die Suche bei bonn.biz (Entscheidungen des Auftraggebers 10.11.2026: nur
 Verweise, Ebene der Sitzung, keine Namen). Zwischenspeicher `data/raw/aufzeichnungen.json` (im Repository und im
 Zwischenspeicher des Workflows): neu abgefragt werden nur Sitzungen ohne Eintrag und Sitzungen des letzten Jahres
-ohne Aufzeichnung; `python -m pipeline fetch-aufzeichnungen --alle` fragt alle erneut ab.
+ohne Aufzeichnung. Nennt die Quelle mehr Aufzeichnungen als der Zwischenspeicher, auch ältere Sitzungen ohne Aufzeichnung
+(die Quelle ordnet Aufnahmen nachträglich zu); `python -m pipeline fetch-aufzeichnungen --alle` fragt alle erneut ab.
 """
 import json
 import os
@@ -53,6 +54,8 @@ Q_SITZUNG = "query($r:String!){ meetingByIdRef(idRef:$r){ id } }"
 Q_AUFZ = ("query($m:ID!){ transcriptPassages(limit:1, filter:{meetingId:$m}){ totalCount items { revision { "
           "recording { sourceUrl durationMs } } } } }")
 
+Q_ZAHL = "{ transcriptStats { meetingsMatched } }"
+
 
 def gremium_mit_aufzeichnung(name):
     """Rat und Hauptausschuss (Schritt 0: nur dort gibt es Aufzeichnungen)."""
@@ -81,6 +84,15 @@ def _abfragen(idref, post=post_graphql):
     return eintrag
 
 
+def _zahl_der_quelle(post=post_graphql):
+    """Zahl der Sitzungen mit Aufzeichnung laut Quelle; None, wenn sie nicht zu ermitteln ist."""
+    try:
+        return int(post(config.LITE_GRAPHQL, Q_ZAHL, {})["transcriptStats"]["meetingsMatched"])
+    except Exception as e:
+        print(f"Aufzeichnungen: Gesamtzahl der Quelle nicht abgefragt ({e})", file=sys.stderr)
+        return None
+
+
 def fetch(alle=None, post=post_graphql, heute=None, datei=None):
     """Zwischenspeicher ergänzen; bricht bei Fehlern nicht ab, der vorhandene Stand bleibt."""
     alle = ("--alle" in sys.argv) if alle is None else alle
@@ -89,10 +101,13 @@ def fetch(alle=None, post=post_graphql, heute=None, datei=None):
     grenze = (date.fromisoformat(heute) - timedelta(days=NEU_PRUEFEN_TAGE)).isoformat()
     bestand = json.loads(datei.read_text(encoding="utf-8")) if datei.exists() else {}
     meetings = json.loads((config.RAW / "meetings.json").read_text(encoding="utf-8"))
+    quelle = _zahl_der_quelle(post)
+    # Nachträglich zugeordnete Aufnahmen: bis 24.12.2026 fehlten so vier Ratssitzungen aus 2023 bis 2025
+    aeltere = quelle is not None and quelle > sum(1 for v in bestand.values() if v["video"])
     neu = fehler = 0
     for idref, start in _sitzungen(meetings, heute):
         alt = bestand.get(idref)
-        if alt and not alle and (alt["video"] or start < grenze):
+        if alt and not alle and (alt["video"] or (start < grenze and not aeltere)):
             continue
         try:
             bestand[idref] = {**_abfragen(idref, post), "datum": start, "geprueft": heute}
@@ -108,7 +123,10 @@ def fetch(alle=None, post=post_graphql, heute=None, datei=None):
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     tmp.replace(datei)
     mit = sum(1 for v in bestand.values() if v["video"])
-    print(f"Aufzeichnungen: {neu} Sitzungen abgefragt, {fehler} Fehler; {mit} von {len(bestand)} mit Aufzeichnung → {datei}")
+    print(f"Aufzeichnungen: {neu} Sitzungen abgefragt, {fehler} Fehler; {mit} von {len(bestand)} mit Aufzeichnung "
+          f"(Quelle: {'unbekannt' if quelle is None else quelle}) → {datei}")
+    if quelle is not None and quelle > mit:
+        print(f"::warning::Ratstranskripte: Die Quelle nennt {quelle} Sitzungen mit Aufzeichnung, übernommen sind {mit}")
 
 
 def wort(titel):
