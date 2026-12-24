@@ -15,6 +15,7 @@
   const DEFAULT_AREA = "bonn:alle";
   const OVERVIEW_HINT = "Ganz Bonn: auf der Karte einen Stadtbezirk und dann einen Ortsteil anklicken oder oben ein Gebiet wählen. Die Suche findet Vorlagen in ganz Bonn.";
   const REPO = "https://github.com/daimpad/ratsatlas-bonn";
+  const KONTAKT = "contact@nozilla.de";
   const RANK = { hoch: 3, mittel: 2, niedrig: 1 };
   const LIST_STEP = 50;  // Liste in Schritten zu 50 mit „Weitere … anzeigen“ (Ladezeit Schritt 2, Entscheidung 02.11.2026)
   const MOBILE = matchMedia("(max-width: 900px)");
@@ -1815,6 +1816,15 @@
     const q = new URLSearchParams({ template: "verortung.yml", title: `Verortung prüfen: ${p.reference}`, drucksache: p.reference, titel: p.name, gebiet: area.name });
     return `${REPO}/issues/new?${q}`;
   }
+  // Hinweis ohne GitHub-Konto (24.12.2026): E-Mail mit denselben Angaben; encodeURIComponent, weil mailto „+“ nicht als Leerzeichen liest
+  function reportMail(p) {
+    const betreff = p ? `Hinweis zu ${p.reference}` : "Hinweis zum Ratsatlas Bonn";
+    const text = p
+      ? ["Was stimmt nicht, und welcher Ort wäre richtig?", "", "", "", "Bitte keine Wohnadressen von Privatpersonen nennen.", "",
+        `Drucksache: ${p.reference}`, `Titel: ${p.name}`, `Gebiet im Ratsatlas: ${area.name}`]
+      : ["Was ist Ihnen aufgefallen, und auf welcher Seite?", "", "", "", "Bitte keine Wohnadressen von Privatpersonen nennen."];
+    return `mailto:${KONTAKT}?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent(text.join("\r\n"))}`;
+  }
   // Kennung der Anweisung an das Sprachmodell (16.12.2026): Wortlaut und Einstellungen im Branch kurzfassungen
   const kurzHerkunft = (k) => {
     const am = k.erzeugt ? ` am ${esc(fmtDate(k.erzeugt))}` : "";
@@ -2298,7 +2308,11 @@
         ${x.area ? '<span class="plan-meta">– Geltungsbereich auf der Karte</span>' : " – nicht im Datensatz der rechtskräftigen Pläne (im Verfahren oder aufgehoben); keine Fläche verfügbar"}
         <br><span class="meta">Fundstelle: „${esc(x.evidence)}“</span>
         ${planIndexUrl() ? `<br><button type="button" class="link-btn" data-open-plan="${esc(x.nr)}">Planchronik öffnen</button>` : ""}</li>`).join("")}</ul>` : ""}
-      <p class="links">${link(reportLink(p), "Verortung falsch? Hinweis geben", "btn btn-secondary")}
+      <h4 id="hinweis-h">Verortung falsch? Hinweis geben</h4>
+      <p class="links" role="group" aria-labelledby="hinweis-h"><a class="btn btn-secondary" data-hinweis="mail" href="${esc(reportMail(p))}">Per E-Mail</a>
+        ${link(reportLink(p), 'Über GitHub<span class="visually-hidden"> (neuer Tab)</span>', "btn btn-secondary ziel-extern")}</p>
+      <p class="hint">E-Mail an ${KONTAKT}, ohne Konto. Ein Hinweis über GitHub ist öffentlich und braucht dort ein Konto.</p>
+      <p class="links">
         ${hasPaperFeed(p) ? `<a class="btn btn-soft" href="${BONN}feeds/vorlagen/${slug(p.reference)}.xml" type="application/atom+xml"><svg class="icon" aria-hidden="true"><use href="#i-rss"/></svg>Diesen Vorgang abonnieren</a>` : ""}
         ${p.seite ? `<a class="btn btn-soft" href="vorgang/${slug(p.reference)}/">Seite zu dieser Vorlage</a>` : ""}
         <button type="button" class="btn btn-soft" data-teilen><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Link teilen</button>
@@ -2484,7 +2498,11 @@
     $("#cta-feed-text").textContent = `Neue Vorlagen und Beratungsergebnisse aus ${where} im Feed-Reader erhalten${selected ? ", oder nur den gewählten Vorgang" : ""}.`;
     const report = $("#cta-report");
     report.href = selected ? reportLink(selected) : `${REPO}/issues/new/choose`;
-    report.querySelector(".lt").textContent = selected ? `Hinweis zu ${selected.reference}` : "Hinweis geben";
+    const was = selected ? `Hinweis zu ${selected.reference}` : "Hinweis geben";
+    report.querySelector(".lt").textContent = `${was} über GitHub`;
+    const mail = $("#cta-report-mail");
+    mail.href = reportMail(selected);
+    mail.querySelector(".lt").textContent = `${was} per E-Mail`;
   }
 
   // --- Suche in der Leiste mit Schnellfiltern (Mega-Menü „Suche“) ----------------------------------

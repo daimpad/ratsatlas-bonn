@@ -3699,6 +3699,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 210449	kein Ort						
 210450	Liste (12 Ortsteile), nicht verortet	Hauptteil					
 210451	nur in Anlagen genannt, nicht verortet						
+210453	kein Ort						
 210454	kein Ort						
 210457	kein Ort						
 210459	verortet	Hauptteil	volltext_strasse	Am Hauptbahnhof	Bonn-Zentrum	mittel	2
@@ -11831,6 +11832,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241177-01 ST	kein Ort						
 241177-03 ST	verortet	Hauptteil	volltext_strasse	Lambareneweg	Nordstadt	mittel	3
 241177-03 ST	verortet	Hauptteil	volltext_strasse+ortsteil	Alfterer Straße	Dransdorf	mittel	4
+241177-04 AA	kein Ort						
 241177-05	kein Ort						
 241177-06	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	niedrig	1
 241177-07 ST	kein Ort						
@@ -12658,6 +12660,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242109	Titel ohne gemeinsamen Ort, nicht verortet						
 242112	nur in Anlagen genannt, nicht verortet						
 242114	kein Ort						
+242116	kein Ort						
 242117	kein Ort						
 242118	kein Ort						
 242119	kein Ort						
