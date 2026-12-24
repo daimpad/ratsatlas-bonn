@@ -3699,7 +3699,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 210449	kein Ort						
 210450	Liste (12 Ortsteile), nicht verortet	Hauptteil					
 210451	nur in Anlagen genannt, nicht verortet						
-210453	kein Ort						
 210454	kein Ort						
 210457	kein Ort						
 210459	verortet	Hauptteil	volltext_strasse	Am Hauptbahnhof	Bonn-Zentrum	mittel	2
@@ -11832,7 +11831,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241177-01 ST	kein Ort						
 241177-03 ST	verortet	Hauptteil	volltext_strasse	Lambareneweg	Nordstadt	mittel	3
 241177-03 ST	verortet	Hauptteil	volltext_strasse+ortsteil	Alfterer Straße	Dransdorf	mittel	4
-241177-04 AA	kein Ort						
 241177-05	kein Ort						
 241177-06	verortet	Hauptteil	volltext_strasse	Alfterer Straße	Dransdorf	niedrig	1
 241177-07 ST	kein Ort						
@@ -12111,6 +12109,9 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 241471-02	verortet	Hauptteil	volltext_strasse+kreuzung	Rheinaustraße	Beuel-Mitte	mittel	6
 241471-02	verortet	Hauptteil	volltext_strasse+kreuzung	Rheindorfer Straße	Beuel-Mitte	mittel	7
 241471-02	verortet	Hauptteil	volltext_strasse+kreuzung	Von-Sandt-Straße	Beuel-Mitte	mittel	2
+241472	verortet	Hauptteil	volltext_strasse+kreuzung	Burghofstraße	Holtorf	mittel	4
+241472	verortet	Hauptteil	volltext_strasse+kreuzung	Löwenburgstraße	Holtorf	mittel	1
+241472	verortet	Hauptteil	volltext_strasse+kreuzung	Zur Saalkirche	Holtorf	mittel	3
 241473	kein Ort						
 241476	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 241478	verortet	Hauptteil	volltext_ortsteil_name	Dransdorf	Dransdorf	niedrig	1
@@ -12657,7 +12658,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242109	Titel ohne gemeinsamen Ort, nicht verortet						
 242112	nur in Anlagen genannt, nicht verortet						
 242114	kein Ort						
-242116	kein Ort						
 242117	kein Ort						
 242118	kein Ort						
 242119	kein Ort						
@@ -15714,6 +15714,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Argelanderstraße	Südstadt	niedrig	1
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Ermekeilstraße	Südstadt	niedrig	1
 260971	kein Ort						
+260971-01 ST	kein Ort						
 260972	nur in Anlagen genannt, nicht verortet						
 260974	Titel ohne gemeinsamen Ort, nicht verortet						
 260976	kein Ort						
@@ -16972,6 +16973,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262166-01 ST	verortet	Hauptteil	volltext_stadtbezirk_adjektiv	Bad Godesberg		niedrig	1
 262167	kein Ort						
 262167-01 ST	kein Ort						
+262167-02	kein Ort						
 262168	Titel ohne gemeinsamen Ort, nicht verortet						
 262169	verortet	Hauptteil	volltext_stadtbezirk_name	Beuel		mittel	1
 262169-01 DA	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
@@ -17082,11 +17084,13 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262365	verortet	Hauptteil	volltext_strasse+hausnummer	Engeltalstraße	Bonn-Zentrum	niedrig	1
 262368	Titel ohne gemeinsamen Ort, nicht verortet						
 262381	kein Ort						
+262388	Titel ohne gemeinsamen Ort, nicht verortet						
 262390	verortet	Hauptteil	volltext_ortsteil_name	Dransdorf	Dransdorf	niedrig	1
 262390	verortet	Hauptteil	volltext_ortsteil_name	Endenich	Endenich	niedrig	1
 262390	verortet	Hauptteil	volltext_ortsteil_name	Graurheindorf	Graurheindorf	niedrig	1
 262390	verortet	Hauptteil	volltext_ortsteil_name	Lessenich/Meßdorf	Lessenich/Meßdorf	niedrig	1
 262390	verortet	Hauptteil	volltext_ortsteil_name	Vilich	Vilich	niedrig	1
+262395	nur in Anlagen genannt, nicht verortet						
 262399	kein Ort						
 262404	kein Ort						
 262405	kein Ort						
@@ -17102,3 +17106,4 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262406	verortet	Hauptteil	volltext_strasse+kreuzung	Oxfordstraße	Bonn-Zentrum	niedrig	1
 262406	verortet	Hauptteil	volltext_strasse+kreuzung	Sandkaule	Bonn-Zentrum	niedrig	1
 262406	verortet	Hauptteil	volltext_strasse+kreuzung	Sterntorbrücke	Bonn-Zentrum	niedrig	1
+262407	kein Ort						

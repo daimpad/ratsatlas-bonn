@@ -329,6 +329,7 @@ drucksache	strasse	ortsteile_ohne_hausnummer	ortsteil_der_hausnummer	wirkung
 201072	Am Engelspfad	Ippendorf	Ippendorf	bestätigt
 201072-04	Am Engelspfad	Ippendorf	Ippendorf	bestätigt
 201072-05 ST	Am Engelspfad	Ippendorf	Ippendorf	bestätigt
+201072-06	Am Engelspfad	Ippendorf	Ippendorf	bestätigt
 201072-07 ST	Am Engelspfad	Ippendorf	Ippendorf	bestätigt
 201072-3 ST	Am Engelspfad	Ippendorf	Ippendorf	bestätigt
 201074	Rüdigerstraße	Mehlem	Mehlem	bestätigt
@@ -881,6 +882,7 @@ drucksache	strasse	ortsteile_ohne_hausnummer	ortsteil_der_hausnummer	wirkung
 231603	Markt	Bonn-Zentrum	Bonn-Zentrum	bestätigt
 231603-01 ST	Markt	Bonn-Zentrum	Bonn-Zentrum	bestätigt
 231623	Hohe Straße	Tannenbusch	Tannenbusch	bestätigt
+231637	Trierer Straße	Ippendorf; Poppelsdorf	Poppelsdorf	eindeutig
 231694	Friesdorfer Straße	Alt-Godesberg; Friesdorf; Godesberg-Nord	Alt-Godesberg	eindeutig
 231694-01 ST	Friesdorfer Straße	Alt-Godesberg; Friesdorf; Godesberg-Nord	Alt-Godesberg	eindeutig
 231694-02	Friesdorfer Straße	Alt-Godesberg; Friesdorf; Godesberg-Nord	Alt-Godesberg	eindeutig
@@ -1252,7 +1254,10 @@ drucksache	strasse	ortsteile_ohne_hausnummer	ortsteil_der_hausnummer	wirkung
 262151-01	Windeckstraße	Bonn-Zentrum	Bonn-Zentrum	bestätigt
 262263	Nonnenpfad	Vilich	Vilich	bestätigt
 262289	Fahrenheitstraße	Brüser Berg	Brüser Berg	bestätigt
+262306	Schieffelingsweg	Duisdorf	Duisdorf	bestätigt
 262323	Nonnenpfad	Vilich	Vilich	bestätigt
 262324	Gudenauer Weg	Ippendorf	Ippendorf	bestätigt
 262340	Gartenstraße	Vilich	Vilich	bestätigt
+262364	Oberkasseler Straße	Holtorf; Ramersdorf	Ramersdorf	eindeutig
+262366	Oberkasseler Straße	Holtorf; Ramersdorf	Ramersdorf	eindeutig
 262369	Weißdornweg	Heiderhof	Heiderhof	bestätigt

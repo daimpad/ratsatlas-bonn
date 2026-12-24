@@ -1,62 +1,62 @@
 # Ratsatlas Bonn: Federführende Ämter, nur Vorlagen der Verwaltung, 12 Monate
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-23
-# Zitieren: Ratsatlas Bonn, Datenstand 23.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-24
+# Zitieren: Ratsatlas Bonn, Datenstand 24.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-aemter,61 Stadtplanungsamt,Vorlagen der Verwaltung,420,2025-12-24,2026-12-23
-aemter,33 Bürgerdienste,Vorlagen der Verwaltung,235,2025-12-24,2026-12-23
-aemter,67 Amt für Umwelt und Stadtgrün,Vorlagen der Verwaltung,204,2025-12-24,2026-12-23
-aemter,66 Tiefbauamt,Vorlagen der Verwaltung,178,2025-12-24,2026-12-23
-aemter,85 Städtisches Gebäudemanagement Bonn,Vorlagen der Verwaltung,127,2025-12-24,2026-12-23
-aemter,52 Sport- und Bäderamt,Vorlagen der Verwaltung,84,2025-12-24,2026-12-23
-aemter,03 Amt für Wirtschaftsförderung,Vorlagen der Verwaltung,76,2025-12-24,2026-12-23
-aemter,Dezernat OB,Vorlagen der Verwaltung,68,2025-12-24,2026-12-23
-aemter,50 Amt für Soziales und Wohnen,Vorlagen der Verwaltung,63,2025-12-24,2026-12-23
-aemter,05 Amt für Integration und Vielfalt,Vorlagen der Verwaltung,61,2025-12-24,2026-12-23
-aemter,"51 Amt für Kinder, Jugend und Familie",Vorlagen der Verwaltung,59,2025-12-24,2026-12-23
-aemter,63 Bauordnungsamt,Vorlagen der Verwaltung,55,2025-12-24,2026-12-23
-aemter,01-1 OB-Büro,Vorlagen der Verwaltung,47,2025-12-24,2026-12-23
-aemter,01-2 Ratsbüro,Vorlagen der Verwaltung,41,2025-12-24,2026-12-23
-aemter,10 Personal- und Organisationsamt,Vorlagen der Verwaltung,40,2025-12-24,2026-12-23
-aemter,40 Schulamt,Vorlagen der Verwaltung,40,2025-12-24,2026-12-23
-aemter,02 Amt für Internationales und globale Nachhaltigkeit,Vorlagen der Verwaltung,39,2025-12-24,2026-12-23
-aemter,20 Stadtkämmerei,Vorlagen der Verwaltung,38,2025-12-24,2026-12-23
-aemter,37 Feuerwehr und Rettungsdienst,Vorlagen der Verwaltung,35,2025-12-24,2026-12-23
-aemter,01-5 Abteilung Bürgerbeteiligung,Vorlagen der Verwaltung,35,2025-12-24,2026-12-23
-aemter,41 Kulturamt,Vorlagen der Verwaltung,29,2025-12-24,2026-12-23
-aemter,Dezernat III,Vorlagen der Verwaltung,24,2025-12-24,2026-12-23
-aemter,Bezirksverwaltungsstelle Bonn,Vorlagen der Verwaltung,23,2025-12-24,2026-12-23
-aemter,Dezernat IV,Vorlagen der Verwaltung,23,2025-12-24,2026-12-23
-aemter,Dezernat I,Vorlagen der Verwaltung,21,2025-12-24,2026-12-23
-aemter,21 Kassen- und Steueramt,Vorlagen der Verwaltung,20,2025-12-24,2026-12-23
-aemter,53 Gesundheitsamt,Vorlagen der Verwaltung,18,2025-12-24,2026-12-23
-aemter,Bezirksverwaltungsstelle Bad Godesberg,Vorlagen der Verwaltung,15,2025-12-24,2026-12-23
-aemter,Bezirksverwaltungsstelle Hardtberg,Vorlagen der Verwaltung,13,2025-12-24,2026-12-23
-aemter,14 Rechnungsprüfungsamt,Vorlagen der Verwaltung,13,2025-12-24,2026-12-23
-aemter,46 Theater der Bundesstadt Bonn,Vorlagen der Verwaltung,13,2025-12-24,2026-12-23
-aemter,62 Amt für Bodenmanagement und Geoinformation,Vorlagen der Verwaltung,12,2025-12-24,2026-12-23
-aemter,Bezirksverwaltungsstelle Beuel,Vorlagen der Verwaltung,11,2025-12-24,2026-12-23
-aemter,Seniorenzentren der Bundesstadt Bonn,Vorlagen der Verwaltung,11,2025-12-24,2026-12-23
-aemter,II-1 Stabsstelle Konferenzzentrum/Beethovenhalle,Vorlagen der Verwaltung,10,2025-12-24,2026-12-23
-aemter,Dezernat II,Vorlagen der Verwaltung,9,2025-12-24,2026-12-23
-aemter,"01-3 Protokoll, Repräsentation und Bürger-Büro",Vorlagen der Verwaltung,4,2025-12-24,2026-12-23
-aemter,01-4 Liegenschaften,Vorlagen der Verwaltung,4,2025-12-24,2026-12-23
-aemter,01-1 Verwaltungskoordination,Vorlagen der Verwaltung,3,2025-12-24,2026-12-23
-aemter,45 Leistungszentrum Kunstmuseum Bonn,Vorlagen der Verwaltung,3,2025-12-24,2026-12-23
-aemter,Dezernat V,Vorlagen der Verwaltung,3,2025-12-24,2026-12-23
-aemter,42 Stadtbibliothek,Vorlagen der Verwaltung,3,2025-12-24,2026-12-23
-aemter,04 Gleichstellungsbeauftragte,Vorlagen der Verwaltung,2,2025-12-24,2026-12-23
-aemter,Stabsstellle Bürgerbeteiligung,Vorlagen der Verwaltung,2,2025-12-24,2026-12-23
-aemter,II-2 Referat Vergabedienste,Vorlagen der Verwaltung,2,2025-12-24,2026-12-23
-aemter,43 Leistungszentrum Volkshochschule Bonn,Vorlagen der Verwaltung,1,2025-12-24,2026-12-23
-aemter,II-4 Referat Städteförderung,Vorlagen der Verwaltung,1,2025-12-24,2026-12-23
-aemter,Co-Dezernat,Vorlagen der Verwaltung,1,2025-12-24,2026-12-23
-aemter,30 Amt für Recht und Versicherungen,Vorlagen der Verwaltung,1,2025-12-24,2026-12-23
-aemter,13 Presseamt,Vorlagen der Verwaltung,1,2025-12-24,2026-12-23
-aemter,Geschäftstelle Bonn/Berlin,Vorlagen der Verwaltung,1,2025-12-24,2026-12-23
-aemter,01-2 Ratsbüro,Anträge und Anfragen (formal federführend),1282,2025-12-24,2026-12-23
-aemter,05 Amt für Integration und Vielfalt,Anträge und Anfragen (formal federführend),16,2025-12-24,2026-12-23
-aemter,"51 Amt für Kinder, Jugend und Familie",Anträge und Anfragen (formal federführend),4,2025-12-24,2026-12-23
-aemter,Ebene 3,Anträge und Anfragen (formal federführend),3,2025-12-24,2026-12-23
-aemter,67 Amt für Umwelt und Stadtgrün,Anträge und Anfragen (formal federführend),1,2025-12-24,2026-12-23
+aemter,61 Stadtplanungsamt,Vorlagen der Verwaltung,424,2025-12-25,2026-12-24
+aemter,33 Bürgerdienste,Vorlagen der Verwaltung,240,2025-12-25,2026-12-24
+aemter,67 Amt für Umwelt und Stadtgrün,Vorlagen der Verwaltung,204,2025-12-25,2026-12-24
+aemter,66 Tiefbauamt,Vorlagen der Verwaltung,179,2025-12-25,2026-12-24
+aemter,85 Städtisches Gebäudemanagement Bonn,Vorlagen der Verwaltung,127,2025-12-25,2026-12-24
+aemter,52 Sport- und Bäderamt,Vorlagen der Verwaltung,85,2025-12-25,2026-12-24
+aemter,03 Amt für Wirtschaftsförderung,Vorlagen der Verwaltung,76,2025-12-25,2026-12-24
+aemter,Dezernat OB,Vorlagen der Verwaltung,70,2025-12-25,2026-12-24
+aemter,50 Amt für Soziales und Wohnen,Vorlagen der Verwaltung,63,2025-12-25,2026-12-24
+aemter,05 Amt für Integration und Vielfalt,Vorlagen der Verwaltung,61,2025-12-25,2026-12-24
+aemter,"51 Amt für Kinder, Jugend und Familie",Vorlagen der Verwaltung,59,2025-12-25,2026-12-24
+aemter,63 Bauordnungsamt,Vorlagen der Verwaltung,56,2025-12-25,2026-12-24
+aemter,01-1 OB-Büro,Vorlagen der Verwaltung,47,2025-12-25,2026-12-24
+aemter,10 Personal- und Organisationsamt,Vorlagen der Verwaltung,44,2025-12-25,2026-12-24
+aemter,01-2 Ratsbüro,Vorlagen der Verwaltung,41,2025-12-25,2026-12-24
+aemter,40 Schulamt,Vorlagen der Verwaltung,41,2025-12-25,2026-12-24
+aemter,02 Amt für Internationales und globale Nachhaltigkeit,Vorlagen der Verwaltung,40,2025-12-25,2026-12-24
+aemter,20 Stadtkämmerei,Vorlagen der Verwaltung,39,2025-12-25,2026-12-24
+aemter,37 Feuerwehr und Rettungsdienst,Vorlagen der Verwaltung,35,2025-12-25,2026-12-24
+aemter,01-5 Abteilung Bürgerbeteiligung,Vorlagen der Verwaltung,35,2025-12-25,2026-12-24
+aemter,41 Kulturamt,Vorlagen der Verwaltung,29,2025-12-25,2026-12-24
+aemter,Dezernat III,Vorlagen der Verwaltung,24,2025-12-25,2026-12-24
+aemter,Bezirksverwaltungsstelle Bonn,Vorlagen der Verwaltung,23,2025-12-25,2026-12-24
+aemter,Dezernat IV,Vorlagen der Verwaltung,23,2025-12-25,2026-12-24
+aemter,Dezernat I,Vorlagen der Verwaltung,21,2025-12-25,2026-12-24
+aemter,21 Kassen- und Steueramt,Vorlagen der Verwaltung,20,2025-12-25,2026-12-24
+aemter,53 Gesundheitsamt,Vorlagen der Verwaltung,18,2025-12-25,2026-12-24
+aemter,Bezirksverwaltungsstelle Bad Godesberg,Vorlagen der Verwaltung,15,2025-12-25,2026-12-24
+aemter,Bezirksverwaltungsstelle Hardtberg,Vorlagen der Verwaltung,13,2025-12-25,2026-12-24
+aemter,14 Rechnungsprüfungsamt,Vorlagen der Verwaltung,13,2025-12-25,2026-12-24
+aemter,46 Theater der Bundesstadt Bonn,Vorlagen der Verwaltung,13,2025-12-25,2026-12-24
+aemter,62 Amt für Bodenmanagement und Geoinformation,Vorlagen der Verwaltung,12,2025-12-25,2026-12-24
+aemter,II-1 Stabsstelle Konferenzzentrum/Beethovenhalle,Vorlagen der Verwaltung,11,2025-12-25,2026-12-24
+aemter,Bezirksverwaltungsstelle Beuel,Vorlagen der Verwaltung,11,2025-12-25,2026-12-24
+aemter,Seniorenzentren der Bundesstadt Bonn,Vorlagen der Verwaltung,11,2025-12-25,2026-12-24
+aemter,Dezernat II,Vorlagen der Verwaltung,9,2025-12-25,2026-12-24
+aemter,01-4 Liegenschaften,Vorlagen der Verwaltung,5,2025-12-25,2026-12-24
+aemter,"01-3 Protokoll, Repräsentation und Bürger-Büro",Vorlagen der Verwaltung,4,2025-12-25,2026-12-24
+aemter,01-1 Verwaltungskoordination,Vorlagen der Verwaltung,3,2025-12-25,2026-12-24
+aemter,45 Leistungszentrum Kunstmuseum Bonn,Vorlagen der Verwaltung,3,2025-12-25,2026-12-24
+aemter,Dezernat V,Vorlagen der Verwaltung,3,2025-12-25,2026-12-24
+aemter,42 Stadtbibliothek,Vorlagen der Verwaltung,3,2025-12-25,2026-12-24
+aemter,04 Gleichstellungsbeauftragte,Vorlagen der Verwaltung,2,2025-12-25,2026-12-24
+aemter,Stabsstellle Bürgerbeteiligung,Vorlagen der Verwaltung,2,2025-12-25,2026-12-24
+aemter,II-2 Referat Vergabedienste,Vorlagen der Verwaltung,2,2025-12-25,2026-12-24
+aemter,43 Leistungszentrum Volkshochschule Bonn,Vorlagen der Verwaltung,1,2025-12-25,2026-12-24
+aemter,II-4 Referat Städteförderung,Vorlagen der Verwaltung,1,2025-12-25,2026-12-24
+aemter,Co-Dezernat,Vorlagen der Verwaltung,1,2025-12-25,2026-12-24
+aemter,30 Amt für Recht und Versicherungen,Vorlagen der Verwaltung,1,2025-12-25,2026-12-24
+aemter,13 Presseamt,Vorlagen der Verwaltung,1,2025-12-25,2026-12-24
+aemter,Geschäftstelle Bonn/Berlin,Vorlagen der Verwaltung,1,2025-12-25,2026-12-24
+aemter,01-2 Ratsbüro,Anträge und Anfragen (formal federführend),1282,2025-12-25,2026-12-24
+aemter,05 Amt für Integration und Vielfalt,Anträge und Anfragen (formal federführend),16,2025-12-25,2026-12-24
+aemter,"51 Amt für Kinder, Jugend und Familie",Anträge und Anfragen (formal federführend),4,2025-12-25,2026-12-24
+aemter,Ebene 3,Anträge und Anfragen (formal federführend),3,2025-12-25,2026-12-24
+aemter,67 Amt für Umwelt und Stadtgrün,Anträge und Anfragen (formal federführend),1,2025-12-25,2026-12-24

@@ -3,18 +3,50 @@
 <id>tag:allris-bonn,2026:feed/thema/verkehr</id>
 <title>Ratsatlas Bonn – Verkehr und Mobilität</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Verkehr und Mobilität (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-22T00:00:00Z</updated>
+<updated>2026-12-23T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/verkehr.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/verkehr-und-mobilitaet/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030943#vorlage</id>
+<title>Neue Vorlage 262359: Genehmigung der baureifen Planung zum Ausbau des im Bebauungsplan Nr. 8021-10 festgesetzten öffentlichen Fuß- und Radweges "Im Alten Wingert" einschließlich einer im Bebauungsplan Nr. 6920-1 festgesetzten öffentlichen Fuß- und Radwegeverbindung zum Nahversorgergrundstück</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:kuedinghoven#262359"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030943"/>
+<summary>Beschlussvorlage · federführend: 63 Bauordnungsamt · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030526#vorlage</id>
+<title>Neue Vorlage 261453-02 ST: Stellungnahme der Verwaltung zu Bürgerantrag: Einrichtung eines Zebrastreifens im Bereich Geislarstraße und Öffnung der Einbahnstraße im Bereich Stiftsstraße zwischen Dixstraße und Wittestraße für den Radverkehr</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:geislar#261453-02%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030526"/>
+<summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030246#vorlage</id>
+<title>Neue Vorlage 262078: Durchführung einer Machbarkeitsstudie und Vorplanung zur Erhöhung von Kapazität und Qualität der P+R-Anlage in Bonn-Ramersdorf</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ramersdorf#262078"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030246"/>
+<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
+</entry>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2029978#vorlage</id>
+<title>Neue Vorlage 240553-07: Erstmalige Herstellung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung ohne gesonderte Radverkehrsanlagen</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#240553-07"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029978"/>
+<summary>Beschlussvorlage · federführend: 66 Tiefbauamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2031073#vorlage</id>
 <title>Neue Vorlage 262406: Große Anfrage der Grünen Fraktion - Nordbrückensperrung - LSA-Schaltungen entlang der Ost-West-Achse</title>
 <updated>2026-12-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:bonn-zentrum#262406"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031073"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion stellt eine Große Anfrage zur Nordbrückensperrung. Sie möchte wissen, wie die Ampeln an vier Kreuzungen entlang der Ost-West-Achse geschaltet sind und ob sie seit dem 3. Juni 2026 angepasst wurden. Außerdem fragt sie nach den Auswirkungen auf Verkehr und ÖPNV.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2031072#vorlage</id>
@@ -22,7 +54,7 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262405"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031072"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion beantragt, dass die Verwaltung in der Innenstadt 1.000 zusätzliche Plätze für Fahrräder baut und in jedem Ortszentrum 100 sowie Fördermittel beantragt. Grund ist der stark gestiegene Radverkehr seit der Nordbrückensperrung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2031071#vorlage</id>
@@ -30,7 +62,7 @@
 <updated>2026-12-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262404"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031071"/>
-<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Große Anfrage · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen Fraktion fragt, warum das Angebot der Leih-Lastenräder von welo eingestellt wurde. Sie möchte wissen, ob es einen gleichwertigen Ersatz bei Anzahl, Standorten und Ausleihkonditionen gibt und welche förderrechtlichen Zweckbindungsfristen bestehen. Zudem fragt sie nach den Auswirkungen der Einstellung auf die Förderung.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2031062#vorlage</id>
@@ -775,37 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:muffendorf#261778-02%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030857"/>
 <summary>Stellungnahme der Verwaltung · federführend: 61 Stadtplanungsamt · Stand: offen</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030841#vorlage</id>
-<title>Neue Vorlage 261538-02: Instandsetzungsmaßnahmen im Bereich der Stichstraße Kranenweg/Ecke Karl-Legien-Straße</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:graurheindorf#261538-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030841"/>
-<summary>Mitteilungsvorlage · federführend: 66 Tiefbauamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung teilt mit, dass am 13.10.2026 beschlossen wurde, die restliche Schotterfläche des Gehwegs an der Stichstraße Kranenweg/Ecke Karl-Legien-Straße zu pflastern. Die Telekom kann den Mast dort derzeit nicht zurückbauen, weil dort noch ein Anschluss in der Estermannstraße läuft. Die Fläche bis zum Mast soll dennoch im Frühjahr 2027 bei entsprechender Witterung geschlossen werden.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030820#vorlage</id>
-<title>Neue Vorlage 241829-02: Steinweg Ersatzparkplatz Immenburg</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:endenich#241829-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030820"/>
-<summary>Mitteilungsvorlage · federführend: 61 Stadtplanungsamt · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Stadtverwaltung informiert über Gespräche mit der Universität Bonn zu Ersatzparkplätzen für Anwohnende des Steinwegs. Auf den Parkplätzen An der Immenburg können Externe außerhalb der Universitätszeiten für 2 Euro pro Tag parken, dauerhafte Stellplätze sind jedoch nicht möglich.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030768#vorlage</id>
-<title>Neue Vorlage 261897-02: Ergänzende Stellungnahme Grüne-Antrag: Einführung eines Tarifkorridors für vorbestellte Taxifahrten</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261897-02"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030768"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt zum Antrag der Grünen Stellung und schlägt vor, ein Fachgutachten in Auftrag zu geben. Darin sollen ein Tarifkorridor für Taxen und ein Mindestentgelt für Mietwagen in Bonn geprüft werden. Die Kosten betragen 77.400 Euro.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2030657#vorlage</id>
-<title>Neue Vorlage 261369-01 ST: Bürgerantrag: Einrichtung eines Zebrastreifens im Bereich der Kreuzung Julius-Leber-Straße/Fontainengraben</title>
-<updated>2026-12-07T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:duisdorf#261369-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030657"/>
-<summary>Stellungnahme der Verwaltung · federführend: 33 Bürgerdienste · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Verwaltung nimmt Stellung zu einem Bürgerantrag für einen Zebrastreifen an der Kreuzung Julius-Leber-Straße/Fontainengraben. Sie schlägt vor, zuerst eine Verkehrszählung durchzuführen und danach gemeinsam mit der Polizei die Sichtbeziehungen zu bewerten. Nur wenn sich die Eignung des Standorts bestätigt, soll der Zebrastreifen in eine Priorisierungsliste aufgenommen werden.</summary>
 </entry>
 </feed>

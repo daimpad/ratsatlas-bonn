@@ -3,11 +3,19 @@
 <id>tag:allris-bonn,2026:feed/ortsteil-ippendorf</id>
 <title>Ratsatlas Bonn – Ippendorf</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Ippendorf</subtitle>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-23T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/feeds/ortsteil-ippendorf.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ippendorf"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2030907#vorlage</id>
+<title>Neue Vorlage 260358-06 ST: Aufforstung eines urbanen Kleinstwaldes</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ippendorf#260358-06%20ST"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2030907"/>
+<summary>Stellungnahme der Verwaltung · federführend: 01-4 Liegenschaften · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030936#vorlage</id>
 <title>Neue Vorlage 262353: Bürgerantrag: Einrichtung einer Tempo 30-Zone im Bereich der Grundschule Haager Weg</title>
@@ -737,6 +745,14 @@
 <summary>Stellungnahme der Verwaltung · federführend: 63 Bauordnungsamt · Stand: offen</summary>
 </entry>
 <entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2020101#vorlage</id>
+<title>Neue Vorlage 201072-06: BBB-Anfrage: Bauvorhaben auf dem Grundstück Bonn-Ippendorf, Am Engelspfad [Hausnummer ausgelassen]; Sachstandsanfrage</title>
+<updated>2024-11-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ippendorf#201072-06"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2020101"/>
+<summary>Kleine Anfrage · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+</entry>
+<entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2019656#beratung-2024-11-05-Bezirksvertretung%20Bonn</id>
 <title>Bezirksvertretung Bonn: „zur Kenntnis genommen“ – 241619-01 ST Bürgerantrag: Erlaubnis für Gehwegparken im Quellenweg wegen hoher Unfallgefahr für die Anlieger</title>
 <updated>2024-11-05T00:00:00Z</updated>
@@ -791,21 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ippendorf#240816-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2017363"/>
 <summary>Stellungnahme der Verwaltung · federführend: 85 Städtisches Gebäudemanagement Bonn · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion fordert, alle öffentlichen Brunnen in Bonn wieder in Betrieb zu nehmen. Die Verwaltung teilt mit, dass bis Sommer 2024 nur 60 von 87 Brunnen nutzbar sein werden – 27 benötigen grundlegende Sanierung. Ein neues Konzept soll erarbeitet werden, Kosten und Zeitplan sind noch unklar.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2017168#vorlage</id>
-<title>Neue Vorlage 240816: Antrag- Grüne: Wiederinbetriebnahme aller vorhandenen öffentlichen Brunnen im Stadtbezirk Bonn</title>
-<updated>2024-05-08T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ippendorf#240816"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2017168"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen-Fraktion beantragt, alle öffentlichen Brunnen im Stadtbezirk Bonn – darunter am Friedensplatz, in Dransdorf, Ippendorf und am Münsterplatz – schnellstmöglich wieder in Betrieb zu nehmen. Die Verwaltung soll bis Sommer 2025 handeln oder Verzögerungen begründen. Die nötigen Mittel für Sanierungen sind bereitzustellen.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2016771#beratung-2024-04-09-Bezirksvertretung%20Bonn</id>
-<title>Bezirksvertretung Bonn: „zur Kenntnis genommen“ – 240506-01 ST Große Anfrage - Grüne-Bezirksfraktion: Lärmmessungen Ippendorfer Allee</title>
-<updated>2024-04-09T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ortsteil:ippendorf#240506-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2016771"/>
-<summary>Kenntnisnahme am 2024-04-09; Ergebnis laut OParl-Lite. Stand der Vorlage: beraten, ohne Entscheidung</summary>
 </entry>
 </feed>

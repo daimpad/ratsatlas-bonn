@@ -3,18 +3,26 @@
 <id>tag:allris-bonn,2026:feed/thema/digital</id>
 <title>Ratsatlas Bonn – Digitale Verwaltung</title>
 <subtitle>Neue Vorlagen und Beratungsergebnisse: Digitale Verwaltung (Zuordnung abgeleitet)</subtitle>
-<updated>2026-12-22T00:00:00Z</updated>
+<updated>2026-12-23T00:00:00Z</updated>
 <link rel="self" type="application/atom+xml" href="https://bonn.ratsatlas.de/data/export/bonn/dossiers/digital.xml"/>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/thema/digitale-verwaltung/"/>
 <author><name>Ratsatlas Bonn</name><uri>https://bonn.ratsatlas.de/</uri></author>
 <rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Bonn (OParl-API, CC0 1.0) und OParl-Lite Bonn von machdenstaat (Sitzungen und Ergebnisse, CC BY 4.0). Maßgeblich ist das Original.</rights>
+<entry>
+<id>https://www.bonn.sitzung-online.de/oparl/papers/2031075#vorlage</id>
+<title>Neue Vorlage 262407: Vertretung der Bundesstadt Bonn beim KDN-Dachverband kommunaler IT-Dienstleister</title>
+<updated>2026-12-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262407"/>
+<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031075"/>
+<summary>Beschlussvorlage · federführend: 10 Personal- und Organisationsamt · Stand: offen</summary>
+</entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2031058#vorlage</id>
 <title>Neue Vorlage 262399: Antrag der Grünen Ratsfraktion auf Erweiterung des mehrsprachigen Angebots auf der Webseite der Stadt Bonn</title>
 <updated>2026-12-22T00:00:00Z</updated>
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#262399"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2031058"/>
-<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen</summary>
+<summary>Antrag · federführend: 01-2 Ratsbüro · Stand: offen · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die Grünen Ratsfraktion beantragt, dass die Verwaltung prüft, ob Persisch (Farsi) und Kurdisch (Kurmandschi und Sorani) in das Übersetzungsangebot der städtischen Webseite aufgenommen werden. Die Ergebnisse sollen dem Ausschuss vorgestellt werden.</summary>
 </entry>
 <entry>
 <id>https://www.bonn.sitzung-online.de/oparl/papers/2030982#vorlage</id>
@@ -799,13 +807,5 @@
 <link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261563-01%20ST"/>
 <link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029331"/>
 <summary>Stellungnahme der Verwaltung · federführend: 10 Personal- und Organisationsamt · Stand: in Beratung · KI-Kurzfassung (abgeleitet, Einzelheiten können ungenau sein): Die BSW/SBI-Gruppe beantragt eine Überprüfung der organisatorischen Leistungsfähigkeit des Amtes für Soziales und Wohnen. Die Verwaltung hält eine solche Gesamtprüfung für nicht erforderlich und unwirtschaftlich. Sie verweist auf laufende Projekte in einzelnen Bereichen wie Schwerbehindertenangelegenheiten und Wohngeld.</summary>
-</entry>
-<entry>
-<id>https://www.bonn.sitzung-online.de/oparl/papers/2029331#beratung-2026-09-15-Ausschuss%20f%C3%BCr%20Soziales%2C%20Migration%2C%20Gesundheit%2C%20Wohnen%20und%20Senioren</id>
-<title>Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren: „zur Kenntnis genommen“ – 261563-01 ST Antrag der BSW/SBI-Gruppe: Überprüfung der organisatorischen Leistungsfähigkeit des Amtes für Soziales und Wohnen</title>
-<updated>2026-09-15T00:00:00Z</updated>
-<link rel="alternate" type="text/html" href="https://bonn.ratsatlas.de/?gebiet=ohne:2026#261563-01%20ST"/>
-<link rel="related" type="text/html" href="https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029331"/>
-<summary>Kenntnisnahme am 2026-09-15; Ergebnis laut OParl-Lite. Stand der Vorlage: in Beratung</summary>
 </entry>
 </feed>

@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "meta": {
   "ortsteil": "Endenich",
-  "count": 715,
+  "count": 716,
   "sources": [
    {
     "name": "oparl-bonn",
@@ -43,6 +43,78 @@
   "note": "Einreichende (originators), fachliche Zuständigkeit (responsibility.kind = 'fachlich') und Ortsbezüge der Stufe B bzw. 'vererbt' (locations.stage, method, confidence, evidence) sind abgeleitet; ebenso Stand, Themen, Parteien und die gekennzeichneten KI-Kurzfassungen. Titel geschützter Drucksachen erscheinen ohne Hausnummer, alle Titel ohne Flurstücksnummer. Die übrigen Felder stammen aus den Quellen. Ergebnisse der Prüfungen von Hand: Dialog „Über“, „Wie verlässlich sind die Angaben?“."
  },
  "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.072251,
+     50.735946
+    ]
+   },
+   "properties": {
+    "reference": "240553-07",
+    "name": "Erstmalige Herstellung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung ohne gesonderte Radverkehrsanlagen",
+    "paper_type": "Beschlussvorlage",
+    "date": "2026-12-23",
+    "amt": "66 Tiefbauamt",
+    "place": "Am Propsthof",
+    "level": "strasse",
+    "ortsteil": "Endenich",
+    "stage": "B",
+    "method": "strasse+kreuzung",
+    "confidence": "mittel",
+    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029978"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.064,
+     50.735647
+    ]
+   },
+   "properties": {
+    "reference": "240553-07",
+    "name": "Erstmalige Herstellung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung ohne gesonderte Radverkehrsanlagen",
+    "paper_type": "Beschlussvorlage",
+    "date": "2026-12-23",
+    "amt": "66 Tiefbauamt",
+    "place": "Kolpingstraße",
+    "level": "strasse",
+    "ortsteil": "Endenich",
+    "stage": "B",
+    "method": "strasse",
+    "confidence": "mittel",
+    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029978"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.06871,
+     50.737339
+    ]
+   },
+   "properties": {
+    "reference": "240553-07",
+    "name": "Erstmalige Herstellung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung ohne gesonderte Radverkehrsanlagen",
+    "paper_type": "Beschlussvorlage",
+    "date": "2026-12-23",
+    "amt": "66 Tiefbauamt",
+    "place": "Siemensstraße",
+    "level": "strasse",
+    "ortsteil": "Endenich",
+    "stage": "B",
+    "method": "strasse+kreuzung",
+    "confidence": "mittel",
+    "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029978"
+   }
+  },
   {
    "type": "Feature",
    "geometry": {

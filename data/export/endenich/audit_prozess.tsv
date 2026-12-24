@@ -1,4 +1,9 @@
 drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruefvermerk
+240553-07	initiierung	Beschlussvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029978	ungeprüft
+240553-07	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
+240553-07	veroeffentlichung	Datum der Vorlage	belegt	2026-12-23		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029978	ungeprüft
+240553-07	beratung	Ausschuss für Mobilität und Verkehr (Empfehlung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029978	ungeprüft
+240553-07	entscheidung	Bezirksvertretung Bonn (Entscheidung)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2029978	ungeprüft
 262390	initiierung	Große Anfrage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2031040	ungeprüft
 262390	veroeffentlichung	Datum der Vorlage	belegt	2026-12-18		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2031040	ungeprüft
 262390	beratung	Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2031040	ungeprüft
@@ -1194,6 +1199,7 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 240553	folgevorlage	Beschlussvorlage	belegt	2024-07-22		oparl-bonn	240553-03	ungeprüft
 240553	folgevorlage	Stellungnahme der Verwaltung	belegt	2024-11-26		oparl-bonn	240553-04 ST	ungeprüft
 240553	folgevorlage	Stellungnahme der Verwaltung	belegt	2025-01-14		oparl-bonn	240553-05 ST	ungeprüft
+240553	folgevorlage	Beschlussvorlage	belegt	2026-12-23		oparl-bonn	240553-07	ungeprüft
 240553	vollzug	Umsetzung durch die Verwaltung	unklar				Ob und wann der Beschluss umgesetzt ist, steht in der Beschlusskontrolle; dafür gibt es keine öffentliche Schnittstelle.	ungeprüft
 240728	initiierung	Informationsbrief	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2017020	ungeprüft
 240728	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft

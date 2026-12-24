@@ -1,4 +1,7 @@
 drucksache	zeitdimension	wert	quelle	status	bemerkung
+240553-07	datum_vorlage	2026-12-23	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
+240553-07	beratung: Ausschuss für Mobilität und Verkehr (Empfehlung)			unklar	Beratung ohne verknüpfte Sitzung
+240553-07	beratung: Bezirksvertretung Bonn (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
 262390	datum_vorlage	2026-12-18	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 262390	beratung: Ausschuss für Umwelt, Klima und Lokale Agenda (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 262390	beratung: Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
@@ -728,6 +731,7 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 240553	folgevorlage: 240553-03	2024-07-22	oparl-bonn	belegt	Beschlussvorlage
 240553	folgevorlage: 240553-04 ST	2024-11-26	oparl-bonn	belegt	Stellungnahme der Verwaltung
 240553	folgevorlage: 240553-05 ST	2025-01-14	oparl-bonn	belegt	Stellungnahme der Verwaltung
+240553	folgevorlage: 240553-07	2026-12-23	oparl-bonn	belegt	Beschlussvorlage
 240728	datum_vorlage	2024-04-24	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 240728	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
 240728	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung

@@ -1,7 +1,7 @@
 {
  "meta": {
   "ortsteil": "Endenich",
-  "count": 715,
+  "count": 716,
   "sources": [
    {
     "name": "oparl-bonn",
@@ -42,6 +42,191 @@
   "note": "Einreichende (originators), fachliche Zuständigkeit (responsibility.kind = 'fachlich') und Ortsbezüge der Stufe B bzw. 'vererbt' (locations.stage, method, confidence, evidence) sind abgeleitet; ebenso Stand, Themen, Parteien und die gekennzeichneten KI-Kurzfassungen. Titel geschützter Drucksachen erscheinen ohne Hausnummer, alle Titel ohne Flurstücksnummer. Die übrigen Felder stammen aus den Quellen. Ergebnisse der Prüfungen von Hand: Dialog „Über“, „Wie verlässlich sind die Angaben?“."
  },
  "papers": [
+  {
+   "reference": "240553-07",
+   "name": "Erstmalige Herstellung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung ohne gesonderte Radverkehrsanlagen",
+   "paper_type": "Beschlussvorlage",
+   "date": "2026-12-23",
+   "amt": "66 Tiefbauamt",
+   "web": "https://www.bonn.sitzung-online.de/public/VO020?VOLFDNR=2029978",
+   "main_file": "https://www.bonn.sitzung-online.de/public/doc?DOCTYP=130&DOLFDNR=3237211&OTYP=41",
+   "responsibility": [
+    {
+     "kind": "federfuehrend",
+     "method": "underDirectionOf",
+     "evidence": null,
+     "derived": 0,
+     "label": "66 Tiefbauamt",
+     "name": "66 Tiefbauamt"
+    }
+   ],
+   "originators": [
+    {
+     "actor": "Verwaltung",
+     "actor_type": "Verwaltung",
+     "organization_id": "https://www.bonn.sitzung-online.de/oparl/organizations/at/35",
+     "method": "paper_type",
+     "evidence": "Beschlussvorlage",
+     "derived": 1
+    }
+   ],
+   "process": [
+    {
+     "position": 0,
+     "role": "Empfehlung",
+     "authoritative": 0,
+     "meeting_id": null,
+     "gremium": "Ausschuss für Mobilität und Verkehr",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    },
+    {
+     "position": 1,
+     "role": "Entscheidung",
+     "authoritative": 1,
+     "meeting_id": null,
+     "gremium": "Bezirksvertretung Bonn",
+     "meeting": null,
+     "start_date": null,
+     "cancelled": null,
+     "number": null,
+     "result": null,
+     "public": null,
+     "status": "offen"
+    }
+   ],
+   "superordinated": [
+    {
+     "reference": "240553",
+     "paper_type": "Beschlussvorlage",
+     "name": "Umgestaltung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung",
+     "date": "2024-04-25"
+    }
+   ],
+   "subordinated": [],
+   "locations": [
+    {
+     "level": "strasse",
+     "name": "Am Propsthof",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.072251,
+     "lat": 50.735946,
+     "stage": "B",
+     "method": "strasse+kreuzung",
+     "confidence": "mittel",
+     "evidence": "Am Propsthof",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029978",
+     "source": "osm"
+    },
+    {
+     "level": "strasse",
+     "name": "Kolpingstraße",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.064,
+     "lat": 50.735647,
+     "stage": "B",
+     "method": "strasse",
+     "confidence": "mittel",
+     "evidence": "Kolpingstraße",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029978",
+     "source": "osm"
+    },
+    {
+     "level": "strasse",
+     "name": "Siemensstraße",
+     "ortsteil": "Endenich",
+     "stadtbezirk": "Bonn",
+     "lon": 7.06871,
+     "lat": 50.737339,
+     "stage": "B",
+     "method": "strasse+kreuzung",
+     "confidence": "mittel",
+     "evidence": "Siemensstraße",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029978",
+     "source": "osm"
+    }
+   ],
+   "plans": [],
+   "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029978",
+   "stand": "offen",
+   "themes": [
+    {
+     "theme": "verkehr",
+     "method": "amt",
+     "evidence": "66 Tiefbauamt",
+     "confidence": "mittel"
+    }
+   ],
+   "parties": [
+    "Verwaltung"
+   ],
+   "steps": [
+    {
+     "typ": "initiierung",
+     "label": "Beschlussvorlage",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029978",
+     "actors": [
+      "Verwaltung"
+     ],
+     "actors_status": "abgeleitet"
+    },
+    {
+     "typ": "vorbereitung",
+     "label": "Verwaltungsinterne Vorbereitung",
+     "status": "nicht_öffentlich",
+     "note": "vorbereitung"
+    },
+    {
+     "typ": "veroeffentlichung",
+     "label": "Datum der Vorlage",
+     "status": "belegt",
+     "date": "2026-12-23",
+     "source": "oparl-bonn",
+     "source_object": "https://www.bonn.sitzung-online.de/oparl/papers/2029978",
+     "note": "datum"
+    },
+    {
+     "typ": "beratung",
+     "label": "Ausschuss für Mobilität und Verkehr",
+     "role": "Empfehlung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    },
+    {
+     "typ": "entscheidung",
+     "label": "Bezirksvertretung Bonn",
+     "role": "Entscheidung",
+     "status": "belegt",
+     "source": "oparl-bonn",
+     "date_status": "unklar",
+     "stand": "offen",
+     "note": "ohne_sitzung"
+    }
+   ],
+   "soll": {
+    "verfahren": "beschlussvorlage",
+    "sicherheit": "mittel",
+    "grund": "die Bezirksvertretung entscheidet selbst",
+    "passung": "passt",
+    "ist": [
+     "aus",
+     "bv"
+    ],
+    "abweichung": []
+   }
+  },
   {
    "reference": "262390",
    "name": "Große Anfrage der Grünen-Fraktion: Sachstand Hochwasserschutz",
@@ -42562,6 +42747,12 @@
      "paper_type": "Stellungnahme der Verwaltung",
      "name": "Umgestaltung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung",
      "date": "2025-01-14"
+    },
+    {
+     "reference": "240553-07",
+     "paper_type": "Beschlussvorlage",
+     "name": "Erstmalige Herstellung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung ohne gesonderte Radverkehrsanlagen",
+     "date": "2026-12-23"
     }
    ],
    "locations": [
@@ -42721,6 +42912,15 @@
      "source": "oparl-bonn",
      "reference": "240553-05 ST",
      "title": "Umgestaltung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung"
+    },
+    {
+     "typ": "folgevorlage",
+     "label": "Beschlussvorlage",
+     "status": "belegt",
+     "date": "2026-12-23",
+     "source": "oparl-bonn",
+     "reference": "240553-07",
+     "title": "Erstmalige Herstellung der Siemensstraße zwischen Kolpingstraße und Am Propsthof - Vorplanung ohne gesonderte Radverkehrsanlagen"
     },
     {
      "typ": "vollzug",
