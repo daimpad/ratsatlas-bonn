@@ -53,5 +53,5 @@ Entscheidungen des Auftraggebers 10.11.2026: Suche vorbefüllt nur, wenn geprüf
 
 ## Offen
 
-- Lücken bei bonn.biz: Rat 2023 und 2024 nur zum Teil. Der tägliche Lauf fragt Sitzungen des letzten Jahres erneut ab; ältere nur mit `--alle`.
+- Lücken bei bonn.biz: Rat 2023 und 2024 nur zum Teil. Der tägliche Lauf fragt Sitzungen des letzten Jahres erneut ab; ältere, wenn die Quelle insgesamt mehr Aufzeichnungen nennt als der Zwischenspeicher (`transcriptStats.meetingsMatched`, seit 24.12.2026; vorher nur mit `--alle`, dadurch fehlten vier nachträglich zugeordnete Ratssitzungen: 18.12.2023, 12.12. und 16.12.2024, 07.07.2025).
 - Bezirksvertretungen, sobald bonn.biz sie aufnimmt: Erweiterung in `gremium_mit_aufzeichnung`.
