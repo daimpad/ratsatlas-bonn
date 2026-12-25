@@ -12895,12 +12895,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242345-03 AA	verortet	Hauptteil	volltext_strasse	Martin-Luther-Allee	Friesdorf	mittel	1
 242345-06	kein Ort						
 242345-07 ST	kein Ort						
-242345-08 ST	verortet	Hauptteil	volltext_strasse	Am Südfriedhof	Dottendorf	niedrig	1
-242345-08 ST	verortet	Hauptteil	volltext_strasse	Am Südfriedhof	Friesdorf	mittel	1
-242345-08 ST	verortet	Hauptteil	volltext_strasse	Hochkreuzallee	Friesdorf	mittel	2
-242345-08 ST	verortet	Hauptteil	volltext_strasse	Rüdesheimer Straße	Friesdorf	mittel	2
-242345-08 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Annaberger Straße	Friesdorf	mittel	3
-242345-08 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Kleinefeldsweg	Friesdorf	mittel	1
 252354	kein Ort						
 252355	kein Ort						
 252356	kein Ort						
@@ -15022,6 +15016,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260358-01 ST	kein Ort						
 260358-02 AA	kein Ort						
 260358-03 AA	kein Ort						
+260358-06 ST	verortet	Hauptteil	volltext_ortsteil_name	Ramersdorf	Ramersdorf	mittel	1
 260359	kein Ort						
 260362	nur in Anlagen genannt, nicht verortet						
 260362-01 AA	kein Ort						
@@ -16076,7 +16071,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261243	verortet	Hauptteil	volltext_strasse	Herbert-Wehner-Platz	Hochkreuz	niedrig	1
 261244	kein Ort						
 261245	kein Ort						
-261247	Titel ohne gemeinsamen Ort, nicht verortet						
 261250	kein Ort						
 261251	verortet	Hauptteil	volltext_ortsteil_adjektiv	Mehlem	Mehlem	mittel	1
 261252	kein Ort						
@@ -16107,6 +16101,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261269	kein Ort						
 261269-01 ST	kein Ort						
 261270	Titel ohne gemeinsamen Ort, nicht verortet						
+261272	nur in Anlagen genannt, nicht verortet						
+261276	Titel ohne gemeinsamen Ort, nicht verortet						
 261278	Titel ohne gemeinsamen Ort, nicht verortet						
 261281	verortet	Hauptteil	volltext_ortsteil_name	Friesdorf	Friesdorf	mittel	1
 261281	verortet	Hauptteil	volltext_ortsteil_name	Rüngsdorf	Rüngsdorf	mittel	1
@@ -16354,7 +16350,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261524	Titel ohne gemeinsamen Ort, nicht verortet						
 261525	kein Ort						
 261525-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	mittel	1
-261525-02 ST	kein Ort						
 261526	kein Ort						
 261528	kein Ort						
 261528-03 ST	kein Ort						
@@ -16628,8 +16623,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261791-03 AA	verortet	Hauptteil	volltext_stadtbezirk_adjektiv	Bad Godesberg		niedrig	1
 261791-04 AA	verortet	Hauptteil	volltext_stadtbezirk_name	Bad Godesberg		mittel	1
 261791-05 AA	kein Ort						
-261792	verortet	Hauptteil	volltext_strasse	Römerstraße	Bonn-Castell	mittel	1
-261792	verortet	Hauptteil	volltext_strasse	Römerstraße	Graurheindorf	mittel	1
 261792-01 ST	verortet	Hauptteil	volltext_strasse	Niederkasseler Straße	Geislar	mittel	1
 261792-01 ST	verortet	Hauptteil	volltext_strasse	Niederkasseler Straße	Schwarzrheindorf / Vilich-Rheindorf	mittel	1
 261792-01 ST	verortet	Hauptteil	volltext_strasse	Römerstraße	Bonn-Castell	mittel	1
@@ -16944,6 +16937,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262122	kein Ort						
 262126	kein Ort						
 262127	Titel ohne gemeinsamen Ort, nicht verortet						
+262128	kein Ort						
 262129	verortet	Hauptteil	volltext_strasse+kreuzung	Joseph-Schumpeter-Allee	Oberkassel	mittel	1
 262129	verortet	Hauptteil	volltext_strasse+kreuzung	Joseph-Schumpeter-Allee	Ramersdorf	mittel	1
 262129	verortet	Hauptteil	volltext_strasse+kreuzung	Landgrabenweg	Ramersdorf	mittel	2
@@ -17049,6 +17043,9 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 262249	kein Ort						
 262250	Titel ohne gemeinsamen Ort, nicht verortet						
 262251	kein Ort						
+262251-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Geislar	Geislar	niedrig	1
+262251-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Graurheindorf	Graurheindorf	niedrig	1
+262251-01 ST	verortet	Hauptteil	volltext_strasse+ortsteil	Hohe Straße	Tannenbusch	niedrig	1
 262252	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Holtorf	niedrig	1
 262252	verortet	Hauptteil	volltext_strasse	Oberkasseler Straße	Ramersdorf	niedrig	1
 262253	kein Ort						

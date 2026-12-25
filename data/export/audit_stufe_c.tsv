@@ -685,7 +685,6 @@ drucksache	befund	aktion	methode	ort	ortsteil	konfidenz	modell
 261516-02 ST	geändert	bestätigt	volltext_strasse	Friedrichstraße	Bonn-Zentrum	mittel	mistral-large-latest
 261516-02 ST	geändert	bestätigt	volltext_strasse	Thomas-Mann-Straße	Bonn-Zentrum	mittel	mistral-large-latest
 261519-01 ST	keine Änderung						mistral-large-latest
-261525-02 ST	keine Änderung						mistral-large-latest
 261528-03 ST	keine Änderung						mistral-large-latest
 261529-05 ST	geändert	herabgestuft	volltext_strasse+ortsteil	Siemensstraße	Endenich	niedrig	mistral-large-latest
 261529-05 ST	geändert	bestätigt	volltext_strasse+ortsteil	Kolpingstraße	Endenich	mittel	mistral-large-latest
@@ -823,8 +822,6 @@ drucksache	befund	aktion	methode	ort	ortsteil	konfidenz	modell
 261790	keine Änderung						mistral-large-latest
 261791	keine Änderung						mistral-large-latest
 261791-01 ST	geändert	neu	llm_objekt	Stadthalle Bad Godesberg	Alt-Godesberg	niedrig	mistral-large-latest
-261792	geändert	herabgestuft	volltext_strasse	Römerstraße	Graurheindorf	niedrig	mistral-large-latest
-261792	geändert	herabgestuft	volltext_strasse	Römerstraße	Bonn-Castell	niedrig	mistral-large-latest
 261792-01 ST	geändert	bestätigt	volltext_strasse	Niederkasseler Straße	Schwarzrheindorf / Vilich-Rheindorf	mittel	mistral-large-latest
 261792-01 ST	geändert	bestätigt	volltext_strasse	Niederkasseler Straße	Geislar	mittel	mistral-large-latest
 261792-01 ST	geändert	neu	llm_objekt	Römerbad	Bonn-Castell	niedrig	mistral-large-latest
