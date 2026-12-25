@@ -9158,7 +9158,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 231117	verortet	Hauptteil	volltext_strasse	Clemens-August-Platz	Poppelsdorf	niedrig	2
 231117	verortet	Hauptteil	volltext_strasse	Poppelsdorfer Allee	Südstadt	niedrig	1
 231117	verortet	Hauptteil	volltext_strasse	Poppelsdorfer Allee	Weststadt	niedrig	1
-231123	Liste (16 Ortsteile), nicht verortet	Hauptteil					
 231124	kein Ort						
 231128	kein Ort						
 231130	nur in Anlagen genannt, nicht verortet						
@@ -11411,7 +11410,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240865-02	verortet	Hauptteil	volltext_strasse+kreuzung	Wesselheideweg	Duisdorf	mittel	1
 240867	kein Ort						
 240870	kein Ort						
-240870-01 ST	kein Ort						
 240872	kein Ort						
 240874	kein Ort						
 240874-01 ST	kein Ort						
@@ -12895,6 +12893,12 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242345-03 AA	verortet	Hauptteil	volltext_strasse	Martin-Luther-Allee	Friesdorf	mittel	1
 242345-06	kein Ort						
 242345-07 ST	kein Ort						
+242345-08 ST	verortet	Hauptteil	volltext_strasse	Am Südfriedhof	Dottendorf	niedrig	1
+242345-08 ST	verortet	Hauptteil	volltext_strasse	Am Südfriedhof	Friesdorf	mittel	1
+242345-08 ST	verortet	Hauptteil	volltext_strasse	Hochkreuzallee	Friesdorf	mittel	2
+242345-08 ST	verortet	Hauptteil	volltext_strasse	Rüdesheimer Straße	Friesdorf	mittel	2
+242345-08 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Annaberger Straße	Friesdorf	mittel	3
+242345-08 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Kleinefeldsweg	Friesdorf	mittel	1
 252354	kein Ort						
 252355	kein Ort						
 252356	kein Ort						
@@ -14956,7 +14960,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260302	Titel ohne gemeinsamen Ort, nicht verortet						
 260303	kein Ort						
 260305	kein Ort						
-260305-01 ST	kein Ort						
 260306	kein Ort						
 260307	kein Ort						
 260308	verortet	Hauptteil	volltext_stadtbezirk_name	Beuel		mittel	1
@@ -15828,7 +15831,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261067	kein Ort						
 261068	Titel ohne gemeinsamen Ort, nicht verortet						
 261068-01 ST	Titel ohne gemeinsamen Ort, nicht verortet						
-261071	kein Ort						
 261072	kein Ort						
 261073	Titel ohne gemeinsamen Ort, nicht verortet						
 261073-01 ST	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -16071,6 +16073,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261243	verortet	Hauptteil	volltext_strasse	Herbert-Wehner-Platz	Hochkreuz	niedrig	1
 261244	kein Ort						
 261245	kein Ort						
+261247	Titel ohne gemeinsamen Ort, nicht verortet						
 261250	kein Ort						
 261251	verortet	Hauptteil	volltext_ortsteil_adjektiv	Mehlem	Mehlem	mittel	1
 261252	kein Ort						
@@ -16350,6 +16353,7 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261524	Titel ohne gemeinsamen Ort, nicht verortet						
 261525	kein Ort						
 261525-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	mittel	1
+261525-02 ST	kein Ort						
 261526	kein Ort						
 261528	kein Ort						
 261528-03 ST	kein Ort						
@@ -16623,6 +16627,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261791-03 AA	verortet	Hauptteil	volltext_stadtbezirk_adjektiv	Bad Godesberg		niedrig	1
 261791-04 AA	verortet	Hauptteil	volltext_stadtbezirk_name	Bad Godesberg		mittel	1
 261791-05 AA	kein Ort						
+261792	verortet	Hauptteil	volltext_strasse	Römerstraße	Bonn-Castell	mittel	1
+261792	verortet	Hauptteil	volltext_strasse	Römerstraße	Graurheindorf	mittel	1
 261792-01 ST	verortet	Hauptteil	volltext_strasse	Niederkasseler Straße	Geislar	mittel	1
 261792-01 ST	verortet	Hauptteil	volltext_strasse	Niederkasseler Straße	Schwarzrheindorf / Vilich-Rheindorf	mittel	1
 261792-01 ST	verortet	Hauptteil	volltext_strasse	Römerstraße	Bonn-Castell	mittel	1

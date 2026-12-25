@@ -102,10 +102,6 @@ drucksache	zeitdimension	wert	quelle	status	bemerkung
 261263	beratung: Ausschuss für Planen, Bauen und Denkmalschutz (Empfehlung)	2026-09-29	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261263	beratung: Hauptausschuss (Empfehlung)	2026-11-05	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
 261263	beratung: Rat (Entscheidung)	2026-11-16	oparl-lite	abgeleitet	Sitzung des Gremiums an diesem Tag in der OParl-API der Stadt
-261146	datum_vorlage	2026-06-09	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
-261146	beratung: Rat (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
-261146	beratung: Bezirksvertretung Bonn (Kenntnisnahme)			unklar	Beratung ohne verknüpfte Sitzung
-261146	folgevorlage: 261146-01 ST	2026-06-24	oparl-bonn	belegt	Stellungnahme der Verwaltung
 221976-01	datum_vorlage	2026-06-08	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
 221976-01	beratung: Bezirksvertretung Bonn (Entscheidung)			unklar	Beratung ohne verknüpfte Sitzung
 261100	datum_vorlage	2026-06-08	oparl-bonn	belegt	Bedeutung des Datums nicht dokumentiert
