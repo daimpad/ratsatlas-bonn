@@ -173,6 +173,11 @@ drucksache	schritt	bezeichnung	status	datum	datum_status	quelle	fundstelle	pruef
 261263	beratung	Hauptausschuss (Empfehlung)	belegt	2026-11-05	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2028209	ungeprüft
 261263	entscheidung	Rat (Entscheidung)	belegt	2026-11-16	abgeleitet	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2028209	ungeprüft
 261263	vollzug	Umsetzung durch die Verwaltung	unklar				Ob und wann der Beschluss umgesetzt ist, steht in der Beschlusskontrolle; dafür gibt es keine öffentliche Schnittstelle.	ungeprüft
+261146	initiierung	Kleine Anfrage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2027944	ungeprüft
+261146	veroeffentlichung	Datum der Vorlage	belegt	2026-06-09		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2027944	ungeprüft
+261146	beratung	Rat (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2027944	ungeprüft
+261146	beratung	Bezirksvertretung Bonn (Kenntnisnahme)	belegt		unklar	oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2027944	ungeprüft
+261146	folgevorlage	Stellungnahme der Verwaltung	belegt	2026-06-24		oparl-bonn	261146-01 ST	ungeprüft
 221976-01	initiierung	Beschlussvorlage	belegt			oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2027753	ungeprüft
 221976-01	vorbereitung	Verwaltungsinterne Vorbereitung	nicht_öffentlich				Erarbeitung, Mitzeichnung und Freigabe der Vorlage in der Verwaltung sind von außen nicht einsehbar.	ungeprüft
 221976-01	veroeffentlichung	Datum der Vorlage	belegt	2026-06-08		oparl-bonn	https://www.bonn.sitzung-online.de/oparl/papers/2027753	ungeprüft
