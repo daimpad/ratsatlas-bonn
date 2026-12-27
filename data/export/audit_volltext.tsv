@@ -12675,6 +12675,8 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242128	Titel ohne gemeinsamen Ort, nicht verortet						
 242129	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 242130	kein Ort						
+242130-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Ippendorf	Ippendorf	niedrig	1
+242130-01 ST	verortet	Hauptteil	volltext_ortsteil_name	Venusberg	Venusberg	niedrig	1
 242131	kein Ort						
 242132	kein Ort						
 242133	kein Ort						
