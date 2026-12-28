@@ -1,5 +1,5 @@
 {
- "abruf": "2026-12-21T06:53:33+00:00",
+ "abruf": "2026-12-28T06:56:58+00:00",
  "dateien": [
   {
    "rolle": "seite",
@@ -7,15 +7,7 @@
    "datei": "dataset.html",
    "bytes": 44361,
    "typ": "text/html; charset=utf-8",
-   "sha256": "b5536b79759fe0f02d8811a5b726ad9a433aad98cdbaed25ecfa06deaaf5ceb7"
-  },
-  {
-   "rolle": "seite",
-   "url": "https://opendata.bonn.de/search/type/dataset",
-   "datei": "dataset.html",
-   "bytes": 44361,
-   "typ": "text/html; charset=utf-8",
-   "sha256": "b5536b79759fe0f02d8811a5b726ad9a433aad98cdbaed25ecfa06deaaf5ceb7"
+   "sha256": "01cae7cc852bddc2e0130f1e2858f7b52878f934d6dd8a01df64c9657d6c9dbd"
   }
  ],
  "fehler": [
@@ -30,6 +22,10 @@
   {
    "url": "https://wahlen.bonn.de/wahlen/KW2025/05314000/praesentation/opendata.html",
    "fehler": "https://wahlen.bonn.de/wahlen/KW2025/05314000/praesentation/opendata.html: <urlopen error [Errno 110] Connection timed out>"
+  },
+  {
+   "url": "https://opendata.bonn.de/dataset/3af508a5-4016-4c8d-9828-c84f0630efa1",
+   "fehler": "https://opendata.bonn.de/dataset/3af508a5-4016-4c8d-9828-c84f0630efa1: <urlopen error [Errno 104] Connection reset by peer>"
   }
  ]
 }
