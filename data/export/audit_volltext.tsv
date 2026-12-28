@@ -10095,7 +10095,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 232011	verortet	Hauptteil	volltext_strasse+ortsteil	Auf dem Hügel	Endenich	mittel	2
 232011	verortet	Hauptteil	volltext_strasse+ortsteil	Siemensstraße	Endenich	mittel	2
 232011-01 ST	kein Ort						
-232012	kein Ort						
 232012-01 ST	kein Ort						
 232012-02 ST	verortet	Hauptteil	volltext_strasse	An der Elisabethkirche	Südstadt	niedrig	1
 232012-02 ST	verortet	Hauptteil	volltext_strasse	Kaiserstraße	Gronau	niedrig	1
@@ -10277,7 +10276,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 232211-09 ST	kein Ort						
 232211-10 ST	kein Ort						
 232212	kein Ort						
-232212-01 ST	kein Ort						
 232214	Titel ohne gemeinsamen Ort, nicht verortet						
 232218	kein Ort						
 232219	Titel ohne gemeinsamen Ort, nicht verortet						
@@ -15718,7 +15716,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Argelanderstraße	Südstadt	niedrig	1
 260970-01 ST	verortet	Hauptteil	volltext_strasse+kreuzung	Ermekeilstraße	Südstadt	niedrig	1
 260971	kein Ort						
-260971-01 ST	kein Ort						
 260972	nur in Anlagen genannt, nicht verortet						
 260974	Titel ohne gemeinsamen Ort, nicht verortet						
 260976	kein Ort						
@@ -15939,7 +15936,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 261154-03	Liste (25 Ortsteile), nicht verortet	Hauptteil					
 261155	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 261156	kein Ort						
-261158	Liste (9 Ortsteile), nicht verortet	Hauptteil					
 261159	verortet	Hauptteil	volltext_strasse	Europaring	Duisdorf	niedrig	1
 261161	Titel ohne gemeinsamen Ort, nicht verortet						
 261162	verortet	Hauptteil	volltext_ortsteil_name	Pützchen/Bechlinghoven	Pützchen/Bechlinghoven	mittel	1
