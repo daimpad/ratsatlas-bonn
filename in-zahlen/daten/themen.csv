@@ -1,18 +1,18 @@
 # Ratsatlas Bonn: Vorlagen in 12 Monaten nach allgemeiner Themenzuordnung der Karte (abgeleitet)
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-30
-# Zitieren: Ratsatlas Bonn, Datenstand 30.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2026-12-31
+# Zitieren: Ratsatlas Bonn, Datenstand 31.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-themen,Verkehr und Mobilität,Anzahl,1083,2025-12-31,2026-12-30
-themen,Bauen und Stadtentwicklung,Anzahl,670,2025-12-31,2026-12-30
-themen,Wirtschaft und Finanzen,Anzahl,623,2025-12-31,2026-12-30
-themen,"Umwelt, Grün und Klima",Anzahl,522,2025-12-31,2026-12-30
-themen,"Beteiligung, Integration und Internationales",Anzahl,480,2025-12-31,2026-12-30
-themen,Kultur und Sport,Anzahl,387,2025-12-31,2026-12-30
-themen,"Soziales, Wohnen und Gesundheit",Anzahl,307,2025-12-31,2026-12-30
-themen,Schule und Bildung,Anzahl,218,2025-12-31,2026-12-30
-themen,"Kinder, Jugend und Familie",Anzahl,194,2025-12-31,2026-12-30
-themen,Sicherheit und Ordnung,Anzahl,180,2025-12-31,2026-12-30
-themen,ohne Thema,Anzahl,644,2025-12-31,2026-12-30
-themen,mehr als ein Thema,Anzahl,1073,2025-12-31,2026-12-30
+themen,Verkehr und Mobilität,Anzahl,1083,2026-01-01,2026-12-31
+themen,Bauen und Stadtentwicklung,Anzahl,670,2026-01-01,2026-12-31
+themen,Wirtschaft und Finanzen,Anzahl,624,2026-01-01,2026-12-31
+themen,"Umwelt, Grün und Klima",Anzahl,522,2026-01-01,2026-12-31
+themen,"Beteiligung, Integration und Internationales",Anzahl,480,2026-01-01,2026-12-31
+themen,Kultur und Sport,Anzahl,387,2026-01-01,2026-12-31
+themen,"Soziales, Wohnen und Gesundheit",Anzahl,307,2026-01-01,2026-12-31
+themen,Schule und Bildung,Anzahl,218,2026-01-01,2026-12-31
+themen,"Kinder, Jugend und Familie",Anzahl,194,2026-01-01,2026-12-31
+themen,Sicherheit und Ordnung,Anzahl,179,2026-01-01,2026-12-31
+themen,ohne Thema,Anzahl,643,2026-01-01,2026-12-31
+themen,mehr als ein Thema,Anzahl,1073,2026-01-01,2026-12-31
