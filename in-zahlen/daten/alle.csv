@@ -1,8 +1,8 @@
 # Ratsatlas Bonn: Ratsgeschehen in Zahlen, alle Zahlen der Seite
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/
 # Lizenz: je Kennzahl wie in der Einzeldatei; CC BY 4.0 (OParl-Lite Bonn, machdenstaat: Ergebnisse und Sitzungstage) für „entscheidungen“, ODbL 1.0 (© OpenStreetMap-Mitwirkende: Ortsbezüge teils aus OSM); übrige Angaben CC0 1.0 (Stadt Bonn) für „gebiete“ und „orte“, sonst CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2026-12-31
-# Zitieren: Ratsatlas Bonn, Datenstand 31.12.2026. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2027-01-01
+# Zitieren: Ratsatlas Bonn, Datenversion 2027.01.01. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
 sitzungen,"Ausschuss für Wissenschaft, Europa und Internationales",2027-01-19 18:00,1,2027-01-19,2027-01-19
 sitzungen,"Ausschuss für Finanzen, Beteiligungen und Vergabe",2027-01-20 18:00,1,2027-01-20,2027-01-20
@@ -33,9 +33,10 @@ sitzungen,Bezirksvertretung Beuel,2027-02-24 17:00,1,2027-02-24,2027-02-24
 sitzungen,"Ausschuss für Wissenschaft, Europa und Internationales",2027-02-24 18:00,1,2027-02-24,2027-02-24
 sitzungen,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",2027-02-25 18:00,1,2027-02-25,2027-02-25
 sitzungen,Schulausschuss,2027-02-25 18:00,1,2027-02-25,2027-02-25
-vorlagen,alle Vorlagen,Anzahl,4003,2026-01-01,2026-12-31
-vorlagen,neue Vorgänge,Anzahl,2054,2026-01-01,2026-12-31
-vorlagen,Folgevorlagen,Anzahl,1949,2026-01-01,2026-12-31
+sitzungen,Beirat Kinder- und Jugendbeteiligung,2027-02-26 16:00,1,2027-02-26,2027-02-26
+vorlagen,alle Vorlagen,Anzahl,4004,2026-01-02,2027-01-01
+vorlagen,neue Vorgänge,Anzahl,2055,2026-01-02,2027-01-01
+vorlagen,Folgevorlagen,Anzahl,1949,2026-01-02,2027-01-01
 monate,2019-10,Anzahl,484,2019-10-01,
 monate,2019-11,Anzahl,446,2019-11-01,
 monate,2019-12,Anzahl,186,2019-12-01,
@@ -76,16 +77,16 @@ monate,2022-10,Anzahl,343,2022-10-01,
 monate,2022-11,Anzahl,301,2022-11-01,
 monate,2022-12,Anzahl,160,2022-12-01,
 monate,2023-01,Anzahl,420,2023-01-01,
-monate,2023-02,Anzahl,308,2023-02-01,
+monate,2023-02,Anzahl,307,2023-02-01,
 monate,2023-03,Anzahl,464,2023-03-01,
 monate,2023-04,Anzahl,339,2023-04-01,
-monate,2023-05,Anzahl,322,2023-05-01,
+monate,2023-05,Anzahl,321,2023-05-01,
 monate,2023-06,Anzahl,151,2023-06-01,
 monate,2023-07,Anzahl,284,2023-07-01,
 monate,2023-08,Anzahl,380,2023-08-01,
 monate,2023-09,Anzahl,214,2023-09-01,
 monate,2023-10,Anzahl,422,2023-10-01,
-monate,2023-11,Anzahl,358,2023-11-01,
+monate,2023-11,Anzahl,359,2023-11-01,
 monate,2023-12,Anzahl,166,2023-12-01,
 monate,2024-01,Anzahl,273,2024-01-01,
 monate,2024-02,Anzahl,334,2024-02-01,
@@ -97,13 +98,13 @@ monate,2024-07,Anzahl,200,2024-07-01,
 monate,2024-08,Anzahl,366,2024-08-01,
 monate,2024-09,Anzahl,263,2024-09-01,
 monate,2024-10,Anzahl,385,2024-10-01,
-monate,2024-11,Anzahl,375,2024-11-01,
+monate,2024-11,Anzahl,377,2024-11-01,
 monate,2024-12,Anzahl,191,2024-12-01,
 monate,2025-01,Anzahl,381,2025-01-01,
 monate,2025-02,Anzahl,275,2025-02-01,
 monate,2025-03,Anzahl,336,2025-03-01,
 monate,2025-04,Anzahl,306,2025-04-01,
-monate,2025-05,Anzahl,270,2025-05-01,
+monate,2025-05,Anzahl,271,2025-05-01,
 monate,2025-06,Anzahl,373,2025-06-01,
 monate,2025-07,Anzahl,177,2025-07-01,
 monate,2025-08,Anzahl,312,2025-08-01,
@@ -113,293 +114,294 @@ monate,2025-11,Anzahl,193,2025-11-01,
 monate,2025-12,Anzahl,157,2025-12-01,
 monate,2026-01,Anzahl,200,2026-01-01,
 monate,2026-02,Anzahl,245,2026-02-01,
-monate,2026-03,Anzahl,348,2026-03-01,
+monate,2026-03,Anzahl,349,2026-03-01,
 monate,2026-04,Anzahl,414,2026-04-01,
 monate,2026-05,Anzahl,399,2026-05-01,
-monate,2026-06,Anzahl,460,2026-06-01,
+monate,2026-06,Anzahl,459,2026-06-01,
 monate,2026-07,Anzahl,199,2026-07-01,
-monate,2026-08,Anzahl,334,2026-08-01,
+monate,2026-08,Anzahl,335,2026-08-01,
 monate,2026-09,Anzahl,390,2026-09-01,
 monate,2026-10,Anzahl,349,2026-10-01,
 monate,2026-11,Anzahl,483,2026-11-01,
-monate,2026-12,Anzahl,182,2026-12-01,2026-12-31
-entscheidungen,beschlossen oder angenommen,Ergebnisgruppe (abgeleitet),972,2026-01-01,2026-12-31
-entscheidungen,abgelehnt,Ergebnisgruppe (abgeleitet),218,2026-01-01,2026-12-31
-entscheidungen,erledigt,Ergebnisgruppe (abgeleitet),111,2026-01-01,2026-12-31
-entscheidungen,zur Kenntnis genommen,Ergebnisgruppe (abgeleitet),15,2026-01-01,2026-12-31
-entscheidungen,ungeändert beschlossen,Ergebnis wörtlich,542,2026-01-01,2026-12-31
-entscheidungen,geändert beschlossen,Ergebnis wörtlich,366,2026-01-01,2026-12-31
-entscheidungen,abgelehnt,Ergebnis wörtlich,218,2026-01-01,2026-12-31
-entscheidungen,erledigt durch Stellungnahme der Verwaltung,Ergebnis wörtlich,111,2026-01-01,2026-12-31
-entscheidungen,ungeändert beschlossen - mit Protokollnotiz,Ergebnis wörtlich,40,2026-01-01,2026-12-31
-entscheidungen,ungeändert beschlossen - mit Maßgabe,Ergebnis wörtlich,17,2026-01-01,2026-12-31
-entscheidungen,zur Kenntnis genommen,Ergebnis wörtlich,15,2026-01-01,2026-12-31
-entscheidungen,Formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,5,2026-01-01,2026-12-31
-entscheidungen,Formelle Annahme der Anregung und Beschwerde - mit Maßgabe,Ergebnis wörtlich,1,2026-01-01,2026-12-31
-entscheidungen,Geänderte formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,1,2026-01-01,2026-12-31
-entscheidungen,Rat,Gremium,435,2026-01-01,2026-12-31
-entscheidungen,Bezirksvertretung Bonn,Gremium,185,2026-01-01,2026-12-31
-entscheidungen,Bezirksvertretung Beuel,Gremium,141,2026-01-01,2026-12-31
-entscheidungen,Bezirksvertretung Bad Godesberg,Gremium,130,2026-01-01,2026-12-31
-entscheidungen,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Gremium,74,2026-01-01,2026-12-31
-entscheidungen,Bezirksvertretung Hardtberg,Gremium,66,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Gremium,64,2026-01-01,2026-12-31
-entscheidungen,Hauptausschuss,Gremium,43,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Gremium,28,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Kinder, Jugend und Familie",Gremium,27,2026-01-01,2026-12-31
-entscheidungen,Sportausschuss,Gremium,17,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Planen, Bauen und Denkmalschutz",Gremium,15,2026-01-01,2026-12-31
-entscheidungen,Ausschuss für Chancengerechtigkeit und Integration,Gremium,15,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Gremium,12,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Wissenschaft, Europa und Internationales",Gremium,10,2026-01-01,2026-12-31
-entscheidungen,Ausschuss für Mobilität und Verkehr,Gremium,8,2026-01-01,2026-12-31
-entscheidungen,Rechnungsprüfungsausschuss,Gremium,6,2026-01-01,2026-12-31
-entscheidungen,Naturschutzbeirat,Gremium,5,2026-01-01,2026-12-31
-entscheidungen,Schulausschuss,Gremium,5,2026-01-01,2026-12-31
-entscheidungen,Kulturausschuss,Gremium,5,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Gremium,5,2026-01-01,2026-12-31
-entscheidungen,Beirat Kinder- und Jugendbeteiligung,Gremium,5,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Umwelt, Klima und Lokale Agenda",Gremium,4,2026-01-01,2026-12-31
-entscheidungen,Beirat Bürgerbeteiligung,Gremium,4,2026-01-01,2026-12-31
-entscheidungen,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Gremium,3,2026-01-01,2026-12-31
-entscheidungen,Projektbeirat Sanierung Stadthalle Bad Godesberg,Gremium,2,2026-01-01,2026-12-31
-entscheidungen,Betriebsausschuss SGB,Gremium,1,2026-01-01,2026-12-31
-entscheidungen,Wahlprüfungsausschuss (Kommunalwahl 2025),Gremium,1,2026-01-01,2026-12-31
-themenseiten,Verkehr und Mobilität,Anzahl,1218,2025-11-01,2026-12-31
-themenseiten,Klima und Umwelt,Anzahl,516,2025-11-01,2026-12-31
-themenseiten,Wohnen und Bauen,Anzahl,441,2025-11-01,2026-12-31
-themenseiten,"Soziales, Gesundheit und Integration",Anzahl,294,2025-11-01,2026-12-31
-themenseiten,Sicherheit und Ordnung,Anzahl,235,2025-11-01,2026-12-31
-themenseiten,Wirtschaft und Wissenschaft,Anzahl,213,2025-11-01,2026-12-31
-themenseiten,Schule und Bildung,Anzahl,211,2025-11-01,2026-12-31
-themenseiten,Kunst und Kultur,Anzahl,180,2025-11-01,2026-12-31
-themenseiten,"Kinder, Jugend und Familie",Anzahl,147,2025-11-01,2026-12-31
-themenseiten,Digitale Verwaltung,Anzahl,120,2025-11-01,2026-12-31
-gebiete,Stadtbezirk Bonn,Anzahl,982,2026-01-01,2026-12-31
-gebiete,Stadtbezirk Beuel,Anzahl,633,2026-01-01,2026-12-31
-gebiete,Stadtbezirk Bad Godesberg,Anzahl,587,2026-01-01,2026-12-31
-gebiete,Stadtbezirk Hardtberg,Anzahl,255,2026-01-01,2026-12-31
-gebiete,Bonn-Zentrum,Anzahl,215,2026-01-01,2026-12-31
-gebiete,Nordstadt,Anzahl,152,2026-01-01,2026-12-31
-gebiete,Beuel-Mitte,Anzahl,141,2026-01-01,2026-12-31
-gebiete,Duisdorf,Anzahl,130,2026-01-01,2026-12-31
-gebiete,Vilich,Anzahl,104,2026-01-01,2026-12-31
-gebiete,Südstadt,Anzahl,100,2026-01-01,2026-12-31
-gebiete,Tannenbusch,Anzahl,95,2026-01-01,2026-12-31
-gebiete,Gronau,Anzahl,93,2026-01-01,2026-12-31
-gebiete,Mehlem,Anzahl,86,2026-01-01,2026-12-31
-gebiete,Alt-Godesberg,Anzahl,84,2026-01-01,2026-12-31
-gebiete,Endenich,Anzahl,73,2026-01-01,2026-12-31
-gebiete,Bonn-Castell,Anzahl,71,2026-01-01,2026-12-31
-gebiete,Weststadt,Anzahl,64,2026-01-01,2026-12-31
-gebiete,Lengsdorf,Anzahl,63,2026-01-01,2026-12-31
-gebiete,Plittersdorf,Anzahl,63,2026-01-01,2026-12-31
-gebiete,Auerberg,Anzahl,62,2026-01-01,2026-12-31
-gebiete,Dottendorf,Anzahl,62,2026-01-01,2026-12-31
-gebiete,Graurheindorf,Anzahl,61,2026-01-01,2026-12-31
-gebiete,Kessenich,Anzahl,61,2026-01-01,2026-12-31
-gebiete,Poppelsdorf,Anzahl,58,2026-01-01,2026-12-31
-gebiete,Ramersdorf,Anzahl,57,2026-01-01,2026-12-31
-gebiete,Rüngsdorf,Anzahl,53,2026-01-01,2026-12-31
-gebiete,Friesdorf,Anzahl,51,2026-01-01,2026-12-31
-gebiete,Pützchen/Bechlinghoven,Anzahl,49,2026-01-01,2026-12-31
-gebiete,Schwarzrheindorf / Vilich-Rheindorf,Anzahl,49,2026-01-01,2026-12-31
-gebiete,Dransdorf,Anzahl,47,2026-01-01,2026-12-31
-gebiete,Beuel-Ost,Anzahl,46,2026-01-01,2026-12-31
-gebiete,Geislar,Anzahl,44,2026-01-01,2026-12-31
-gebiete,Holzlar,Anzahl,44,2026-01-01,2026-12-31
-gebiete,Venusberg,Anzahl,43,2026-01-01,2026-12-31
-gebiete,Buschdorf,Anzahl,41,2026-01-01,2026-12-31
-gebiete,Brüser Berg,Anzahl,39,2026-01-01,2026-12-31
-gebiete,Küdinghoven,Anzahl,38,2026-01-01,2026-12-31
-gebiete,Heiderhof,Anzahl,34,2026-01-01,2026-12-31
-gebiete,Limperich,Anzahl,34,2026-01-01,2026-12-31
-gebiete,Lessenich/Meßdorf,Anzahl,31,2026-01-01,2026-12-31
-gebiete,Pennenfeld,Anzahl,29,2026-01-01,2026-12-31
-gebiete,Ippendorf,Anzahl,28,2026-01-01,2026-12-31
-gebiete,Muffendorf,Anzahl,28,2026-01-01,2026-12-31
-gebiete,Oberkassel,Anzahl,27,2026-01-01,2026-12-31
-gebiete,Vilich- Müldorf,Anzahl,25,2026-01-01,2026-12-31
-gebiete,Hochkreuz,Anzahl,24,2026-01-01,2026-12-31
-gebiete,Lannesdorf,Anzahl,23,2026-01-01,2026-12-31
-gebiete,Godesberg-Villenviertel,Anzahl,19,2026-01-01,2026-12-31
-gebiete,Holtorf,Anzahl,17,2026-01-01,2026-12-31
-gebiete,Röttgen,Anzahl,17,2026-01-01,2026-12-31
-gebiete,Ückesdorf,Anzahl,12,2026-01-01,2026-12-31
-gebiete,Godesberg-Nord,Anzahl,7,2026-01-01,2026-12-31
-gebiete,Hoholz,Anzahl,6,2026-01-01,2026-12-31
-gebiete,Schweinheim,Anzahl,2,2026-01-01,2026-12-31
-gebiete,Hardthöhe,Anzahl,0,2026-01-01,2026-12-31
-einreichende,Verwaltung,Anzahl,2257,2026-01-01,2026-12-31
-einreichende,Fraktionen und Gruppen,Anzahl,1218,2026-01-01,2026-12-31
-einreichende,Einwohner:innen,Anzahl,281,2026-01-01,2026-12-31
-einreichende,ohne Angabe,Anzahl,247,2026-01-01,2026-12-31
-einreichende,Tagesordnungspunkte in nichtöffentlicher Sitzung,ohne Angabe: Vorlagenart,156,2026-01-01,2026-12-31
-einreichende,Antrag,ohne Angabe: Vorlagenart,32,2026-01-01,2026-12-31
-einreichende,Änderungsantrag,ohne Angabe: Vorlagenart,27,2026-01-01,2026-12-31
-einreichende,Große Anfrage,ohne Angabe: Vorlagenart,16,2026-01-01,2026-12-31
-einreichende,Dringlichkeitsantrag,ohne Angabe: Vorlagenart,7,2026-01-01,2026-12-31
-einreichende,Kleine Anfrage,ohne Angabe: Vorlagenart,5,2026-01-01,2026-12-31
-einreichende,Dringlichkeitsentscheidung BV,ohne Angabe: Vorlagenart,4,2026-01-01,2026-12-31
-arten,Stellungnahme der Verwaltung,Anzahl,1113,2026-01-01,2026-12-31
-arten,Beschlussvorlage,Anzahl,545,2026-01-01,2026-12-31
-arten,Mitteilungsvorlage,Anzahl,468,2026-01-01,2026-12-31
-arten,Änderungsantrag,Anzahl,439,2026-01-01,2026-12-31
-arten,Antrag,Anzahl,381,2026-01-01,2026-12-31
-arten,Große Anfrage,Anzahl,379,2026-01-01,2026-12-31
-arten,Anregungen und Beschwerden,Anzahl,269,2026-01-01,2026-12-31
-arten,Tagesordnungspunkte in nichtöffentlicher Sitzung,Anzahl,156,2026-01-01,2026-12-31
-arten,Dringlichkeitsantrag,Anzahl,87,2026-01-01,2026-12-31
-arten,Beschlussvorlage: Einleitung,Anzahl,74,2026-01-01,2026-12-31
-arten,Informationsbrief,Anzahl,50,2026-01-01,2026-12-31
-arten,Kleine Anfrage,Anzahl,19,2026-01-01,2026-12-31
-arten,Einwohnerfrage,Anzahl,12,2026-01-01,2026-12-31
-arten,Beschlussvorlage: Auftrag,Anzahl,4,2026-01-01,2026-12-31
-arten,Dringlichkeitsentscheidung BV,Anzahl,4,2026-01-01,2026-12-31
-arten,Dringlichkeitsentscheidung OB,Anzahl,3,2026-01-01,2026-12-31
-aemter,61 Stadtplanungsamt,Vorlagen der Verwaltung,424,2026-01-01,2026-12-31
-aemter,33 Bürgerdienste,Vorlagen der Verwaltung,240,2026-01-01,2026-12-31
-aemter,67 Amt für Umwelt und Stadtgrün,Vorlagen der Verwaltung,202,2026-01-01,2026-12-31
-aemter,66 Tiefbauamt,Vorlagen der Verwaltung,176,2026-01-01,2026-12-31
-aemter,85 Städtisches Gebäudemanagement Bonn,Vorlagen der Verwaltung,127,2026-01-01,2026-12-31
-aemter,52 Sport- und Bäderamt,Vorlagen der Verwaltung,85,2026-01-01,2026-12-31
-aemter,03 Amt für Wirtschaftsförderung,Vorlagen der Verwaltung,76,2026-01-01,2026-12-31
-aemter,Dezernat OB,Vorlagen der Verwaltung,69,2026-01-01,2026-12-31
-aemter,50 Amt für Soziales und Wohnen,Vorlagen der Verwaltung,63,2026-01-01,2026-12-31
-aemter,05 Amt für Integration und Vielfalt,Vorlagen der Verwaltung,61,2026-01-01,2026-12-31
-aemter,"51 Amt für Kinder, Jugend und Familie",Vorlagen der Verwaltung,59,2026-01-01,2026-12-31
-aemter,63 Bauordnungsamt,Vorlagen der Verwaltung,56,2026-01-01,2026-12-31
-aemter,01-1 OB-Büro,Vorlagen der Verwaltung,46,2026-01-01,2026-12-31
-aemter,10 Personal- und Organisationsamt,Vorlagen der Verwaltung,44,2026-01-01,2026-12-31
-aemter,01-2 Ratsbüro,Vorlagen der Verwaltung,41,2026-01-01,2026-12-31
-aemter,40 Schulamt,Vorlagen der Verwaltung,41,2026-01-01,2026-12-31
-aemter,02 Amt für Internationales und globale Nachhaltigkeit,Vorlagen der Verwaltung,40,2026-01-01,2026-12-31
-aemter,20 Stadtkämmerei,Vorlagen der Verwaltung,39,2026-01-01,2026-12-31
-aemter,37 Feuerwehr und Rettungsdienst,Vorlagen der Verwaltung,35,2026-01-01,2026-12-31
-aemter,01-5 Abteilung Bürgerbeteiligung,Vorlagen der Verwaltung,35,2026-01-01,2026-12-31
-aemter,41 Kulturamt,Vorlagen der Verwaltung,29,2026-01-01,2026-12-31
-aemter,Dezernat III,Vorlagen der Verwaltung,24,2026-01-01,2026-12-31
-aemter,Bezirksverwaltungsstelle Bonn,Vorlagen der Verwaltung,23,2026-01-01,2026-12-31
-aemter,Dezernat IV,Vorlagen der Verwaltung,23,2026-01-01,2026-12-31
-aemter,Dezernat I,Vorlagen der Verwaltung,21,2026-01-01,2026-12-31
-aemter,21 Kassen- und Steueramt,Vorlagen der Verwaltung,20,2026-01-01,2026-12-31
-aemter,53 Gesundheitsamt,Vorlagen der Verwaltung,18,2026-01-01,2026-12-31
-aemter,Bezirksverwaltungsstelle Bad Godesberg,Vorlagen der Verwaltung,15,2026-01-01,2026-12-31
-aemter,Bezirksverwaltungsstelle Hardtberg,Vorlagen der Verwaltung,13,2026-01-01,2026-12-31
-aemter,14 Rechnungsprüfungsamt,Vorlagen der Verwaltung,13,2026-01-01,2026-12-31
-aemter,46 Theater der Bundesstadt Bonn,Vorlagen der Verwaltung,13,2026-01-01,2026-12-31
-aemter,II-1 Stabsstelle Konferenzzentrum/Beethovenhalle,Vorlagen der Verwaltung,12,2026-01-01,2026-12-31
-aemter,62 Amt für Bodenmanagement und Geoinformation,Vorlagen der Verwaltung,12,2026-01-01,2026-12-31
-aemter,Bezirksverwaltungsstelle Beuel,Vorlagen der Verwaltung,11,2026-01-01,2026-12-31
-aemter,Seniorenzentren der Bundesstadt Bonn,Vorlagen der Verwaltung,10,2026-01-01,2026-12-31
-aemter,Dezernat II,Vorlagen der Verwaltung,9,2026-01-01,2026-12-31
-aemter,01-4 Liegenschaften,Vorlagen der Verwaltung,5,2026-01-01,2026-12-31
-aemter,"01-3 Protokoll, Repräsentation und Bürger-Büro",Vorlagen der Verwaltung,4,2026-01-01,2026-12-31
-aemter,01-1 Verwaltungskoordination,Vorlagen der Verwaltung,3,2026-01-01,2026-12-31
-aemter,45 Leistungszentrum Kunstmuseum Bonn,Vorlagen der Verwaltung,3,2026-01-01,2026-12-31
-aemter,Dezernat V,Vorlagen der Verwaltung,3,2026-01-01,2026-12-31
-aemter,42 Stadtbibliothek,Vorlagen der Verwaltung,3,2026-01-01,2026-12-31
-aemter,04 Gleichstellungsbeauftragte,Vorlagen der Verwaltung,2,2026-01-01,2026-12-31
-aemter,II-2 Referat Vergabedienste,Vorlagen der Verwaltung,2,2026-01-01,2026-12-31
-aemter,Stabsstellle Bürgerbeteiligung,Vorlagen der Verwaltung,1,2026-01-01,2026-12-31
-aemter,43 Leistungszentrum Volkshochschule Bonn,Vorlagen der Verwaltung,1,2026-01-01,2026-12-31
-aemter,II-4 Referat Städteförderung,Vorlagen der Verwaltung,1,2026-01-01,2026-12-31
-aemter,Co-Dezernat,Vorlagen der Verwaltung,1,2026-01-01,2026-12-31
-aemter,30 Amt für Recht und Versicherungen,Vorlagen der Verwaltung,1,2026-01-01,2026-12-31
-aemter,13 Presseamt,Vorlagen der Verwaltung,1,2026-01-01,2026-12-31
-aemter,Geschäftstelle Bonn/Berlin,Vorlagen der Verwaltung,1,2026-01-01,2026-12-31
-aemter,01-2 Ratsbüro,Anträge und Anfragen (formal federführend),1281,2026-01-01,2026-12-31
-aemter,05 Amt für Integration und Vielfalt,Anträge und Anfragen (formal federführend),16,2026-01-01,2026-12-31
-aemter,"51 Amt für Kinder, Jugend und Familie",Anträge und Anfragen (formal federführend),4,2026-01-01,2026-12-31
-aemter,Ebene 3,Anträge und Anfragen (formal federführend),3,2026-01-01,2026-12-31
-aemter,67 Amt für Umwelt und Stadtgrün,Anträge und Anfragen (formal federführend),1,2026-01-01,2026-12-31
-gremien,Rat,Vorlagen,1126,2026-01-01,2026-12-31
-gremien,Bezirksvertretung Bonn,Vorlagen,726,2026-01-01,2026-12-31
-gremien,Bezirksvertretung Beuel,Vorlagen,526,2026-01-01,2026-12-31
-gremien,Bezirksvertretung Bad Godesberg,Vorlagen,501,2026-01-01,2026-12-31
-gremien,Bezirksvertretung Hardtberg,Vorlagen,287,2026-01-01,2026-12-31
-gremien,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Vorlagen,268,2026-01-01,2026-12-31
-gremien,Ausschuss für Mobilität und Verkehr,Vorlagen,248,2026-01-01,2026-12-31
-gremien,"Ausschuss für Planen, Bauen und Denkmalschutz",Vorlagen,246,2026-01-01,2026-12-31
-gremien,"Ausschuss für Umwelt, Klima und Lokale Agenda",Vorlagen,241,2026-01-01,2026-12-31
-gremien,Hauptausschuss,Vorlagen,205,2026-01-01,2026-12-31
-gremien,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Vorlagen,203,2026-01-01,2026-12-31
-gremien,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Vorlagen,189,2026-01-01,2026-12-31
-gremien,Sportausschuss,Vorlagen,106,2026-01-01,2026-12-31
-gremien,Ausschuss für Chancengerechtigkeit und Integration,Vorlagen,105,2026-01-01,2026-12-31
-gremien,Kulturausschuss,Vorlagen,105,2026-01-01,2026-12-31
-gremien,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Vorlagen,104,2026-01-01,2026-12-31
-gremien,Betriebsausschuss SGB,Vorlagen,102,2026-01-01,2026-12-31
-gremien,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Vorlagen,100,2026-01-01,2026-12-31
-gremien,Schulausschuss,Vorlagen,98,2026-01-01,2026-12-31
-gremien,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Vorlagen,87,2026-01-01,2026-12-31
-gremien,"Ausschuss für Kinder, Jugend und Familie",Vorlagen,83,2026-01-01,2026-12-31
-gremien,"Ausschuss für Wissenschaft, Europa und Internationales",Vorlagen,76,2026-01-01,2026-12-31
-gremien,Rechnungsprüfungsausschuss,Vorlagen,38,2026-01-01,2026-12-31
-gremien,Beirat Kinder- und Jugendbeteiligung,Vorlagen,32,2026-01-01,2026-12-31
-gremien,Beirat Bürgerbeteiligung,Vorlagen,32,2026-01-01,2026-12-31
-gremien,Naturschutzbeirat,Vorlagen,22,2026-01-01,2026-12-31
-gremien,Projektbeirat Sanierung Stadthalle Bad Godesberg,Vorlagen,4,2026-01-01,2026-12-31
-gremien,"Ausschuss für Wohnen, Planung und Bauen",Vorlagen,2,2026-01-01,2026-12-31
-gremien,"Ausschuss für Europa, Internationales, Wissenschaft, Wirtschaft und Arbeit",Vorlagen,1,2026-01-01,2026-12-31
-gremien,Wahlprüfungsausschuss (Kommunalwahl 2025),Vorlagen,1,2026-01-01,2026-12-31
-fraktionen,Grüne,gesamt,472,2025-11-01,2026-12-31
-fraktionen,Grüne,allein,365,2025-11-01,2026-12-31
-fraktionen,Grüne,gemeinsam mit anderen,107,2025-11-01,2026-12-31
-fraktionen,Grüne,davon in einer Bezirksvertretung,87,2025-11-01,2026-12-31
-fraktionen,CDU,gesamt,292,2025-11-01,2026-12-31
-fraktionen,CDU,allein,98,2025-11-01,2026-12-31
-fraktionen,CDU,gemeinsam mit anderen,194,2025-11-01,2026-12-31
-fraktionen,CDU,davon in einer Bezirksvertretung,44,2025-11-01,2026-12-31
-fraktionen,SPD,gesamt,249,2025-11-01,2026-12-31
-fraktionen,SPD,allein,55,2025-11-01,2026-12-31
-fraktionen,SPD,gemeinsam mit anderen,194,2025-11-01,2026-12-31
-fraktionen,SPD,davon in einer Bezirksvertretung,43,2025-11-01,2026-12-31
-fraktionen,FDP,gesamt,207,2025-11-01,2026-12-31
-fraktionen,FDP,allein,80,2025-11-01,2026-12-31
-fraktionen,FDP,gemeinsam mit anderen,127,2025-11-01,2026-12-31
-fraktionen,FDP,davon in einer Bezirksvertretung,1,2025-11-01,2026-12-31
-fraktionen,BBB,gesamt,205,2025-11-01,2026-12-31
-fraktionen,BBB,allein,187,2025-11-01,2026-12-31
-fraktionen,BBB,gemeinsam mit anderen,18,2025-11-01,2026-12-31
-fraktionen,BBB,davon in einer Bezirksvertretung,4,2025-11-01,2026-12-31
-fraktionen,Volt,gesamt,134,2025-11-01,2026-12-31
-fraktionen,Volt,allein,63,2025-11-01,2026-12-31
-fraktionen,Volt,gemeinsam mit anderen,71,2025-11-01,2026-12-31
-fraktionen,Volt,davon in einer Bezirksvertretung,2,2025-11-01,2026-12-31
-fraktionen,Die Linke,gesamt,120,2025-11-01,2026-12-31
-fraktionen,Die Linke,allein,66,2025-11-01,2026-12-31
-fraktionen,Die Linke,gemeinsam mit anderen,54,2025-11-01,2026-12-31
-fraktionen,Die Linke,davon in einer Bezirksvertretung,13,2025-11-01,2026-12-31
-fraktionen,SBI,gesamt,60,2025-11-01,2026-12-31
-fraktionen,SBI,allein,5,2025-11-01,2026-12-31
-fraktionen,SBI,gemeinsam mit anderen,55,2025-11-01,2026-12-31
-fraktionen,SBI,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-31
-fraktionen,BSW,gesamt,54,2025-11-01,2026-12-31
-fraktionen,BSW,allein,0,2025-11-01,2026-12-31
-fraktionen,BSW,gemeinsam mit anderen,54,2025-11-01,2026-12-31
-fraktionen,BSW,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-31
-fraktionen,AfD,gesamt,30,2025-11-01,2026-12-31
-fraktionen,AfD,allein,29,2025-11-01,2026-12-31
-fraktionen,AfD,gemeinsam mit anderen,1,2025-11-01,2026-12-31
-fraktionen,AfD,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-31
-fraktionen,Die PARTEI,gesamt,3,2025-11-01,2026-12-31
-fraktionen,Die PARTEI,allein,2,2025-11-01,2026-12-31
-fraktionen,Die PARTEI,gemeinsam mit anderen,1,2025-11-01,2026-12-31
-fraktionen,Die PARTEI,davon in einer Bezirksvertretung,0,2025-11-01,2026-12-31
-themen,Verkehr und Mobilität,Anzahl,1083,2026-01-01,2026-12-31
-themen,Bauen und Stadtentwicklung,Anzahl,670,2026-01-01,2026-12-31
-themen,Wirtschaft und Finanzen,Anzahl,624,2026-01-01,2026-12-31
-themen,"Umwelt, Grün und Klima",Anzahl,522,2026-01-01,2026-12-31
-themen,"Beteiligung, Integration und Internationales",Anzahl,480,2026-01-01,2026-12-31
-themen,Kultur und Sport,Anzahl,387,2026-01-01,2026-12-31
-themen,"Soziales, Wohnen und Gesundheit",Anzahl,307,2026-01-01,2026-12-31
-themen,Schule und Bildung,Anzahl,218,2026-01-01,2026-12-31
-themen,"Kinder, Jugend und Familie",Anzahl,194,2026-01-01,2026-12-31
-themen,Sicherheit und Ordnung,Anzahl,179,2026-01-01,2026-12-31
-themen,ohne Thema,Anzahl,643,2026-01-01,2026-12-31
-themen,mehr als ein Thema,Anzahl,1073,2026-01-01,2026-12-31
-orte,Ort belegt,Anzahl,174,2026-01-01,2026-12-31
-orte,Ort erkannt,Anzahl,1693,2026-01-01,2026-12-31
-orte,Ort unklar,Anzahl,393,2026-01-01,2026-12-31
-orte,ohne Ortsbezug,Anzahl,1743,2026-01-01,2026-12-31
+monate,2026-12,Anzahl,182,2026-12-01,
+monate,2027-01,Anzahl,0,2027-01-01,2027-01-01
+entscheidungen,beschlossen oder angenommen,Ergebnisgruppe (abgeleitet),972,2026-01-02,2027-01-01
+entscheidungen,abgelehnt,Ergebnisgruppe (abgeleitet),218,2026-01-02,2027-01-01
+entscheidungen,erledigt,Ergebnisgruppe (abgeleitet),111,2026-01-02,2027-01-01
+entscheidungen,zur Kenntnis genommen,Ergebnisgruppe (abgeleitet),15,2026-01-02,2027-01-01
+entscheidungen,ungeändert beschlossen,Ergebnis wörtlich,542,2026-01-02,2027-01-01
+entscheidungen,geändert beschlossen,Ergebnis wörtlich,366,2026-01-02,2027-01-01
+entscheidungen,abgelehnt,Ergebnis wörtlich,218,2026-01-02,2027-01-01
+entscheidungen,erledigt durch Stellungnahme der Verwaltung,Ergebnis wörtlich,111,2026-01-02,2027-01-01
+entscheidungen,ungeändert beschlossen - mit Protokollnotiz,Ergebnis wörtlich,40,2026-01-02,2027-01-01
+entscheidungen,ungeändert beschlossen - mit Maßgabe,Ergebnis wörtlich,17,2026-01-02,2027-01-01
+entscheidungen,zur Kenntnis genommen,Ergebnis wörtlich,15,2026-01-02,2027-01-01
+entscheidungen,Formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,5,2026-01-02,2027-01-01
+entscheidungen,Formelle Annahme der Anregung und Beschwerde - mit Maßgabe,Ergebnis wörtlich,1,2026-01-02,2027-01-01
+entscheidungen,Geänderte formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,1,2026-01-02,2027-01-01
+entscheidungen,Rat,Gremium,435,2026-01-02,2027-01-01
+entscheidungen,Bezirksvertretung Bonn,Gremium,185,2026-01-02,2027-01-01
+entscheidungen,Bezirksvertretung Beuel,Gremium,141,2026-01-02,2027-01-01
+entscheidungen,Bezirksvertretung Bad Godesberg,Gremium,130,2026-01-02,2027-01-01
+entscheidungen,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Gremium,74,2026-01-02,2027-01-01
+entscheidungen,Bezirksvertretung Hardtberg,Gremium,66,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Gremium,64,2026-01-02,2027-01-01
+entscheidungen,Hauptausschuss,Gremium,43,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Gremium,28,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Kinder, Jugend und Familie",Gremium,27,2026-01-02,2027-01-01
+entscheidungen,Sportausschuss,Gremium,17,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Planen, Bauen und Denkmalschutz",Gremium,15,2026-01-02,2027-01-01
+entscheidungen,Ausschuss für Chancengerechtigkeit und Integration,Gremium,15,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Gremium,12,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Wissenschaft, Europa und Internationales",Gremium,10,2026-01-02,2027-01-01
+entscheidungen,Ausschuss für Mobilität und Verkehr,Gremium,8,2026-01-02,2027-01-01
+entscheidungen,Rechnungsprüfungsausschuss,Gremium,6,2026-01-02,2027-01-01
+entscheidungen,Naturschutzbeirat,Gremium,5,2026-01-02,2027-01-01
+entscheidungen,Schulausschuss,Gremium,5,2026-01-02,2027-01-01
+entscheidungen,Kulturausschuss,Gremium,5,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Gremium,5,2026-01-02,2027-01-01
+entscheidungen,Beirat Kinder- und Jugendbeteiligung,Gremium,5,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Umwelt, Klima und Lokale Agenda",Gremium,4,2026-01-02,2027-01-01
+entscheidungen,Beirat Bürgerbeteiligung,Gremium,4,2026-01-02,2027-01-01
+entscheidungen,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Gremium,3,2026-01-02,2027-01-01
+entscheidungen,Projektbeirat Sanierung Stadthalle Bad Godesberg,Gremium,2,2026-01-02,2027-01-01
+entscheidungen,Betriebsausschuss SGB,Gremium,1,2026-01-02,2027-01-01
+entscheidungen,Wahlprüfungsausschuss (Kommunalwahl 2025),Gremium,1,2026-01-02,2027-01-01
+themenseiten,Verkehr und Mobilität,Anzahl,1217,2025-11-01,2027-01-01
+themenseiten,Klima und Umwelt,Anzahl,516,2025-11-01,2027-01-01
+themenseiten,Wohnen und Bauen,Anzahl,441,2025-11-01,2027-01-01
+themenseiten,"Soziales, Gesundheit und Integration",Anzahl,294,2025-11-01,2027-01-01
+themenseiten,Sicherheit und Ordnung,Anzahl,236,2025-11-01,2027-01-01
+themenseiten,Wirtschaft und Wissenschaft,Anzahl,213,2025-11-01,2027-01-01
+themenseiten,Schule und Bildung,Anzahl,211,2025-11-01,2027-01-01
+themenseiten,Kunst und Kultur,Anzahl,180,2025-11-01,2027-01-01
+themenseiten,"Kinder, Jugend und Familie",Anzahl,147,2025-11-01,2027-01-01
+themenseiten,Digitale Verwaltung,Anzahl,120,2025-11-01,2027-01-01
+gebiete,Stadtbezirk Bonn,Anzahl,981,2026-01-02,2027-01-01
+gebiete,Stadtbezirk Beuel,Anzahl,634,2026-01-02,2027-01-01
+gebiete,Stadtbezirk Bad Godesberg,Anzahl,587,2026-01-02,2027-01-01
+gebiete,Stadtbezirk Hardtberg,Anzahl,255,2026-01-02,2027-01-01
+gebiete,Bonn-Zentrum,Anzahl,215,2026-01-02,2027-01-01
+gebiete,Nordstadt,Anzahl,152,2026-01-02,2027-01-01
+gebiete,Beuel-Mitte,Anzahl,141,2026-01-02,2027-01-01
+gebiete,Duisdorf,Anzahl,130,2026-01-02,2027-01-01
+gebiete,Vilich,Anzahl,104,2026-01-02,2027-01-01
+gebiete,Südstadt,Anzahl,100,2026-01-02,2027-01-01
+gebiete,Tannenbusch,Anzahl,95,2026-01-02,2027-01-01
+gebiete,Gronau,Anzahl,93,2026-01-02,2027-01-01
+gebiete,Mehlem,Anzahl,86,2026-01-02,2027-01-01
+gebiete,Alt-Godesberg,Anzahl,84,2026-01-02,2027-01-01
+gebiete,Endenich,Anzahl,72,2026-01-02,2027-01-01
+gebiete,Bonn-Castell,Anzahl,71,2026-01-02,2027-01-01
+gebiete,Weststadt,Anzahl,64,2026-01-02,2027-01-01
+gebiete,Lengsdorf,Anzahl,63,2026-01-02,2027-01-01
+gebiete,Plittersdorf,Anzahl,63,2026-01-02,2027-01-01
+gebiete,Auerberg,Anzahl,62,2026-01-02,2027-01-01
+gebiete,Dottendorf,Anzahl,62,2026-01-02,2027-01-01
+gebiete,Graurheindorf,Anzahl,61,2026-01-02,2027-01-01
+gebiete,Kessenich,Anzahl,61,2026-01-02,2027-01-01
+gebiete,Poppelsdorf,Anzahl,58,2026-01-02,2027-01-01
+gebiete,Ramersdorf,Anzahl,57,2026-01-02,2027-01-01
+gebiete,Rüngsdorf,Anzahl,53,2026-01-02,2027-01-01
+gebiete,Friesdorf,Anzahl,51,2026-01-02,2027-01-01
+gebiete,Pützchen/Bechlinghoven,Anzahl,50,2026-01-02,2027-01-01
+gebiete,Schwarzrheindorf / Vilich-Rheindorf,Anzahl,49,2026-01-02,2027-01-01
+gebiete,Dransdorf,Anzahl,47,2026-01-02,2027-01-01
+gebiete,Beuel-Ost,Anzahl,46,2026-01-02,2027-01-01
+gebiete,Holzlar,Anzahl,45,2026-01-02,2027-01-01
+gebiete,Geislar,Anzahl,44,2026-01-02,2027-01-01
+gebiete,Venusberg,Anzahl,43,2026-01-02,2027-01-01
+gebiete,Buschdorf,Anzahl,41,2026-01-02,2027-01-01
+gebiete,Brüser Berg,Anzahl,39,2026-01-02,2027-01-01
+gebiete,Küdinghoven,Anzahl,38,2026-01-02,2027-01-01
+gebiete,Heiderhof,Anzahl,34,2026-01-02,2027-01-01
+gebiete,Limperich,Anzahl,34,2026-01-02,2027-01-01
+gebiete,Lessenich/Meßdorf,Anzahl,31,2026-01-02,2027-01-01
+gebiete,Pennenfeld,Anzahl,29,2026-01-02,2027-01-01
+gebiete,Ippendorf,Anzahl,28,2026-01-02,2027-01-01
+gebiete,Muffendorf,Anzahl,28,2026-01-02,2027-01-01
+gebiete,Oberkassel,Anzahl,27,2026-01-02,2027-01-01
+gebiete,Vilich- Müldorf,Anzahl,25,2026-01-02,2027-01-01
+gebiete,Hochkreuz,Anzahl,24,2026-01-02,2027-01-01
+gebiete,Lannesdorf,Anzahl,23,2026-01-02,2027-01-01
+gebiete,Godesberg-Villenviertel,Anzahl,19,2026-01-02,2027-01-01
+gebiete,Holtorf,Anzahl,18,2026-01-02,2027-01-01
+gebiete,Röttgen,Anzahl,17,2026-01-02,2027-01-01
+gebiete,Ückesdorf,Anzahl,12,2026-01-02,2027-01-01
+gebiete,Godesberg-Nord,Anzahl,7,2026-01-02,2027-01-01
+gebiete,Hoholz,Anzahl,6,2026-01-02,2027-01-01
+gebiete,Schweinheim,Anzahl,2,2026-01-02,2027-01-01
+gebiete,Hardthöhe,Anzahl,0,2026-01-02,2027-01-01
+einreichende,Verwaltung,Anzahl,2257,2026-01-02,2027-01-01
+einreichende,Fraktionen und Gruppen,Anzahl,1219,2026-01-02,2027-01-01
+einreichende,Einwohner:innen,Anzahl,281,2026-01-02,2027-01-01
+einreichende,ohne Angabe,Anzahl,247,2026-01-02,2027-01-01
+einreichende,Tagesordnungspunkte in nichtöffentlicher Sitzung,ohne Angabe: Vorlagenart,156,2026-01-02,2027-01-01
+einreichende,Antrag,ohne Angabe: Vorlagenart,32,2026-01-02,2027-01-01
+einreichende,Änderungsantrag,ohne Angabe: Vorlagenart,27,2026-01-02,2027-01-01
+einreichende,Große Anfrage,ohne Angabe: Vorlagenart,16,2026-01-02,2027-01-01
+einreichende,Dringlichkeitsantrag,ohne Angabe: Vorlagenart,7,2026-01-02,2027-01-01
+einreichende,Kleine Anfrage,ohne Angabe: Vorlagenart,5,2026-01-02,2027-01-01
+einreichende,Dringlichkeitsentscheidung BV,ohne Angabe: Vorlagenart,4,2026-01-02,2027-01-01
+arten,Stellungnahme der Verwaltung,Anzahl,1113,2026-01-02,2027-01-01
+arten,Beschlussvorlage,Anzahl,544,2026-01-02,2027-01-01
+arten,Mitteilungsvorlage,Anzahl,468,2026-01-02,2027-01-01
+arten,Änderungsantrag,Anzahl,439,2026-01-02,2027-01-01
+arten,Antrag,Anzahl,381,2026-01-02,2027-01-01
+arten,Große Anfrage,Anzahl,379,2026-01-02,2027-01-01
+arten,Anregungen und Beschwerden,Anzahl,269,2026-01-02,2027-01-01
+arten,Tagesordnungspunkte in nichtöffentlicher Sitzung,Anzahl,156,2026-01-02,2027-01-01
+arten,Dringlichkeitsantrag,Anzahl,87,2026-01-02,2027-01-01
+arten,Beschlussvorlage: Einleitung,Anzahl,74,2026-01-02,2027-01-01
+arten,Informationsbrief,Anzahl,51,2026-01-02,2027-01-01
+arten,Kleine Anfrage,Anzahl,20,2026-01-02,2027-01-01
+arten,Einwohnerfrage,Anzahl,12,2026-01-02,2027-01-01
+arten,Beschlussvorlage: Auftrag,Anzahl,4,2026-01-02,2027-01-01
+arten,Dringlichkeitsentscheidung BV,Anzahl,4,2026-01-02,2027-01-01
+arten,Dringlichkeitsentscheidung OB,Anzahl,3,2026-01-02,2027-01-01
+aemter,61 Stadtplanungsamt,Vorlagen der Verwaltung,423,2026-01-02,2027-01-01
+aemter,33 Bürgerdienste,Vorlagen der Verwaltung,240,2026-01-02,2027-01-01
+aemter,67 Amt für Umwelt und Stadtgrün,Vorlagen der Verwaltung,202,2026-01-02,2027-01-01
+aemter,66 Tiefbauamt,Vorlagen der Verwaltung,176,2026-01-02,2027-01-01
+aemter,85 Städtisches Gebäudemanagement Bonn,Vorlagen der Verwaltung,127,2026-01-02,2027-01-01
+aemter,52 Sport- und Bäderamt,Vorlagen der Verwaltung,85,2026-01-02,2027-01-01
+aemter,03 Amt für Wirtschaftsförderung,Vorlagen der Verwaltung,76,2026-01-02,2027-01-01
+aemter,Dezernat OB,Vorlagen der Verwaltung,69,2026-01-02,2027-01-01
+aemter,50 Amt für Soziales und Wohnen,Vorlagen der Verwaltung,63,2026-01-02,2027-01-01
+aemter,05 Amt für Integration und Vielfalt,Vorlagen der Verwaltung,61,2026-01-02,2027-01-01
+aemter,"51 Amt für Kinder, Jugend und Familie",Vorlagen der Verwaltung,59,2026-01-02,2027-01-01
+aemter,63 Bauordnungsamt,Vorlagen der Verwaltung,56,2026-01-02,2027-01-01
+aemter,01-1 OB-Büro,Vorlagen der Verwaltung,47,2026-01-02,2027-01-01
+aemter,10 Personal- und Organisationsamt,Vorlagen der Verwaltung,44,2026-01-02,2027-01-01
+aemter,01-2 Ratsbüro,Vorlagen der Verwaltung,41,2026-01-02,2027-01-01
+aemter,40 Schulamt,Vorlagen der Verwaltung,41,2026-01-02,2027-01-01
+aemter,02 Amt für Internationales und globale Nachhaltigkeit,Vorlagen der Verwaltung,40,2026-01-02,2027-01-01
+aemter,20 Stadtkämmerei,Vorlagen der Verwaltung,39,2026-01-02,2027-01-01
+aemter,37 Feuerwehr und Rettungsdienst,Vorlagen der Verwaltung,35,2026-01-02,2027-01-01
+aemter,01-5 Abteilung Bürgerbeteiligung,Vorlagen der Verwaltung,35,2026-01-02,2027-01-01
+aemter,41 Kulturamt,Vorlagen der Verwaltung,29,2026-01-02,2027-01-01
+aemter,Dezernat III,Vorlagen der Verwaltung,24,2026-01-02,2027-01-01
+aemter,Bezirksverwaltungsstelle Bonn,Vorlagen der Verwaltung,23,2026-01-02,2027-01-01
+aemter,Dezernat IV,Vorlagen der Verwaltung,23,2026-01-02,2027-01-01
+aemter,Dezernat I,Vorlagen der Verwaltung,21,2026-01-02,2027-01-01
+aemter,21 Kassen- und Steueramt,Vorlagen der Verwaltung,20,2026-01-02,2027-01-01
+aemter,53 Gesundheitsamt,Vorlagen der Verwaltung,18,2026-01-02,2027-01-01
+aemter,Bezirksverwaltungsstelle Bad Godesberg,Vorlagen der Verwaltung,15,2026-01-02,2027-01-01
+aemter,Bezirksverwaltungsstelle Hardtberg,Vorlagen der Verwaltung,13,2026-01-02,2027-01-01
+aemter,14 Rechnungsprüfungsamt,Vorlagen der Verwaltung,13,2026-01-02,2027-01-01
+aemter,46 Theater der Bundesstadt Bonn,Vorlagen der Verwaltung,13,2026-01-02,2027-01-01
+aemter,II-1 Stabsstelle Konferenzzentrum/Beethovenhalle,Vorlagen der Verwaltung,12,2026-01-02,2027-01-01
+aemter,62 Amt für Bodenmanagement und Geoinformation,Vorlagen der Verwaltung,12,2026-01-02,2027-01-01
+aemter,Bezirksverwaltungsstelle Beuel,Vorlagen der Verwaltung,11,2026-01-02,2027-01-01
+aemter,Seniorenzentren der Bundesstadt Bonn,Vorlagen der Verwaltung,10,2026-01-02,2027-01-01
+aemter,Dezernat II,Vorlagen der Verwaltung,9,2026-01-02,2027-01-01
+aemter,01-4 Liegenschaften,Vorlagen der Verwaltung,5,2026-01-02,2027-01-01
+aemter,"01-3 Protokoll, Repräsentation und Bürger-Büro",Vorlagen der Verwaltung,4,2026-01-02,2027-01-01
+aemter,01-1 Verwaltungskoordination,Vorlagen der Verwaltung,3,2026-01-02,2027-01-01
+aemter,45 Leistungszentrum Kunstmuseum Bonn,Vorlagen der Verwaltung,3,2026-01-02,2027-01-01
+aemter,Dezernat V,Vorlagen der Verwaltung,3,2026-01-02,2027-01-01
+aemter,42 Stadtbibliothek,Vorlagen der Verwaltung,3,2026-01-02,2027-01-01
+aemter,04 Gleichstellungsbeauftragte,Vorlagen der Verwaltung,2,2026-01-02,2027-01-01
+aemter,II-2 Referat Vergabedienste,Vorlagen der Verwaltung,2,2026-01-02,2027-01-01
+aemter,Stabsstellle Bürgerbeteiligung,Vorlagen der Verwaltung,1,2026-01-02,2027-01-01
+aemter,43 Leistungszentrum Volkshochschule Bonn,Vorlagen der Verwaltung,1,2026-01-02,2027-01-01
+aemter,II-4 Referat Städteförderung,Vorlagen der Verwaltung,1,2026-01-02,2027-01-01
+aemter,Co-Dezernat,Vorlagen der Verwaltung,1,2026-01-02,2027-01-01
+aemter,30 Amt für Recht und Versicherungen,Vorlagen der Verwaltung,1,2026-01-02,2027-01-01
+aemter,13 Presseamt,Vorlagen der Verwaltung,1,2026-01-02,2027-01-01
+aemter,Geschäftstelle Bonn/Berlin,Vorlagen der Verwaltung,1,2026-01-02,2027-01-01
+aemter,01-2 Ratsbüro,Anträge und Anfragen (formal federführend),1282,2026-01-02,2027-01-01
+aemter,05 Amt für Integration und Vielfalt,Anträge und Anfragen (formal federführend),16,2026-01-02,2027-01-01
+aemter,"51 Amt für Kinder, Jugend und Familie",Anträge und Anfragen (formal federführend),4,2026-01-02,2027-01-01
+aemter,Ebene 3,Anträge und Anfragen (formal federführend),3,2026-01-02,2027-01-01
+aemter,67 Amt für Umwelt und Stadtgrün,Anträge und Anfragen (formal federführend),1,2026-01-02,2027-01-01
+gremien,Rat,Vorlagen,1128,2026-01-02,2027-01-01
+gremien,Bezirksvertretung Bonn,Vorlagen,725,2026-01-02,2027-01-01
+gremien,Bezirksvertretung Beuel,Vorlagen,527,2026-01-02,2027-01-01
+gremien,Bezirksvertretung Bad Godesberg,Vorlagen,501,2026-01-02,2027-01-01
+gremien,Bezirksvertretung Hardtberg,Vorlagen,287,2026-01-02,2027-01-01
+gremien,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Vorlagen,268,2026-01-02,2027-01-01
+gremien,Ausschuss für Mobilität und Verkehr,Vorlagen,248,2026-01-02,2027-01-01
+gremien,"Ausschuss für Planen, Bauen und Denkmalschutz",Vorlagen,246,2026-01-02,2027-01-01
+gremien,"Ausschuss für Umwelt, Klima und Lokale Agenda",Vorlagen,241,2026-01-02,2027-01-01
+gremien,Hauptausschuss,Vorlagen,206,2026-01-02,2027-01-01
+gremien,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Vorlagen,203,2026-01-02,2027-01-01
+gremien,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Vorlagen,189,2026-01-02,2027-01-01
+gremien,Sportausschuss,Vorlagen,106,2026-01-02,2027-01-01
+gremien,Ausschuss für Chancengerechtigkeit und Integration,Vorlagen,105,2026-01-02,2027-01-01
+gremien,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Vorlagen,105,2026-01-02,2027-01-01
+gremien,Kulturausschuss,Vorlagen,105,2026-01-02,2027-01-01
+gremien,Betriebsausschuss SGB,Vorlagen,102,2026-01-02,2027-01-01
+gremien,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Vorlagen,100,2026-01-02,2027-01-01
+gremien,Schulausschuss,Vorlagen,98,2026-01-02,2027-01-01
+gremien,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Vorlagen,87,2026-01-02,2027-01-01
+gremien,"Ausschuss für Kinder, Jugend und Familie",Vorlagen,83,2026-01-02,2027-01-01
+gremien,"Ausschuss für Wissenschaft, Europa und Internationales",Vorlagen,76,2026-01-02,2027-01-01
+gremien,Rechnungsprüfungsausschuss,Vorlagen,38,2026-01-02,2027-01-01
+gremien,Beirat Kinder- und Jugendbeteiligung,Vorlagen,32,2026-01-02,2027-01-01
+gremien,Beirat Bürgerbeteiligung,Vorlagen,32,2026-01-02,2027-01-01
+gremien,Naturschutzbeirat,Vorlagen,22,2026-01-02,2027-01-01
+gremien,Projektbeirat Sanierung Stadthalle Bad Godesberg,Vorlagen,4,2026-01-02,2027-01-01
+gremien,"Ausschuss für Wohnen, Planung und Bauen",Vorlagen,2,2026-01-02,2027-01-01
+gremien,"Ausschuss für Europa, Internationales, Wissenschaft, Wirtschaft und Arbeit",Vorlagen,1,2026-01-02,2027-01-01
+gremien,Wahlprüfungsausschuss (Kommunalwahl 2025),Vorlagen,1,2026-01-02,2027-01-01
+fraktionen,Grüne,gesamt,472,2025-11-01,2027-01-01
+fraktionen,Grüne,allein,365,2025-11-01,2027-01-01
+fraktionen,Grüne,gemeinsam mit anderen,107,2025-11-01,2027-01-01
+fraktionen,Grüne,davon in einer Bezirksvertretung,87,2025-11-01,2027-01-01
+fraktionen,CDU,gesamt,293,2025-11-01,2027-01-01
+fraktionen,CDU,allein,98,2025-11-01,2027-01-01
+fraktionen,CDU,gemeinsam mit anderen,195,2025-11-01,2027-01-01
+fraktionen,CDU,davon in einer Bezirksvertretung,44,2025-11-01,2027-01-01
+fraktionen,SPD,gesamt,250,2025-11-01,2027-01-01
+fraktionen,SPD,allein,55,2025-11-01,2027-01-01
+fraktionen,SPD,gemeinsam mit anderen,195,2025-11-01,2027-01-01
+fraktionen,SPD,davon in einer Bezirksvertretung,43,2025-11-01,2027-01-01
+fraktionen,FDP,gesamt,208,2025-11-01,2027-01-01
+fraktionen,FDP,allein,80,2025-11-01,2027-01-01
+fraktionen,FDP,gemeinsam mit anderen,128,2025-11-01,2027-01-01
+fraktionen,FDP,davon in einer Bezirksvertretung,1,2025-11-01,2027-01-01
+fraktionen,BBB,gesamt,205,2025-11-01,2027-01-01
+fraktionen,BBB,allein,187,2025-11-01,2027-01-01
+fraktionen,BBB,gemeinsam mit anderen,18,2025-11-01,2027-01-01
+fraktionen,BBB,davon in einer Bezirksvertretung,4,2025-11-01,2027-01-01
+fraktionen,Volt,gesamt,134,2025-11-01,2027-01-01
+fraktionen,Volt,allein,63,2025-11-01,2027-01-01
+fraktionen,Volt,gemeinsam mit anderen,71,2025-11-01,2027-01-01
+fraktionen,Volt,davon in einer Bezirksvertretung,2,2025-11-01,2027-01-01
+fraktionen,Die Linke,gesamt,120,2025-11-01,2027-01-01
+fraktionen,Die Linke,allein,66,2025-11-01,2027-01-01
+fraktionen,Die Linke,gemeinsam mit anderen,54,2025-11-01,2027-01-01
+fraktionen,Die Linke,davon in einer Bezirksvertretung,13,2025-11-01,2027-01-01
+fraktionen,SBI,gesamt,60,2025-11-01,2027-01-01
+fraktionen,SBI,allein,5,2025-11-01,2027-01-01
+fraktionen,SBI,gemeinsam mit anderen,55,2025-11-01,2027-01-01
+fraktionen,SBI,davon in einer Bezirksvertretung,0,2025-11-01,2027-01-01
+fraktionen,BSW,gesamt,54,2025-11-01,2027-01-01
+fraktionen,BSW,allein,0,2025-11-01,2027-01-01
+fraktionen,BSW,gemeinsam mit anderen,54,2025-11-01,2027-01-01
+fraktionen,BSW,davon in einer Bezirksvertretung,0,2025-11-01,2027-01-01
+fraktionen,AfD,gesamt,30,2025-11-01,2027-01-01
+fraktionen,AfD,allein,29,2025-11-01,2027-01-01
+fraktionen,AfD,gemeinsam mit anderen,1,2025-11-01,2027-01-01
+fraktionen,AfD,davon in einer Bezirksvertretung,0,2025-11-01,2027-01-01
+fraktionen,Die PARTEI,gesamt,3,2025-11-01,2027-01-01
+fraktionen,Die PARTEI,allein,2,2025-11-01,2027-01-01
+fraktionen,Die PARTEI,gemeinsam mit anderen,1,2025-11-01,2027-01-01
+fraktionen,Die PARTEI,davon in einer Bezirksvertretung,0,2025-11-01,2027-01-01
+themen,Verkehr und Mobilität,Anzahl,1082,2026-01-02,2027-01-01
+themen,Bauen und Stadtentwicklung,Anzahl,670,2026-01-02,2027-01-01
+themen,Wirtschaft und Finanzen,Anzahl,624,2026-01-02,2027-01-01
+themen,"Umwelt, Grün und Klima",Anzahl,522,2026-01-02,2027-01-01
+themen,"Beteiligung, Integration und Internationales",Anzahl,480,2026-01-02,2027-01-01
+themen,Kultur und Sport,Anzahl,387,2026-01-02,2027-01-01
+themen,"Soziales, Wohnen und Gesundheit",Anzahl,307,2026-01-02,2027-01-01
+themen,Schule und Bildung,Anzahl,218,2026-01-02,2027-01-01
+themen,"Kinder, Jugend und Familie",Anzahl,194,2026-01-02,2027-01-01
+themen,Sicherheit und Ordnung,Anzahl,180,2026-01-02,2027-01-01
+themen,ohne Thema,Anzahl,644,2026-01-02,2027-01-01
+themen,mehr als ein Thema,Anzahl,1073,2026-01-02,2027-01-01
+orte,Ort belegt,Anzahl,175,2026-01-02,2027-01-01
+orte,Ort erkannt,Anzahl,1692,2026-01-02,2027-01-01
+orte,Ort unklar,Anzahl,393,2026-01-02,2027-01-01
+orte,ohne Ortsbezug,Anzahl,1744,2026-01-02,2027-01-01
