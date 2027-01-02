@@ -1,17 +1,17 @@
 # Ratsatlas Bonn: Vorlagen in 12 Monaten nach Einreichenden (abgeleitet)
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2027-01-01
-# Zitieren: Ratsatlas Bonn, Datenversion 2027.01.01. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2027-01-02
+# Zitieren: Ratsatlas Bonn, Datenstand 02.01.2027. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-einreichende,Verwaltung,Anzahl,2257,2026-01-02,2027-01-01
-einreichende,Fraktionen und Gruppen,Anzahl,1219,2026-01-02,2027-01-01
-einreichende,Einwohner:innen,Anzahl,281,2026-01-02,2027-01-01
-einreichende,ohne Angabe,Anzahl,247,2026-01-02,2027-01-01
-einreichende,Tagesordnungspunkte in nichtöffentlicher Sitzung,ohne Angabe: Vorlagenart,156,2026-01-02,2027-01-01
-einreichende,Antrag,ohne Angabe: Vorlagenart,32,2026-01-02,2027-01-01
-einreichende,Änderungsantrag,ohne Angabe: Vorlagenart,27,2026-01-02,2027-01-01
-einreichende,Große Anfrage,ohne Angabe: Vorlagenart,16,2026-01-02,2027-01-01
-einreichende,Dringlichkeitsantrag,ohne Angabe: Vorlagenart,7,2026-01-02,2027-01-01
-einreichende,Kleine Anfrage,ohne Angabe: Vorlagenart,5,2026-01-02,2027-01-01
-einreichende,Dringlichkeitsentscheidung BV,ohne Angabe: Vorlagenart,4,2026-01-02,2027-01-01
+einreichende,Verwaltung,Anzahl,2255,2026-01-03,2027-01-02
+einreichende,Fraktionen und Gruppen,Anzahl,1219,2026-01-03,2027-01-02
+einreichende,Einwohner:innen,Anzahl,281,2026-01-03,2027-01-02
+einreichende,ohne Angabe,Anzahl,247,2026-01-03,2027-01-02
+einreichende,Tagesordnungspunkte in nichtöffentlicher Sitzung,ohne Angabe: Vorlagenart,156,2026-01-03,2027-01-02
+einreichende,Antrag,ohne Angabe: Vorlagenart,32,2026-01-03,2027-01-02
+einreichende,Änderungsantrag,ohne Angabe: Vorlagenart,27,2026-01-03,2027-01-02
+einreichende,Große Anfrage,ohne Angabe: Vorlagenart,16,2026-01-03,2027-01-02
+einreichende,Dringlichkeitsantrag,ohne Angabe: Vorlagenart,7,2026-01-03,2027-01-02
+einreichende,Kleine Anfrage,ohne Angabe: Vorlagenart,5,2026-01-03,2027-01-02
+einreichende,Dringlichkeitsentscheidung BV,ohne Angabe: Vorlagenart,4,2026-01-03,2027-01-02

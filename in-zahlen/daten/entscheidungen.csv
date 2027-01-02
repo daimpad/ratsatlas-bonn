@@ -1,48 +1,48 @@
 # Ratsatlas Bonn: Entscheidungen in 12 Monaten nach Sitzungstag
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC BY 4.0 (OParl-Lite Bonn, machdenstaat: Ergebnisse und Sitzungstage)
-# Datenstand: 2027-01-01
-# Zitieren: Ratsatlas Bonn, Datenversion 2027.01.01. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2027-01-02
+# Zitieren: Ratsatlas Bonn, Datenstand 02.01.2027. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-entscheidungen,beschlossen oder angenommen,Ergebnisgruppe (abgeleitet),972,2026-01-02,2027-01-01
-entscheidungen,abgelehnt,Ergebnisgruppe (abgeleitet),218,2026-01-02,2027-01-01
-entscheidungen,erledigt,Ergebnisgruppe (abgeleitet),111,2026-01-02,2027-01-01
-entscheidungen,zur Kenntnis genommen,Ergebnisgruppe (abgeleitet),15,2026-01-02,2027-01-01
-entscheidungen,ungeändert beschlossen,Ergebnis wörtlich,542,2026-01-02,2027-01-01
-entscheidungen,geändert beschlossen,Ergebnis wörtlich,366,2026-01-02,2027-01-01
-entscheidungen,abgelehnt,Ergebnis wörtlich,218,2026-01-02,2027-01-01
-entscheidungen,erledigt durch Stellungnahme der Verwaltung,Ergebnis wörtlich,111,2026-01-02,2027-01-01
-entscheidungen,ungeändert beschlossen - mit Protokollnotiz,Ergebnis wörtlich,40,2026-01-02,2027-01-01
-entscheidungen,ungeändert beschlossen - mit Maßgabe,Ergebnis wörtlich,17,2026-01-02,2027-01-01
-entscheidungen,zur Kenntnis genommen,Ergebnis wörtlich,15,2026-01-02,2027-01-01
-entscheidungen,Formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,5,2026-01-02,2027-01-01
-entscheidungen,Formelle Annahme der Anregung und Beschwerde - mit Maßgabe,Ergebnis wörtlich,1,2026-01-02,2027-01-01
-entscheidungen,Geänderte formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,1,2026-01-02,2027-01-01
-entscheidungen,Rat,Gremium,435,2026-01-02,2027-01-01
-entscheidungen,Bezirksvertretung Bonn,Gremium,185,2026-01-02,2027-01-01
-entscheidungen,Bezirksvertretung Beuel,Gremium,141,2026-01-02,2027-01-01
-entscheidungen,Bezirksvertretung Bad Godesberg,Gremium,130,2026-01-02,2027-01-01
-entscheidungen,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Gremium,74,2026-01-02,2027-01-01
-entscheidungen,Bezirksvertretung Hardtberg,Gremium,66,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Gremium,64,2026-01-02,2027-01-01
-entscheidungen,Hauptausschuss,Gremium,43,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Gremium,28,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Kinder, Jugend und Familie",Gremium,27,2026-01-02,2027-01-01
-entscheidungen,Sportausschuss,Gremium,17,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Planen, Bauen und Denkmalschutz",Gremium,15,2026-01-02,2027-01-01
-entscheidungen,Ausschuss für Chancengerechtigkeit und Integration,Gremium,15,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Gremium,12,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Wissenschaft, Europa und Internationales",Gremium,10,2026-01-02,2027-01-01
-entscheidungen,Ausschuss für Mobilität und Verkehr,Gremium,8,2026-01-02,2027-01-01
-entscheidungen,Rechnungsprüfungsausschuss,Gremium,6,2026-01-02,2027-01-01
-entscheidungen,Naturschutzbeirat,Gremium,5,2026-01-02,2027-01-01
-entscheidungen,Schulausschuss,Gremium,5,2026-01-02,2027-01-01
-entscheidungen,Kulturausschuss,Gremium,5,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Gremium,5,2026-01-02,2027-01-01
-entscheidungen,Beirat Kinder- und Jugendbeteiligung,Gremium,5,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Umwelt, Klima und Lokale Agenda",Gremium,4,2026-01-02,2027-01-01
-entscheidungen,Beirat Bürgerbeteiligung,Gremium,4,2026-01-02,2027-01-01
-entscheidungen,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Gremium,3,2026-01-02,2027-01-01
-entscheidungen,Projektbeirat Sanierung Stadthalle Bad Godesberg,Gremium,2,2026-01-02,2027-01-01
-entscheidungen,Betriebsausschuss SGB,Gremium,1,2026-01-02,2027-01-01
-entscheidungen,Wahlprüfungsausschuss (Kommunalwahl 2025),Gremium,1,2026-01-02,2027-01-01
+entscheidungen,beschlossen oder angenommen,Ergebnisgruppe (abgeleitet),972,2026-01-03,2027-01-02
+entscheidungen,abgelehnt,Ergebnisgruppe (abgeleitet),218,2026-01-03,2027-01-02
+entscheidungen,erledigt,Ergebnisgruppe (abgeleitet),111,2026-01-03,2027-01-02
+entscheidungen,zur Kenntnis genommen,Ergebnisgruppe (abgeleitet),15,2026-01-03,2027-01-02
+entscheidungen,ungeändert beschlossen,Ergebnis wörtlich,542,2026-01-03,2027-01-02
+entscheidungen,geändert beschlossen,Ergebnis wörtlich,366,2026-01-03,2027-01-02
+entscheidungen,abgelehnt,Ergebnis wörtlich,218,2026-01-03,2027-01-02
+entscheidungen,erledigt durch Stellungnahme der Verwaltung,Ergebnis wörtlich,111,2026-01-03,2027-01-02
+entscheidungen,ungeändert beschlossen - mit Protokollnotiz,Ergebnis wörtlich,40,2026-01-03,2027-01-02
+entscheidungen,ungeändert beschlossen - mit Maßgabe,Ergebnis wörtlich,17,2026-01-03,2027-01-02
+entscheidungen,zur Kenntnis genommen,Ergebnis wörtlich,15,2026-01-03,2027-01-02
+entscheidungen,Formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,5,2026-01-03,2027-01-02
+entscheidungen,Formelle Annahme der Anregung und Beschwerde - mit Maßgabe,Ergebnis wörtlich,1,2026-01-03,2027-01-02
+entscheidungen,Geänderte formelle Annahme der Anregung und Beschwerde,Ergebnis wörtlich,1,2026-01-03,2027-01-02
+entscheidungen,Rat,Gremium,435,2026-01-03,2027-01-02
+entscheidungen,Bezirksvertretung Bonn,Gremium,185,2026-01-03,2027-01-02
+entscheidungen,Bezirksvertretung Beuel,Gremium,141,2026-01-03,2027-01-02
+entscheidungen,Bezirksvertretung Bad Godesberg,Gremium,130,2026-01-03,2027-01-02
+entscheidungen,Ausschuss für Beteiligung der Bürgerinnen und Bürger,Gremium,74,2026-01-03,2027-01-02
+entscheidungen,Bezirksvertretung Hardtberg,Gremium,66,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Finanzen, Beteiligungen und Vergabe",Gremium,64,2026-01-03,2027-01-02
+entscheidungen,Hauptausschuss,Gremium,43,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Soziales, Migration, Gesundheit, Wohnen und Senioren",Gremium,28,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Kinder, Jugend und Familie",Gremium,27,2026-01-03,2027-01-02
+entscheidungen,Sportausschuss,Gremium,17,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Planen, Bauen und Denkmalschutz",Gremium,15,2026-01-03,2027-01-02
+entscheidungen,Ausschuss für Chancengerechtigkeit und Integration,Gremium,15,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Sicherheit, Ordnung und Bevölkerungsschutz",Gremium,12,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Wissenschaft, Europa und Internationales",Gremium,10,2026-01-03,2027-01-02
+entscheidungen,Ausschuss für Mobilität und Verkehr,Gremium,8,2026-01-03,2027-01-02
+entscheidungen,Rechnungsprüfungsausschuss,Gremium,6,2026-01-03,2027-01-02
+entscheidungen,Naturschutzbeirat,Gremium,5,2026-01-03,2027-01-02
+entscheidungen,Schulausschuss,Gremium,5,2026-01-03,2027-01-02
+entscheidungen,Kulturausschuss,Gremium,5,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Digitalisierung, Dienstleistung und Verwaltungsmodernisierung",Gremium,5,2026-01-03,2027-01-02
+entscheidungen,Beirat Kinder- und Jugendbeteiligung,Gremium,5,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Umwelt, Klima und Lokale Agenda",Gremium,4,2026-01-03,2027-01-02
+entscheidungen,Beirat Bürgerbeteiligung,Gremium,4,2026-01-03,2027-01-02
+entscheidungen,"Ausschuss für Wirtschaft, Liegenschaften und Arbeit",Gremium,3,2026-01-03,2027-01-02
+entscheidungen,Projektbeirat Sanierung Stadthalle Bad Godesberg,Gremium,2,2026-01-03,2027-01-02
+entscheidungen,Betriebsausschuss SGB,Gremium,1,2026-01-03,2027-01-02
+entscheidungen,Wahlprüfungsausschuss (Kommunalwahl 2025),Gremium,1,2026-01-03,2027-01-02

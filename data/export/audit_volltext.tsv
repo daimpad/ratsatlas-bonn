@@ -10649,7 +10649,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 240255-15 AA	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 240255-16	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 240255-17 ST	kein Ort						
-240255-18	verortet	Hauptteil	volltext_strasse	Marktplatz	Alt-Godesberg	niedrig	1
 240255-19	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 240255-20 ST	kein Ort						
 240255-21 ST	kein Ort						
@@ -12618,7 +12617,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 242027-01	verortet	Hauptteil	volltext_ortsteil_name	Heiderhof	Heiderhof	niedrig	1
 242027-01	verortet	Hauptteil	volltext_ortsteil_name	Röttgen	Röttgen	niedrig	1
 242027-01	verortet	Hauptteil	volltext_ortsteil_name	Rüngsdorf	Rüngsdorf	niedrig	1
-242029	verortet	Hauptteil	volltext_strasse+hausnummer	Koblenzer Straße	Alt-Godesberg	mittel	1
 242031	kein Ort						
 242032	kein Ort						
 242034	kein Ort						
@@ -13171,7 +13169,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Samansstraße	Küdinghoven	mittel	7
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Vinzenzstraße	Pützchen/Bechlinghoven	mittel	1
 252645	verortet	Hauptteil	volltext_strasse+ortsteil	Wehrhausweg	Küdinghoven	mittel	11
-252646	kein Ort						
 252646-01 ST	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
 252647	Titel ohne gemeinsamen Ort, nicht verortet						
 252648	verortet	Hauptteil	volltext_ortsteil_name	Auerberg	Auerberg	niedrig	1
@@ -14791,9 +14788,6 @@ drucksache	befund	teil	methode	ort	ortsteil	konfidenz	nennungen
 260127-21 ST	nur in Anlagen genannt, nicht verortet						
 260127-22 ST	kein Ort						
 260127-23	nur einzelne Erwähnung eines Stadtbezirks	Hauptteil					
-260127-24 AA	verortet	Hauptteil	volltext_strasse	Siegburger Straße	Beuel-Ost	niedrig	1
-260127-24 AA	verortet	Hauptteil	volltext_strasse	Siegburger Straße	Pützchen/Bechlinghoven	niedrig	1
-260127-24 AA	verortet	Hauptteil	volltext_strasse	Siegburger Straße	Vilich	niedrig	1
 260127-25 AA	nur in Anlagen genannt, nicht verortet						
 260127-26 ST	kein Ort						
 260127-27 ST	kein Ort						

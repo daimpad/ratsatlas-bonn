@@ -1,22 +1,22 @@
 # Ratsatlas Bonn: Vorlagen in 12 Monaten nach Vorlagenart
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: CC0 1.0 (Stadt Bonn, OParl-API; Ableitung Ratsatlas Bonn)
-# Datenstand: 2027-01-01
-# Zitieren: Ratsatlas Bonn, Datenversion 2027.01.01. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2027-01-02
+# Zitieren: Ratsatlas Bonn, Datenstand 02.01.2027. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-arten,Stellungnahme der Verwaltung,Anzahl,1113,2026-01-02,2027-01-01
-arten,Beschlussvorlage,Anzahl,544,2026-01-02,2027-01-01
-arten,Mitteilungsvorlage,Anzahl,468,2026-01-02,2027-01-01
-arten,Änderungsantrag,Anzahl,439,2026-01-02,2027-01-01
-arten,Antrag,Anzahl,381,2026-01-02,2027-01-01
-arten,Große Anfrage,Anzahl,379,2026-01-02,2027-01-01
-arten,Anregungen und Beschwerden,Anzahl,269,2026-01-02,2027-01-01
-arten,Tagesordnungspunkte in nichtöffentlicher Sitzung,Anzahl,156,2026-01-02,2027-01-01
-arten,Dringlichkeitsantrag,Anzahl,87,2026-01-02,2027-01-01
-arten,Beschlussvorlage: Einleitung,Anzahl,74,2026-01-02,2027-01-01
-arten,Informationsbrief,Anzahl,51,2026-01-02,2027-01-01
-arten,Kleine Anfrage,Anzahl,20,2026-01-02,2027-01-01
-arten,Einwohnerfrage,Anzahl,12,2026-01-02,2027-01-01
-arten,Beschlussvorlage: Auftrag,Anzahl,4,2026-01-02,2027-01-01
-arten,Dringlichkeitsentscheidung BV,Anzahl,4,2026-01-02,2027-01-01
-arten,Dringlichkeitsentscheidung OB,Anzahl,3,2026-01-02,2027-01-01
+arten,Stellungnahme der Verwaltung,Anzahl,1110,2026-01-03,2027-01-02
+arten,Beschlussvorlage,Anzahl,545,2026-01-03,2027-01-02
+arten,Mitteilungsvorlage,Anzahl,468,2026-01-03,2027-01-02
+arten,Änderungsantrag,Anzahl,439,2026-01-03,2027-01-02
+arten,Antrag,Anzahl,381,2026-01-03,2027-01-02
+arten,Große Anfrage,Anzahl,379,2026-01-03,2027-01-02
+arten,Anregungen und Beschwerden,Anzahl,269,2026-01-03,2027-01-02
+arten,Tagesordnungspunkte in nichtöffentlicher Sitzung,Anzahl,156,2026-01-03,2027-01-02
+arten,Dringlichkeitsantrag,Anzahl,87,2026-01-03,2027-01-02
+arten,Beschlussvorlage: Einleitung,Anzahl,74,2026-01-03,2027-01-02
+arten,Informationsbrief,Anzahl,51,2026-01-03,2027-01-02
+arten,Kleine Anfrage,Anzahl,20,2026-01-03,2027-01-02
+arten,Einwohnerfrage,Anzahl,12,2026-01-03,2027-01-02
+arten,Beschlussvorlage: Auftrag,Anzahl,4,2026-01-03,2027-01-02
+arten,Dringlichkeitsentscheidung BV,Anzahl,4,2026-01-03,2027-01-02
+arten,Dringlichkeitsentscheidung OB,Anzahl,3,2026-01-03,2027-01-02

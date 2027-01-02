@@ -1,61 +1,61 @@
 # Ratsatlas Bonn: Vorlagen mit Ortsbezug je Stadtbezirk und Ortsteil, 12 Monate
 # Quelle: https://bonn.ratsatlas.de/in-zahlen/ (Daten aus dem Ratsinformationssystem der Stadt Bonn)
 # Lizenz: ODbL 1.0 (© OpenStreetMap-Mitwirkende: Ortsbezüge teils aus OSM); übrige Angaben CC0 1.0 (Stadt Bonn)
-# Datenstand: 2027-01-01
-# Zitieren: Ratsatlas Bonn, Datenversion 2027.01.01. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
+# Datenstand: 2027-01-02
+# Zitieren: Ratsatlas Bonn, Datenstand 02.01.2027. Daten: Stadt Bonn (CC0), OParl-Lite Bonn (CC BY 4.0), OpenStreetMap (ODbL). https://bonn.ratsatlas.de/
 kennzahl,kategorie,merkmal,wert,von,bis
-gebiete,Stadtbezirk Bonn,Anzahl,981,2026-01-02,2027-01-01
-gebiete,Stadtbezirk Beuel,Anzahl,634,2026-01-02,2027-01-01
-gebiete,Stadtbezirk Bad Godesberg,Anzahl,587,2026-01-02,2027-01-01
-gebiete,Stadtbezirk Hardtberg,Anzahl,255,2026-01-02,2027-01-01
-gebiete,Bonn-Zentrum,Anzahl,215,2026-01-02,2027-01-01
-gebiete,Nordstadt,Anzahl,152,2026-01-02,2027-01-01
-gebiete,Beuel-Mitte,Anzahl,141,2026-01-02,2027-01-01
-gebiete,Duisdorf,Anzahl,130,2026-01-02,2027-01-01
-gebiete,Vilich,Anzahl,104,2026-01-02,2027-01-01
-gebiete,Südstadt,Anzahl,100,2026-01-02,2027-01-01
-gebiete,Tannenbusch,Anzahl,95,2026-01-02,2027-01-01
-gebiete,Gronau,Anzahl,93,2026-01-02,2027-01-01
-gebiete,Mehlem,Anzahl,86,2026-01-02,2027-01-01
-gebiete,Alt-Godesberg,Anzahl,84,2026-01-02,2027-01-01
-gebiete,Endenich,Anzahl,72,2026-01-02,2027-01-01
-gebiete,Bonn-Castell,Anzahl,71,2026-01-02,2027-01-01
-gebiete,Weststadt,Anzahl,64,2026-01-02,2027-01-01
-gebiete,Lengsdorf,Anzahl,63,2026-01-02,2027-01-01
-gebiete,Plittersdorf,Anzahl,63,2026-01-02,2027-01-01
-gebiete,Auerberg,Anzahl,62,2026-01-02,2027-01-01
-gebiete,Dottendorf,Anzahl,62,2026-01-02,2027-01-01
-gebiete,Graurheindorf,Anzahl,61,2026-01-02,2027-01-01
-gebiete,Kessenich,Anzahl,61,2026-01-02,2027-01-01
-gebiete,Poppelsdorf,Anzahl,58,2026-01-02,2027-01-01
-gebiete,Ramersdorf,Anzahl,57,2026-01-02,2027-01-01
-gebiete,Rüngsdorf,Anzahl,53,2026-01-02,2027-01-01
-gebiete,Friesdorf,Anzahl,51,2026-01-02,2027-01-01
-gebiete,Pützchen/Bechlinghoven,Anzahl,50,2026-01-02,2027-01-01
-gebiete,Schwarzrheindorf / Vilich-Rheindorf,Anzahl,49,2026-01-02,2027-01-01
-gebiete,Dransdorf,Anzahl,47,2026-01-02,2027-01-01
-gebiete,Beuel-Ost,Anzahl,46,2026-01-02,2027-01-01
-gebiete,Holzlar,Anzahl,45,2026-01-02,2027-01-01
-gebiete,Geislar,Anzahl,44,2026-01-02,2027-01-01
-gebiete,Venusberg,Anzahl,43,2026-01-02,2027-01-01
-gebiete,Buschdorf,Anzahl,41,2026-01-02,2027-01-01
-gebiete,Brüser Berg,Anzahl,39,2026-01-02,2027-01-01
-gebiete,Küdinghoven,Anzahl,38,2026-01-02,2027-01-01
-gebiete,Heiderhof,Anzahl,34,2026-01-02,2027-01-01
-gebiete,Limperich,Anzahl,34,2026-01-02,2027-01-01
-gebiete,Lessenich/Meßdorf,Anzahl,31,2026-01-02,2027-01-01
-gebiete,Pennenfeld,Anzahl,29,2026-01-02,2027-01-01
-gebiete,Ippendorf,Anzahl,28,2026-01-02,2027-01-01
-gebiete,Muffendorf,Anzahl,28,2026-01-02,2027-01-01
-gebiete,Oberkassel,Anzahl,27,2026-01-02,2027-01-01
-gebiete,Vilich- Müldorf,Anzahl,25,2026-01-02,2027-01-01
-gebiete,Hochkreuz,Anzahl,24,2026-01-02,2027-01-01
-gebiete,Lannesdorf,Anzahl,23,2026-01-02,2027-01-01
-gebiete,Godesberg-Villenviertel,Anzahl,19,2026-01-02,2027-01-01
-gebiete,Holtorf,Anzahl,18,2026-01-02,2027-01-01
-gebiete,Röttgen,Anzahl,17,2026-01-02,2027-01-01
-gebiete,Ückesdorf,Anzahl,12,2026-01-02,2027-01-01
-gebiete,Godesberg-Nord,Anzahl,7,2026-01-02,2027-01-01
-gebiete,Hoholz,Anzahl,6,2026-01-02,2027-01-01
-gebiete,Schweinheim,Anzahl,2,2026-01-02,2027-01-01
-gebiete,Hardthöhe,Anzahl,0,2026-01-02,2027-01-01
+gebiete,Stadtbezirk Bonn,Anzahl,981,2026-01-03,2027-01-02
+gebiete,Stadtbezirk Beuel,Anzahl,632,2026-01-03,2027-01-02
+gebiete,Stadtbezirk Bad Godesberg,Anzahl,586,2026-01-03,2027-01-02
+gebiete,Stadtbezirk Hardtberg,Anzahl,255,2026-01-03,2027-01-02
+gebiete,Bonn-Zentrum,Anzahl,214,2026-01-03,2027-01-02
+gebiete,Nordstadt,Anzahl,152,2026-01-03,2027-01-02
+gebiete,Beuel-Mitte,Anzahl,140,2026-01-03,2027-01-02
+gebiete,Duisdorf,Anzahl,130,2026-01-03,2027-01-02
+gebiete,Vilich,Anzahl,103,2026-01-03,2027-01-02
+gebiete,Südstadt,Anzahl,100,2026-01-03,2027-01-02
+gebiete,Tannenbusch,Anzahl,95,2026-01-03,2027-01-02
+gebiete,Gronau,Anzahl,93,2026-01-03,2027-01-02
+gebiete,Mehlem,Anzahl,86,2026-01-03,2027-01-02
+gebiete,Alt-Godesberg,Anzahl,83,2026-01-03,2027-01-02
+gebiete,Endenich,Anzahl,73,2026-01-03,2027-01-02
+gebiete,Bonn-Castell,Anzahl,71,2026-01-03,2027-01-02
+gebiete,Weststadt,Anzahl,64,2026-01-03,2027-01-02
+gebiete,Lengsdorf,Anzahl,63,2026-01-03,2027-01-02
+gebiete,Plittersdorf,Anzahl,63,2026-01-03,2027-01-02
+gebiete,Auerberg,Anzahl,62,2026-01-03,2027-01-02
+gebiete,Dottendorf,Anzahl,62,2026-01-03,2027-01-02
+gebiete,Graurheindorf,Anzahl,61,2026-01-03,2027-01-02
+gebiete,Kessenich,Anzahl,61,2026-01-03,2027-01-02
+gebiete,Poppelsdorf,Anzahl,58,2026-01-03,2027-01-02
+gebiete,Ramersdorf,Anzahl,57,2026-01-03,2027-01-02
+gebiete,Rüngsdorf,Anzahl,53,2026-01-03,2027-01-02
+gebiete,Friesdorf,Anzahl,51,2026-01-03,2027-01-02
+gebiete,Pützchen/Bechlinghoven,Anzahl,49,2026-01-03,2027-01-02
+gebiete,Schwarzrheindorf / Vilich-Rheindorf,Anzahl,49,2026-01-03,2027-01-02
+gebiete,Dransdorf,Anzahl,47,2026-01-03,2027-01-02
+gebiete,Beuel-Ost,Anzahl,46,2026-01-03,2027-01-02
+gebiete,Holzlar,Anzahl,45,2026-01-03,2027-01-02
+gebiete,Geislar,Anzahl,44,2026-01-03,2027-01-02
+gebiete,Venusberg,Anzahl,43,2026-01-03,2027-01-02
+gebiete,Buschdorf,Anzahl,41,2026-01-03,2027-01-02
+gebiete,Brüser Berg,Anzahl,39,2026-01-03,2027-01-02
+gebiete,Küdinghoven,Anzahl,38,2026-01-03,2027-01-02
+gebiete,Heiderhof,Anzahl,34,2026-01-03,2027-01-02
+gebiete,Limperich,Anzahl,34,2026-01-03,2027-01-02
+gebiete,Lessenich/Meßdorf,Anzahl,31,2026-01-03,2027-01-02
+gebiete,Pennenfeld,Anzahl,29,2026-01-03,2027-01-02
+gebiete,Ippendorf,Anzahl,28,2026-01-03,2027-01-02
+gebiete,Muffendorf,Anzahl,28,2026-01-03,2027-01-02
+gebiete,Oberkassel,Anzahl,27,2026-01-03,2027-01-02
+gebiete,Hochkreuz,Anzahl,24,2026-01-03,2027-01-02
+gebiete,Vilich- Müldorf,Anzahl,24,2026-01-03,2027-01-02
+gebiete,Lannesdorf,Anzahl,23,2026-01-03,2027-01-02
+gebiete,Godesberg-Villenviertel,Anzahl,19,2026-01-03,2027-01-02
+gebiete,Holtorf,Anzahl,18,2026-01-03,2027-01-02
+gebiete,Röttgen,Anzahl,17,2026-01-03,2027-01-02
+gebiete,Ückesdorf,Anzahl,12,2026-01-03,2027-01-02
+gebiete,Godesberg-Nord,Anzahl,7,2026-01-03,2027-01-02
+gebiete,Hoholz,Anzahl,6,2026-01-03,2027-01-02
+gebiete,Schweinheim,Anzahl,2,2026-01-03,2027-01-02
+gebiete,Hardthöhe,Anzahl,0,2026-01-03,2027-01-02

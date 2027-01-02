@@ -38,7 +38,7 @@
  },
  "dct:modified": {
   "@type": "xsd:date",
-  "@value": "2027-01-01"
+  "@value": "2027-01-02"
  },
  "dct:temporal": {
   "@type": "dct:PeriodOfTime",
@@ -73,7 +73,6 @@
  "dcat:landingPage": {
   "@id": "https://bonn.ratsatlas.de/"
  },
- "dcat:version": "2027.01.01",
  "dcat:distribution": [
   {
    "@id": "https://bonn.ratsatlas.de/data/export/bonn/vorlagen.geojson",
